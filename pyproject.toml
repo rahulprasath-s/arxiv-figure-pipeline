@@ -13,6 +13,9 @@ dependencies = ["arxiv", "requests", "pymupdf", "pillow", "huggingface_hub", "hf
 [project.optional-dependencies]
 audit = ["pyarrow"]
 
+[project.scripts]
+arxiv-collect = "arxiv_figures.collector:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
