@@ -7,4 +7,59 @@ belong outside this repository.
 **No TikZ indicators found is not proof that TikZ never existed.** Source figure
 licenses remain unverified, and automatic collection does not imply visual approval.
 
-See `docs/workflow.md` for the complete workflow.
+## Layout
+
+```text
+src/arxiv_figures/
+  collector.py       # Working collector, pagination recovery, disk limits, checkpoints
+  audit.py           # Collection integrity and Parquet missing-TikZ counts
+  review.py          # HTML gallery and numbered contact sheets
+  staging.py         # Pending-only snapshots, hard links, directory sharding
+  upload.py          # Private resumable Hugging Face upload
+  verify.py          # Immutable-commit size/hash checks and durable receipt
+  archive.py         # Verified archive pointers, backups, confirmed local cleanup
+  cleanup.py         # Completed-paper source-cache cleanup (dry run by default)
+  common.py          # JSONL, hashing, and bounded-path helpers
+scripts/              # Compatibility entry point
+tests/                # Offline temporary-fixture and fake-Hub tests
+docs/                 # Runbook, screening limitations, and historical batches
+references/supervisor/# Supplied reference scripts; not active pipeline commands
+```
+
+## Install and run
+
+Requires Python 3.10+. Use a virtual environment:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -e .
+```
+
+For the recorded collection environment, first install the versions in
+`requirements.snapshot.txt`. This is a top-level dependency snapshot, not a
+cross-platform, transitive, hash-locked environment. Parquet inspection additionally
+requires `pip install -e '.[audit]'`.
+
+```bash
+arxiv-collect --root /path/outside/git/arxiv-reconstruction \
+  --start 2026-07-01 --end 2026-11-28 --all \
+  --discard-downloaded-sources --max-image-gib 8
+```
+
+The original workspace collector is untouched. The packaged copy accepts the same
+collection flags and uses the same database, global manifest, pending manifest,
+and archived-image format. Do not run two collectors or staging/archive operations
+against a collection simultaneously.
+
+See [the complete workflow](docs/workflow.md), [collection limitations](docs/collection.md),
+and [recorded archived batches](docs/batch-history.md).
+
+## Tests
+
+```bash
+PYTHONPATH=src python -B -W error::ResourceWarning -m unittest discover -s tests -v
+```
+
+Tests use temporary data and a fake Hugging Face API. They do not use credentials,
+upload real data, or clean up an actual collection. No image dataset, SQLite
+database, token, or runtime cache is tracked in this Git repository.
