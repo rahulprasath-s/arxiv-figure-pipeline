@@ -1,3 +1,4 @@
+from contextlib import closing
 import hashlib
 import io
 import json
@@ -63,7 +64,7 @@ class BatchTests(unittest.TestCase):
                   "submitted": "2026-07-02T00:00:00+00:00", "caption_tex": "a <script>plot</script>",
                   "source_asset": "figure.png", "review_status": "pending"}
         self.record = record
-        with sqlite3.connect(self.root / "collection.sqlite3") as db:
+        with closing(sqlite3.connect(self.root / "collection.sqlite3")) as db, db:
             db.execute("CREATE TABLE images(hash TEXT PRIMARY KEY, paper TEXT, asset TEXT, record TEXT)")
             db.execute("CREATE TABLE papers(id TEXT PRIMARY KEY, status TEXT, report TEXT)")
             db.execute("INSERT INTO images VALUES (?,?,?,?)", (digest, "2607.12345v1", "figure.png", json.dumps(record)))

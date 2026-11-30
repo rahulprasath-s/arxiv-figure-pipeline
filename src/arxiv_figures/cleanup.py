@@ -1,4 +1,5 @@
 """List cached sources for completed papers; deletion is explicitly opt-in."""
+from contextlib import closing
 import argparse
 import json
 import sqlite3
@@ -7,7 +8,7 @@ from pathlib import Path
 
 def cleanup_sources(root, delete=False):
     root = Path(root).resolve()
-    with sqlite3.connect((root / "collection.sqlite3").as_uri() + "?mode=ro", uri=True) as database:
+    with closing(sqlite3.connect((root / "collection.sqlite3").as_uri() + "?mode=ro", uri=True)) as database:
         if database.execute("PRAGMA quick_check").fetchone()[0] != "ok":
             raise ValueError("Database integrity check failed")
         completed = {row[0] for row in database.execute("SELECT id FROM papers WHERE status='complete'")}

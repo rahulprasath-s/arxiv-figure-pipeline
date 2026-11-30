@@ -1,4 +1,5 @@
 """Read-only collection checks and the original Parquet missing-code count."""
+from contextlib import closing
 import argparse
 import collections
 import json
@@ -10,7 +11,7 @@ from .common import inside
 
 def audit_collection(root):
     root = Path(root).resolve()
-    with sqlite3.connect((root / "collection.sqlite3").as_uri() + "?mode=ro", uri=True) as database:
+    with closing(sqlite3.connect((root / "collection.sqlite3").as_uri() + "?mode=ro", uri=True)) as database:
         integrity = database.execute("PRAGMA quick_check").fetchone()[0]
         records = [json.loads(row[0]) for row in database.execute("SELECT record FROM images")]
         states = dict(database.execute("SELECT status, COUNT(*) FROM papers GROUP BY status"))

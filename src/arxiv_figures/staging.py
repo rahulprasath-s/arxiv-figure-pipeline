@@ -1,4 +1,5 @@
 """Snapshot pending images with hard links and shard every large directory."""
+from contextlib import closing
 import argparse
 import hashlib
 import json
@@ -20,7 +21,7 @@ def prepare(root, output, batch, repo):
     if output.exists():
         raise FileExistsError("Use a new staging directory; existing upload snapshots are immutable")
     database_path = root / "collection.sqlite3"
-    with sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True) as database:
+    with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
         if database.execute("PRAGMA quick_check").fetchone()[0] != "ok":
             raise ValueError("Database integrity check failed")
         records = [json.loads(row[0]) for row in database.execute("SELECT record FROM images ORDER BY rowid")]
@@ -35,7 +36,7 @@ def prepare(root, output, batch, repo):
                 raise ValueError("Expected a pixel-hash PNG filename")
         (output / "images").mkdir(parents=True)
         (output / "checkpoints").mkdir()
-        with sqlite3.connect(output / "checkpoints/collection.sqlite3") as snapshot:
+        with closing(sqlite3.connect(output / "checkpoints/collection.sqlite3")) as snapshot:
             database.backup(snapshot)
     remote_records = []
     for record in pending:

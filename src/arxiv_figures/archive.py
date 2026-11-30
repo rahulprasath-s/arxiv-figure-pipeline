@@ -1,4 +1,5 @@
 """Record verified remote locations before deleting explicitly approved local copies."""
+from contextlib import closing
 import argparse
 import datetime as dt
 import json
@@ -80,7 +81,7 @@ def archive_batch(root, stage, confirm_delete=False):
     destination = root / "archives" / batch
     if destination.exists():
         raise FileExistsError("Archive directory already exists without a usable receipt")
-    with sqlite3.connect(root / "collection.sqlite3") as database:
+    with closing(sqlite3.connect(root / "collection.sqlite3")) as database, database:
         if database.execute("PRAGMA quick_check").fetchone()[0] != "ok":
             raise ValueError("Database integrity failed")
         saved = {json.loads(row[1])["image_file"]: (row[0], json.loads(row[1]))
@@ -98,7 +99,7 @@ def archive_batch(root, stage, confirm_delete=False):
         backup = root / f"collection.before-{batch}-archive.sqlite3"
         if backup.exists():
             raise FileExistsError("Archive backup already exists; inspect prior attempt")
-        with sqlite3.connect(backup) as snapshot:
+        with closing(sqlite3.connect(backup)) as snapshot:
             database.backup(snapshot)
         destination.mkdir(parents=True)
         for name in ["images.jsonl", "batch_summary.json", "README.md", "support_file_map.json"]:
