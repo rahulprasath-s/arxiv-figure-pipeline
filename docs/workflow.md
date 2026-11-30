@@ -12,6 +12,18 @@ REPO="Uruva/arxiv-scientific-figures-no-tikz"
 
 ## 1. Collect or resume
 
+For the initial small-scale test, create the same kind of 20-paper pilot manifest
+used during development:
+
+```bash
+arxiv-pilot --output /path/to/pilot_papers.json --limit 20 \
+  --start 2026-07-01 --end 2026-11-28
+arxiv-collect --root "$DATA_DIR" --pilot-manifest /path/to/pilot_papers.json \
+  --max-papers 20 --target 100 --max-image-gib 8
+```
+
+For the complete requested date window:
+
 ```bash
 arxiv-collect --root "$DATA_DIR" --start 2026-07-01 --end 2026-11-28 \
   --all --discard-downloaded-sources --max-image-gib 8

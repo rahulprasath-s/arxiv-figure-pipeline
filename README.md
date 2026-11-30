@@ -12,6 +12,7 @@ licenses remain unverified, and automatic collection does not imply visual appro
 ```text
 src/arxiv_figures/
   collector.py       # Working collector, pagination recovery, disk limits, checkpoints
+  pilot.py           # Small date-filtered paper manifest for a pilot run
   audit.py           # Collection integrity and Parquet missing-TikZ counts
   review.py          # HTML gallery and numbered contact sheets
   staging.py         # Pending-only snapshots, hard links, directory sharding

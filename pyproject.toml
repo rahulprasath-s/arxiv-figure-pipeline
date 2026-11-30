@@ -15,6 +15,7 @@ audit = ["pyarrow"]
 
 [project.scripts]
 arxiv-collect = "arxiv_figures.collector:main"
+arxiv-pilot = "arxiv_figures.pilot:main"
 arxiv-audit = "arxiv_figures.audit:main"
 arxiv-preview = "arxiv_figures.review:main"
 arxiv-stage = "arxiv_figures.staging:main"
