@@ -66,7 +66,7 @@ def archive_batch(root, stage, confirm_delete=False):
     if (verification["repo_id"] != repo or verification["path_in_repo"] != prefix
             or not verification["private"]):
         raise ValueError("Verification receipt does not match private batch")
-    validate_files(stage, verification)
+    expected_files = validate_files(stage, verification)
     summary = json.loads((stage / "batch_summary.json").read_text())
     batch = summary["batch_id"]
     records = read_records(stage / "images.jsonl")
@@ -92,7 +92,7 @@ def archive_batch(root, stage, confirm_delete=False):
                     or original.parent != root / "images" or original.is_symlink()
                     or original.stem != current[0] or not original.is_file()):
                 raise ValueError("Image is missing, changed, or already archived")
-            expected = next(entry for entry in verification["files"] if entry["path"] == record["image_file"])
+            expected = expected_files[record["image_file"]]
             if sha256(original) != expected["sha256"]:
                 raise ValueError("Original does not match verified upload")
         backup = root / f"collection.before-{batch}-archive.sqlite3"
