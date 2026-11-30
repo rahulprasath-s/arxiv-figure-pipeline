@@ -1,0 +1,8 @@
+# Working environment snapshot, not a cross-platform hash lock.
+# Recorded from the Python 3.13 macOS collection environment.
+arxiv==4.1.0
+requests==2.34.2
+pymupdf==2.2
+pillow==13.0.0
+huggingface_hub==2.5.0
+hf_xet==1.8.0
