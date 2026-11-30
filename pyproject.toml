@@ -20,6 +20,7 @@ arxiv-preview = "arxiv_figures.review:main"
 arxiv-stage = "arxiv_figures.staging:main"
 arxiv-upload = "arxiv_figures.upload:main"
 arxiv-verify = "arxiv_figures.verify:main"
+arxiv-archive = "arxiv_figures.archive:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
