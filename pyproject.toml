@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arxiv-figure-pipeline"
+version = "0.1.0"
+description = "Resumable collection and archiving of scientific figure candidates with no TikZ indicators found"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["arxiv", "requests", "pymupdf", "pillow", "huggingface_hub", "hf_xet"]
+
+[project.optional-dependencies]
+audit = ["pyarrow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
