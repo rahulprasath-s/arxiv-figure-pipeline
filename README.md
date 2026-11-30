@@ -20,6 +20,7 @@ src/arxiv_figures/
   verify.py          # Immutable-commit size/hash checks and durable receipt
   archive.py         # Verified archive pointers, backups, confirmed local cleanup
   cleanup.py         # Completed-paper source-cache cleanup (dry run by default)
+  unify.py           # Server-side consolidation of historical upload batches
   common.py          # JSONL, hashing, and bounded-path helpers
 scripts/              # Compatibility entry point
 tests/                # Offline temporary-fixture and fake-Hub tests

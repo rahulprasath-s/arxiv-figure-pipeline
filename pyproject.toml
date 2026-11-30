@@ -23,6 +23,7 @@ arxiv-upload = "arxiv_figures.upload:main"
 arxiv-verify = "arxiv_figures.verify:main"
 arxiv-archive = "arxiv_figures.archive:main"
 arxiv-cleanup-sources = "arxiv_figures.cleanup:main"
+arxiv-unify = "arxiv_figures.unify:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
