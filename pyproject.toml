@@ -21,6 +21,7 @@ arxiv-stage = "arxiv_figures.staging:main"
 arxiv-upload = "arxiv_figures.upload:main"
 arxiv-verify = "arxiv_figures.verify:main"
 arxiv-archive = "arxiv_figures.archive:main"
+arxiv-cleanup-sources = "arxiv_figures.cleanup:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
