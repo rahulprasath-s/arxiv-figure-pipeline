@@ -15,6 +15,7 @@ audit = ["pyarrow"]
 
 [project.scripts]
 arxiv-collect = "arxiv_figures.collector:main"
+arxiv-audit = "arxiv_figures.audit:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
