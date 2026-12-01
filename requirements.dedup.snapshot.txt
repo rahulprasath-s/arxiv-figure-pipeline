@@ -1,0 +1,6 @@
+# Optional dedup pilot environment snapshot; Python 3.13 on macOS.
+# Not a transitive or cross-platform hash lock.
+ImageHash==4.3.2
+numpy==2.5.5
+scipy==1.18.1
+PyWavelets==1.10.0
