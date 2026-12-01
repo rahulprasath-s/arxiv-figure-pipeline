@@ -21,6 +21,10 @@ src/arxiv_figures/
   archive.py         # Verified archive pointers, backups, confirmed local cleanup
   cleanup.py         # Completed-paper source-cache cleanup (dry run by default)
   unify.py           # Server-side consolidation of historical upload batches
+  recovery.py        # Retry-After recovery and unified dataset loader checks
+  curation.py        # Metadata-only curation baseline from archived image records
+  sample.py          # Small pinned downloads with stable gallery numbering
+  labels.py          # Image-ID manual labels, reasons, and difficult-figure flags
   common.py          # JSONL, hashing, and bounded-path helpers
 scripts/              # Compatibility entry point
 tests/                # Offline temporary-fixture and fake-Hub tests
@@ -55,6 +59,8 @@ against a collection simultaneously.
 
 See [the complete workflow](docs/workflow.md), [collection limitations](docs/collection.md),
 and [recorded archived batches](docs/batch-history.md).
+For the post-collection workflow, see [curation calibration](docs/curation.md)
+and [migration recovery](docs/unified-layout.md).
 
 ## Tests
 

@@ -46,3 +46,34 @@ immutable recorded commit SHAs. The collector database and curation manifest kee
 their existing pinned archive paths, which remain valid after HEAD is reorganized.
 History is not squashed. Remote paths are consolidated, not image content or
 curation decisions: the raw 80,000 assets still require review and cleaning.
+
+## Rate-limit recovery and loader smoke test
+
+For environments where a migration must wait for the Hub's write quota, use the
+portable recovery command instead of the original machine-specific background
+script. Install the optional loader dependencies first:
+
+```bash
+python -m pip install -e '.[curation]'
+caffeinate -i arxiv-unify-recover --work /path/to/reorganization-work \
+  --retry-details /path/to/reorganization-work/rate-limit.json
+```
+
+`--retry-details` is optional and reads a JSON object with a `headers` dictionary
+from a previous failed request. The command honors numeric or HTTP-date
+`Retry-After`, accounts for elapsed time since the server's `Date`, and adds a
+small buffer. Later 429 responses are handled the same way. Waiting uses sleep
+intervals no longer than 30 seconds so interruption remains responsive. The
+default bulk batch size is 5,000; payload-related errors can fall back to 1,000.
+
+`background-status.json` records waiting, resuming, loader-check, complete or
+failed state. A successful loader check streams metadata with image decoding
+disabled to count unique image IDs without downloading all image payloads. It
+then decodes three actual images and checks their dimensions. A mismatched row
+count cannot produce a success state. `dataset-loader-verification.json` contains
+the pinned revision and results. `--skip-loader-check` intentionally performs
+only migration/storage verification; it does not claim loader verification.
+
+The reusable command is foreground by default and does not create an app
+automation, install a service, or promise notifications. Existing one-time
+background processes are not replaced merely by installing this package.
