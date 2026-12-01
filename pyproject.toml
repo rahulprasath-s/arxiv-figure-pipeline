@@ -12,6 +12,7 @@ dependencies = ["arxiv", "requests", "pymupdf", "pillow", "huggingface_hub", "hf
 
 [project.optional-dependencies]
 audit = ["pyarrow"]
+curation = ["datasets", "pillow"]
 
 [project.scripts]
 arxiv-collect = "arxiv_figures.collector:main"
@@ -27,6 +28,7 @@ arxiv-unify = "arxiv_figures.unify:main"
 arxiv-curation-init = "arxiv_figures.curation:main"
 arxiv-review-sample = "arxiv_figures.sample:main"
 arxiv-review-labels = "arxiv_figures.labels:main"
+arxiv-unify-recover = "arxiv_figures.recovery:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
