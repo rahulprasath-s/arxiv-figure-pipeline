@@ -26,6 +26,7 @@ arxiv-cleanup-sources = "arxiv_figures.cleanup:main"
 arxiv-unify = "arxiv_figures.unify:main"
 arxiv-curation-init = "arxiv_figures.curation:main"
 arxiv-review-sample = "arxiv_figures.sample:main"
+arxiv-review-labels = "arxiv_figures.labels:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
