@@ -25,6 +25,7 @@ src/arxiv_figures/
   curation.py        # Metadata-only curation baseline from archived image records
   sample.py          # Small pinned downloads with stable gallery numbering
   labels.py          # Image-ID manual labels, reasons, and difficult-figure flags
+  dedup.py           # Bounded-storage perceptual-hash pilot and candidate-pair gallery
   common.py          # JSONL, hashing, and bounded-path helpers
 scripts/              # Compatibility entry point
 tests/                # Offline temporary-fixture and fake-Hub tests
@@ -61,6 +62,8 @@ See [the complete workflow](docs/workflow.md), [collection limitations](docs/col
 and [recorded archived batches](docs/batch-history.md).
 For the post-collection workflow, see [curation calibration](docs/curation.md)
 and [migration recovery](docs/unified-layout.md).
+The [500-image near-duplicate pilot](docs/dedup-pilot.md) keeps fingerprints and
+small thumbnails, not a second local copy of the complete image dataset.
 
 ## Tests
 

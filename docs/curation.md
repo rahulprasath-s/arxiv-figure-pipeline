@@ -81,8 +81,9 @@ candidate manifest is modified by this command.
   information.
 
 The pilot labels calibrate a policy; they do not establish a reliable fully
-automatic classifier for 80,000 images. Perceptual-hash/embedding near-duplicate
+automatic classifier for 80,000 images. A [small perceptual-hash pilot](dedup-pilot.md)
+is available for candidate-pair inspection. Full-collection indexed near-duplicate
 search, automatic suitability scoring, panel splitting, and training-data export
-are future stages, not implemented by these pilot commands. Any automation should
+remain future stages. Any automation should
 be checked on uncertain cases and sampled accepts/rejects before applying broad
 decisions. Use paper- and duplicate-group-disjoint splits before fine-tuning.
