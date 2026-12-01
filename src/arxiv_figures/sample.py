@@ -51,6 +51,8 @@ def download_sample(manifest, output, per_batch=20, seed=42, downloader=None):
     else:
         selected = select(read_records(manifest), per_batch, seed)
         write_records(selection, selected)
+    if not selected:
+        raise ValueError('Saved review sample is empty')
     local = []
     for number, record in enumerate(selected, 1):
         archive = record['archive']
