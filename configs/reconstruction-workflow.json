@@ -1,0 +1,144 @@
+{
+  "status": "screening_in_progress_reconstruction_pilot_complete_training_planned",
+  "workspace": "user_supplied_workspace_outside_repository",
+  "raw_dataset": "arxiv-curation/raw",
+  "raw_images_mutable": false,
+  "input_images": 80000,
+  "screening": {
+    "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision_policy": "pin_at_download_and_record",
+    "calibration_images": 200,
+    "existing_manual_labels": 102,
+    "manual_keep_labels": 68,
+    "manual_exclude_labels": 34,
+    "reviewed_chart_derivatives": 1,
+    "batch_size": 4,
+    "scope_after_calibration": "all_80000_images",
+    "decisions": [
+      "keep_candidate",
+      "exclude_candidate",
+      "needs_review"
+    ],
+    "keep": [
+      "scientific_plots",
+      "scientific_diagrams",
+      "molecular_and_crystal_schematics"
+    ],
+    "exclude_candidates": [
+      "photographs_including_human_photographs",
+      "documents",
+      "tables",
+      "logos",
+      "blank_assets",
+      "embedded_ui_screenshots",
+      "rendered_scenes_with_realistic_textures_or_environment_backgrounds"
+    ],
+    "multiple_panels": "retain_and_flag_when_all_content_is_suitable",
+    "invalid_or_uncertain_model_output": "needs_review",
+    "calibration": "Inspect false exclusions, false inclusions and a fresh sample before bulk filtering. Model labels alone do not certify cleanliness.",
+    "implementation": "scripts/screen_scientific_figures.py",
+    "policy_version": 3,
+    "response_attempts": 2,
+    "calibration_status": "200-image calibration and fresh 30-paper audit reviewed; model proposals remain fallible",
+    "zoom_policy": "zoom-v2-conservative: zoom-only objections require review; render-only flags are advisory",
+    "accelerated_backend": "separate vLLM environment and output directory; validated source checkpoints copied with provenance"
+  },
+  "deduplication": {
+    "existing_candidates": 8542,
+    "automatic_phash_exclusions": false,
+    "method": "Use existing fingerprints to generate candidates, then verify image-level content before excluding. Preserve keep-both decisions.",
+    "panel_splitting": "deferred; never crop or split raw images in place"
+  },
+  "data_splits": {
+    "status": "planned",
+    "unit": "connected_components_of_paper_ids_and_verified_or_candidate_duplicate_links",
+    "seed": 42,
+    "rule": "Freeze splits before training. Images from a paper or linked duplicate component cannot cross train/validation/test. Similarity links may group splits without implying deletion.",
+    "holdout": "Keep the 20 development images outside the final evaluation set; use independent held-out papers.",
+    "external_training_overlap": "Check against available original TikZilla training IDs, hashes and perceptual candidates; do not claim a contamination-free benchmark if unavailable."
+  },
+  "descriptions": {
+    "status": "planned",
+    "source": "caption suitable original figures with a vision-language model",
+    "include": [
+      "layout",
+      "axes_and_units",
+      "visible_text",
+      "legends",
+      "colours",
+      "relationships",
+      "panel_structure"
+    ],
+    "rule": "Do not invent unreadable labels or unobservable numeric data. Flag uncertain descriptions."
+  },
+  "reconstruction": {
+    "teacher": "nllg/EdiTikZ-9B",
+    "revision": "3068aa294b354af4c589a7f5067d3ea5368baa8e",
+    "next_scale": "initial throughput and quality batch before dataset-wide generation",
+    "initial_training_target": "1000 accepted training pairs; expand based on measured quality and held-out gains",
+    "serial_reference": {
+      "images": 20,
+      "generation_seconds": 2984.07,
+      "compiled_unchanged": 13,
+      "token_limit_reached": 4,
+      "estimated_serial_gpu_days_for_60000_images": 103.61,
+      "note": "Generation-only extrapolation, not a promised runtime. Screening, captions, judging and repairs add cost; optimized batching changes throughput."
+    },
+    "throughput_plan": "Measure optimized batched inference in a separate environment before bulk generation. Preserve the current working environment and baseline settings."
+  },
+  "pair_acceptance": {
+    "status": "planned",
+    "required": [
+      "suitable_figure",
+      "nontruncated_code",
+      "successful_compilation",
+      "rendered_content_checked_against_original",
+      "description_consistent_with_both_original_and_render"
+    ],
+    "compile_only_acceptance": false,
+    "visual_metric_only_acceptance": false,
+    "judge": "Target/render comparison with scientific-content feedback, calibrated on manually assessed examples; audit accepted and rejected samples.",
+    "repair": "Bounded compile-error and visual-feedback attempts; preserve initial and revised candidates with provenance.",
+    "external_bitmap_shortcuts": "Do not accept TikZ that simply embeds the target image.",
+    "training_record": [
+      "image_id",
+      "original_image_path",
+      "paper_id",
+      "split",
+      "description",
+      "tikz_code",
+      "render_path",
+      "teacher_revision",
+      "generation_config",
+      "screening_record",
+      "quality_assessment",
+      "acceptance_status"
+    ],
+    "ground_truth": "Generated codes are synthetic labels; retain their provenance."
+  },
+  "fine_tuning": {
+    "status": "planned",
+    "students": [
+      "nllg/TikZilla-3B",
+      "nllg/TikZilla-8B"
+    ],
+    "task": "description_to_tikz",
+    "image_input": false,
+    "method": "LoRA or QLoRA supervised fine-tuning, preserving original checkpoints",
+    "loss": "assistant completion only; do not silently truncate target programs",
+    "forgetting_control": "Compare new-data-only training with a recorded mixture including original training examples when available."
+  },
+  "evaluation": {
+    "status": "planned",
+    "comparison": "Original TikZilla vs fine-tuned TikZilla on identical held-out descriptions and generation budgets",
+    "measure": [
+      "compilation_rate",
+      "target_render_similarity",
+      "scientific_content_and_label_fidelity",
+      "human_sample_review",
+      "generation_time",
+      "performance_on_original_task"
+    ],
+    "warning": "Agreement with synthetic teacher code is not sufficient evidence of reconstruction quality."
+  }
+}
