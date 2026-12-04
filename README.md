@@ -27,7 +27,8 @@ src/arxiv_figures/
   labels.py          # Image-ID manual labels, reasons, and difficult-figure flags
   dedup.py           # Bounded-storage perceptual-hash pilot and candidate-pair gallery
   common.py          # JSONL, hashing, and bounded-path helpers
-scripts/              # Compatibility entry point
+scripts/              # Collection entry point and standalone cluster/pilot runners
+configs/              # Recorded reconstruction workflow and planned quality gates
 tests/                # Offline temporary-fixture and fake-Hub tests
 docs/                 # Runbook, screening limitations, and historical batches
 references/supervisor/# Supplied reference scripts; not active pipeline commands
@@ -64,6 +65,14 @@ For the post-collection workflow, see [curation calibration](docs/curation.md)
 and [migration recovery](docs/unified-layout.md).
 The [500-image near-duplicate pilot](docs/dedup-pilot.md) keeps fingerprints and
 small thumbnails, not a second local copy of the complete image dataset.
+
+For a complete local dataset, follow [validation and duplicate search](docs/local-validation.md),
+[reviewed exclusions](docs/duplicate-review.md), and [VLM suitability screening](docs/screening.md).
+Then use [conservative zoom reconciliation](docs/zoom-review.md) and
+[independent audits and chart crops](docs/audits-and-crops.md).
+The [EdiTikZ pilot](docs/reconstruction.md) records reconstruction and rendering;
+[vLLM screening](docs/vllm-screening.md) covers the separate accelerated environment
+and checkpoint migration. Keep the scripts together: several import sibling helpers.
 
 ## Tests
 
