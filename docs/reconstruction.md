@@ -47,3 +47,66 @@ The recorded 4B baseline compiled 12/20 unchanged outputs, with two truncated;
 scientific correctness. Review labels, numerical values, topology and geometry
 against the original. Generated code is a synthetic label, not ground truth.
 Only accepted, rendered, content-checked pairs should enter future training.
+
+## Curated 100-image continuation
+
+`scripts/run_editikz_curated.py` is a separate standalone runner; the original
+20-image baselines remain unchanged. Its `--select-only` mode selects 100 keep
+candidates deterministically with seed 42, one per paper and known duplicate
+component, excluding papers and duplicate components represented in the previous
+pilot. This sampling constraint does not certify the full dataset as deduplicated.
+It records candidate-manifest, duplicate-pair and previous-pilot hashes. The sample
+is development data, not a held-out evaluation benchmark.
+
+Selection requires `--candidates`, `--duplicate-pairs`, `--exclude-manifest`,
+`--manifest`, `--raw`, `--model`, and `--output`. Use `--derived` for the separate
+reviewed-crop dataset root (containing `images/`). `--sample-size` defaults to 100.
+The model and output arguments identify the next stage; selection imports no
+model libraries, loads no weights and copies no images.
+
+Rerun with the same manifest, raw/derived/model/output paths and `--check-only`
+to verify every original pixel hash and processor input. Then omit `--check-only`
+inside a GPU allocation. Reconstruction uses the same explicit
+`<TASK_RECONSTRUCTION>` prompt, 448-pixel bicubic preprocessing, sampling parameters
+and 4,096-token budget as the 9B baseline. This stage uses the existing Transformers
+environment, not the separate screening vLLM environment.
+
+Each completed generation is checkpointed with artifact hashes. A writer lock
+prevents concurrent runs in the same folder. Configuration changes require a new
+output. The default 105-minute soft budget stops between images and exports
+partial results; rerun the same command in a later allocation to resume. Exports
+also run after a Python exception, although abrupt scheduler termination can leave
+the exported summary stale; individual checkpoints remain available. Compilation
+and scientific-content checks are subsequent stages; the original 20-image-only
+compiler must be adapted before using it on this 100-image sample.
+
+## Isolated vLLM reconstruction benchmark
+
+`scripts/benchmark_editikz_vllm.py` imports `run_editikz_curated.py`; keep both
+scripts together. It uses the separate vLLM 0.25 environment already used for
+screening, with the local pinned EdiTikZ-9B checkpoint. It does not import outputs
+into the Transformers baseline or alter that baseline's checkpoints.
+
+The default 16 figures are sampled from verified completed baseline generations,
+balancing previously truncated and non-truncated cases when available. Thus this
+is a diagnostic speed/quality sample, not an estimate of dataset-wide acceptance.
+`--check-only` verifies model revision, baseline task/budget, image hashes and
+processor tokenization without GPU inference or output writes. The processor uses
+`use_fast=False`: globally passing `backend="pil"` also selects a video backend
+that is unavailable in this installed Transformers version.
+
+The GPU run generates the same figures sequentially and in batches of eight on
+one allocation, with prefix/multimodal caches disabled and warm-ups measured
+separately. It preserves the reconstruction task, 448-pixel bicubic inputs,
+4,096-token budget and per-image sampling seeds. Backend/library changes can still
+change text; compilation and visual review must compare results before migration.
+The 8,192-token context includes both input and output tokens. Context must not be
+set equal to the output budget alone.
+
+`configs/benchmark-editikz-vllm.sbatch` records the Alex environment setup. Export
+`ARXIV_WORKSPACE` when submitting and set a writable log path with `sbatch --output`.
+All outputs go to a new `pilot-100/vllm-benchmark-001` directory, which the script
+refuses to overwrite. Compare sequential/batched timings and output token rates
+on that GPU. Saved Transformers timings are context only because their hardware
+and library stack may differ. Startup and warm-up are reported separately from
+measured generation. The original 100-image job can remain queued independently.

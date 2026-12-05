@@ -1,5 +1,5 @@
 {
-  "status": "screening_in_progress_reconstruction_pilot_complete_training_planned",
+  "status": "first_pass_screening_complete_curated_reconstruction_pilot_in_progress_training_planned",
   "workspace": "user_supplied_workspace_outside_repository",
   "raw_dataset": "arxiv-curation/raw",
   "raw_images_mutable": false,
@@ -8,9 +8,9 @@
     "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
     "revision_policy": "pin_at_download_and_record",
     "calibration_images": 200,
-    "existing_manual_labels": 102,
-    "manual_keep_labels": 68,
-    "manual_exclude_labels": 34,
+    "existing_manual_labels": 132,
+    "manual_keep_labels": 93,
+    "manual_exclude_labels": 39,
     "reviewed_chart_derivatives": 1,
     "batch_size": 4,
     "scope_after_calibration": "all_80000_images",
@@ -39,9 +39,19 @@
     "implementation": "scripts/screen_scientific_figures.py",
     "policy_version": 3,
     "response_attempts": 2,
-    "calibration_status": "200-image calibration and fresh 30-paper audit reviewed; model proposals remain fallible",
+    "calibration_status": "200-image calibration and two independent 30-paper audits reviewed; model proposals remain fallible",
     "zoom_policy": "zoom-v2-conservative: zoom-only objections require review; render-only flags are advisory",
-    "accelerated_backend": "separate vLLM environment and output directory; validated source checkpoints copied with provenance"
+    "accelerated_backend": "separate vLLM environment and output directory; validated source checkpoints copied with provenance",
+    "coverage": "All 80000 original image IDs verified exactly once across merged screening shards",
+    "reviewed_curation": {
+      "version": "suitability-curated-002",
+      "records_including_derivative": 80001,
+      "keep_candidate": 61215,
+      "exclude_candidate": 10963,
+      "needs_review": 7823,
+      "review_conflicts": 0,
+      "certified_clean": false
+    }
   },
   "deduplication": {
     "existing_candidates": 8542,
@@ -54,7 +64,7 @@
     "unit": "connected_components_of_paper_ids_and_verified_or_candidate_duplicate_links",
     "seed": 42,
     "rule": "Freeze splits before training. Images from a paper or linked duplicate component cannot cross train/validation/test. Similarity links may group splits without implying deletion.",
-    "holdout": "Keep the 20 development images outside the final evaluation set; use independent held-out papers.",
+    "holdout": "Keep the 20-image and 100-image development samples outside the final evaluation set; use independent held-out papers.",
     "external_training_overlap": "Check against available original TikZilla training IDs, hashes and perceptual candidates; do not claim a contamination-free benchmark if unavailable."
   },
   "descriptions": {
@@ -74,8 +84,12 @@
   "reconstruction": {
     "teacher": "nllg/EdiTikZ-9B",
     "revision": "3068aa294b354af4c589a7f5067d3ea5368baa8e",
-    "next_scale": "initial throughput and quality batch before dataset-wide generation",
-    "initial_training_target": "1000 accepted training pairs; expand based on measured quality and held-out gains",
+    "task_token": "<TASK_RECONSTRUCTION>",
+    "development_sample_images": 100,
+    "development_sample_policy": "One image per paper and known candidate duplicate component, excluding prior pilot papers and linked images",
+    "next_scale": "Finish 100-image quality baseline and measure isolated sequential versus batched vLLM throughput before scaling",
+    "target_accepted_training_pairs": 10000,
+    "initial_training_target": "Staged generation towards 10000 accepted pairs; raw generation count depends on measured acceptance rate",
     "serial_reference": {
       "images": 20,
       "generation_seconds": 2984.07,
@@ -84,7 +98,17 @@
       "estimated_serial_gpu_days_for_60000_images": 103.61,
       "note": "Generation-only extrapolation, not a promised runtime. Screening, captions, judging and repairs add cost; optimized batching changes throughput."
     },
-    "throughput_plan": "Measure optimized batched inference in a separate environment before bulk generation. Preserve the current working environment and baseline settings."
+    "throughput_plan": "Measure optimized batched inference in a separate environment before bulk generation. Preserve the current working environment and baseline settings.",
+    "vllm_benchmark": {
+      "implementation": "scripts/benchmark_editikz_vllm.py",
+      "slurm_template": "configs/benchmark-editikz-vllm.sbatch",
+      "status": "implemented_measurements_and_quality_review_required",
+      "samples": 16,
+      "batch_size": 8,
+      "sampling": "Balance truncated and nontruncated verified baseline cases when available",
+      "quality_claim": "No accuracy equivalence or speedup assumed before measurement",
+      "baseline_outputs_modified": false
+    }
   },
   "pair_acceptance": {
     "status": "planned",
