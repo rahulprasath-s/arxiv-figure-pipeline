@@ -70,6 +70,8 @@ For a complete local dataset, follow [validation and duplicate search](docs/loca
 [reviewed exclusions](docs/duplicate-review.md), and [VLM suitability screening](docs/screening.md).
 Then use [conservative zoom reconciliation](docs/zoom-review.md) and
 [independent audits and chart crops](docs/audits-and-crops.md).
+Then [apply reviewed labels and crop replacements](docs/reviewed-curation.md)
+to new versioned manifests while preserving raw images and model proposals.
 The [EdiTikZ pilot](docs/reconstruction.md) records reconstruction and rendering;
 [vLLM screening](docs/vllm-screening.md) covers the separate accelerated environment
 and checkpoint migration. Keep the scripts together: several import sibling helpers.
