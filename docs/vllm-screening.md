@@ -56,3 +56,20 @@ after migration is confirmed. Do not share one output between backends.
 `screen_scientific_figures_fast.py` is the alternative Transformers wrapper: batch
 16 with CUDA out-of-memory fallback down to four, preserving compatible checkpoints.
 Neither acceleration path automatically certifies suitability or splits panels.
+
+## Independent index ranges
+
+For parallel jobs, use `--limit 0 --start-index 50000 --end-index 80000` with a
+new output directory. This selects positions 50,001–80,000 of the full runner's
+deterministic order (calibration IDs first, then seeded shuffled remaining IDs).
+It does not mean arXiv paper numbers or alphabetical file order. Keep the same
+metadata, seed and calibration labels across jobs. Each bounded output pins its
+range and selected-ID hash; rerun the identical command to resume that range.
+
+The original running job does not learn about parallel checkpoints. To avoid
+overlap, let its current time-budgeted run finish before position 50,001, then
+continue its existing output with `--limit 50000` and no range flags. Default
+configuration compatibility is preserved for that continuation. Confirm the
+progress first: a full-range job left running past the boundary would duplicate
+work. Keep shard outputs separate until a verified image-ID merge checks coverage
+and conflicting decisions; do not concatenate summaries and assume completion.

@@ -20,6 +20,24 @@ import screen_scientific_figures as screening
 from benchmark_screening_vllm import ensure_separate, response_schema, validate_reference
 
 
+def select_range(rows, limit, seed, labels, start_index=0, end_index=None):
+    """Slice the same deterministic order used by the original full-dataset run.
+
+    Indices are zero-based, with an exclusive end. Bounded jobs must use their
+    own output directories; the running full-dataset process is not modified.
+    """
+    if start_index < 0 or (end_index is not None and end_index <= start_index):
+        raise ValueError('Expected 0 <= start-index < end-index')
+    bounded = start_index != 0 or end_index is not None
+    if bounded and limit:
+        raise ValueError('Use --limit 0 with explicit index ranges')
+    ordered = screening.select_rows(rows, limit, seed, labels)
+    stop = len(ordered) if end_index is None else end_index
+    if start_index >= len(ordered) or stop > len(ordered):
+        raise ValueError('Index range is outside the selected dataset')
+    return ordered[start_index:stop]
+
+
 def copy_valid_checkpoints(reference,output,by_id,reference_hash,expected_revision):
     receipt={'imported':0,'skipped_invalid_responses':0,'skipped_unknown_ids':0,
              'source_records_modified':0,'reference_config_sha256':reference_hash}
@@ -97,7 +115,7 @@ def run(args):
         if value['image_id'] in labels or value['decision'] not in {'keep','exclude'}:
             raise ValueError('Expected unique manual keep/exclude labels')
         labels[value['image_id']]=value['decision']
-    selected=screening.select_rows(metadata,args.limit,args.seed,labels)
+    selected=select_range(metadata,args.limit,args.seed,labels,args.start_index,args.end_index)
     by_id={row['image_id']:row for row in selected}
     if any(not re.fullmatch(r'[0-9a-f]{64}',ident) for ident in by_id):
         raise ValueError('Expected SHA256 image IDs')
@@ -137,6 +155,12 @@ def run(args):
             'raw':str(raw),'prompt':screening.PROMPT,'engine_args':engine_args,
             'schema':response_schema(),'max_output_tokens':384,'seed':args.seed,
             'packages':{name:version(name) for name in ('vllm','torch','transformers','Pillow')}}
+    # Keep default config identical to existing full-dataset checkpoints.
+    # Pin bounded jobs so changing their range cannot silently reuse a shard.
+    if args.start_index != 0 or args.end_index is not None:
+        config['selection']={'start_index':args.start_index,'end_index':args.end_index,
+                             'selected_ids_sha256':screening.sha256(
+                                 '\n'.join(row['image_id'] for row in selected).encode())}
     output.mkdir(parents=True,exist_ok=True)
     with (output/'.writer.lock').open('a') as lock:
         try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -215,6 +239,8 @@ if __name__=='__main__':
     for name in ('raw','model','reference','calibration-labels','output'):
         parser.add_argument('--'+name,type=Path,required=True)
     parser.add_argument('--limit',type=int,default=0)
+    parser.add_argument('--start-index',type=int,default=0,help='Zero-based offset in deterministic screening order')
+    parser.add_argument('--end-index',type=int,help='Exclusive end in deterministic screening order')
     parser.add_argument('--expected-count',type=int,default=80000)
     parser.add_argument('--seed',type=int,default=42)
     parser.add_argument('--request-batch',type=int,default=64)

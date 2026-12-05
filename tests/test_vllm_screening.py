@@ -16,6 +16,22 @@ finally:sys.path.pop(0)
 
 
 class VllmScreenTests(unittest.TestCase):
+    def test_ranges_partition_original_order_without_overlap_or_omissions(self):
+        rows=[{'image_id':str(i)} for i in range(20)]
+        labels={'3':'keep','7':'exclude'}
+        whole=runner.screening.select_rows(rows,0,42,labels)
+        first=runner.select_range(rows,0,42,labels,0,12)
+        last=runner.select_range(rows,0,42,labels,12,20)
+        self.assertEqual(first+last,whole)
+        self.assertFalse({r['image_id'] for r in first}&{r['image_id'] for r in last})
+        self.assertEqual(runner.select_range(rows,0,42,labels),whole)
+
+    def test_invalid_or_ambiguous_ranges_are_rejected(self):
+        rows=[{'image_id':str(i)} for i in range(20)]
+        for start,end,limit in ((-1,10,0),(10,10,0),(0,21,0),(20,None,0),(5,10,10)):
+            with self.subTest(start=start,end=end,limit=limit),self.assertRaises(ValueError):
+                runner.select_range(rows,limit,42,{},start,end)
+
     def record(self,letter='a'):
         value=dict(category='plot',has_photograph=False,has_human_photograph=False,
                    has_screenshot=False,has_rendered_scene=False,panel_layout='single',
