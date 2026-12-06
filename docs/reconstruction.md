@@ -110,3 +110,103 @@ refuses to overwrite. Compare sequential/batched timings and output token rates
 on that GPU. Saved Transformers timings are context only because their hardware
 and library stack may differ. Startup and warm-up are reported separately from
 measured generation. The original 100-image job can remain queued independently.
+
+## Original 100-output audit (6 December 2026)
+
+The untouched EdiTikZ-9B baseline produced 100 outputs with a 4,096-token budget.
+All original code/raw-text artifact hashes were verified. Of these, 53 compiled
+and 47 failed compilation. The failures include all 39 truncated outputs and
+eight other compilation failures; these are overlapping technical counts, not
+additional disjoint groups.
+
+An assistant visual audit of the 53 compiled renders found one provisional as-is
+pass (pilot 76), five near-matches requiring corrections, and 47 major visual or
+scientific failures. The provisional pass still requires human confirmation.
+Manual repairs, feedback retries and benchmark derivatives were excluded. Common
+errors include changed units, wrong values/trends, omitted panels, altered
+connections and overlapping text. Successful compilation is not a quality label.
+
+This finding applies to the tested configuration and selected development cases.
+It does not establish that EdiTikZ cannot reconstruct any scientific figure or
+estimate the usable fraction of all collected images. No automatic 10,000-pair
+generation or downstream fine-tuning is justified by this pilot alone.
+
+## Description-first development experiments
+
+The next experiment separates image understanding from TikZ generation. The
+[VFIG paper](https://arxiv.org/html/2603.24575v2) describes an image-plus-description
+generation pipeline for SVG. Using this approach for TikZ is an experiment, not
+a reproduced SVG result or a demonstrated improvement in our setting.
+
+The three new runners are separate stages, not replacements for previous files:
+
+| Runner | Scope | Output |
+| --- | --- | --- |
+| `describe_reconstruction_figures.py` | 20 cases, 10 plots and 10 diagrams | Full-image descriptions |
+| `retry_descriptions_crops.py` | Five development cases; overview plus two focus crops each | 15 structured observations |
+| `extract_figure_tasks.py` | The same five cases, narrow independent requests | 16 task-specific extractions |
+
+Keep these scripts and `run_editikz_curated.py` together: they import sibling
+helpers. Use the isolated vLLM environment, the pinned local
+`Qwen/Qwen2.5-VL-7B-Instruct` checkpoint and its adjacent revision JSON. The
+recorded environment used vLLM 0.25.0, PyTorch 2.11.0, Transformers 5.26.0 and
+Pillow 13.0.0. These are recorded versions, not a portable dependency lock.
+
+All stages verify original pixel identities and preserve source descriptions.
+Description-first sample selection uses seed 20261206, distinct papers and no
+audit-verdict-based selection. This is a development subset of the existing
+pilot, not a fresh held-out test. The captioner sees dynamically processed RGB
+originals rather than the EdiTikZ 448-pixel square representation.
+
+The first description pass saved 20 untruncated outputs. Assistant review found
+one provisionally usable with advisories, one needing minor corrections, three
+moderate and 15 major corrections. The five-case crop retry saved 15 outputs;
+three invalid JSON responses were exactly the three truncated views of image 65.
+Review of the remaining 12 found nine with factual errors, one needing revision
+and two useful text-only fragments. No complete five-case retry bundle was
+accepted as-is. Correct fragments do not make a whole description valid.
+
+The 16-task runner is prepared and unit-tested but has not yet been run on the
+GPU or factually evaluated. It requests one curve, one panel's printed bar
+values, labels, region geometry or connections per call. Schemas limit array
+sizes and omit unnecessary narrative fields; output budgets are 256-1,280 tokens
+per request. Shorter structured output may reduce truncation but does not
+guarantee accurate values or connections. Crops and selectors are review-guided
+development annotations, not an automatic segmentation method. They contain no
+manually corrected numerical answers.
+
+### Preflight and preservation
+
+Use `--check-only` before inference. It loads the processor, verifies image and
+checkpoint identities, and tokenizes inputs without loading model weights or
+writing output files. Remove that flag only inside a suitable BF16 GPU allocation.
+On Alex, activate the isolated vLLM environment so `ninja` is on PATH and load the
+CUDA toolkit matching that environment's PyTorch build (recorded: CUDA 13.0.2).
+
+For the task-specific runner, use paths outside this Git checkout:
+
+```bash
+python scripts/extract_figure_tasks.py \
+  --manifest /data/description-first-manifest.jsonl \
+  --raw /data/raw \
+  --model /models/Qwen2.5-VL-7B-Instruct \
+  --previous /data/description-first-001/descriptions \
+  --protect /data/description-first-001/descriptions-crops-001 \
+  --output /data/description-first-001/extractions-small-001 \
+  --check-only
+```
+
+Supply `--derived` if selected sources include reviewed crops. Additional
+`--protect` arguments pin other previous output directories. New outputs cannot
+overlap protected input trees. Each runner uses a writer lock and configuration
+hashes; rerun identical settings to resume, and use a new directory when settings
+change. Failed/truncated checkpoints remain recorded rather than being silently
+replaced. The runtime budget stops between requests, not during a generation.
+
+Completeness and schema validity are technical checks only. Inspect text, units,
+numeric values, curve styles, panel layout and connectivity against originals
+before using any extraction for generation. No stage generates TikZ, accepts
+training pairs or treats assistant correction notes as fully automated output.
+Keep manifests, crop recipes, JSON responses, review galleries, rendered images,
+model weights and credentials outside Git. Only code, tests and these aggregate
+experiment notes belong in the repository.
