@@ -17,6 +17,9 @@ htmlcov/
 *.jpg
 *.jpeg
 *.pdf
+# Only the explicitly selected report illustrations belong in Git.
+!docs/reports/reconstruction-methods/assets/*.png
+!docs/reports/reconstruction-methods/assets/*.jpg
 *.source
 *.part
 *.tmp

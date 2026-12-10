@@ -1,0 +1,53 @@
+{
+  "source_artifact": "tikz-reconstruction/pilot-100/baseline-usability-audit-001/summary.json",
+  "original_sha256": "c85774af64390ccb051beed5ae1504b5b6ce1f77c147c68ae2858f8daeaf615d",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "audit_date": "2026-12-06",
+    "original_outputs": 100,
+    "baseline_artifacts_hash_verified": 100,
+    "compiled": 53,
+    "compilation_failed": 47,
+    "truncated": 39,
+    "verdict_counts": {
+      "rejected_truncated": 39,
+      "rejected_visual_or_scientific": 47,
+      "rejected_compilation": 8,
+      "needs_correction": 5,
+      "provisionally_usable": 1
+    },
+    "provisionally_usable_ids": [
+      76
+    ],
+    "needs_correction_ids": [
+      40,
+      49,
+      69,
+      75,
+      98
+    ],
+    "manual_repairs_or_retries_included": false,
+    "original_files_modified": 0,
+    "reviewer": "assistant_visual_audit",
+    "human_confirmation": "pending",
+    "criteria": [
+      "Complete untruncated program that compiles",
+      "Essential panels, series, topology and content preserved",
+      "Scientific labels, units and scales preserved",
+      "No major numerical/trend/uncertainty errors",
+      "No severe overlap or missing essential content; font/style differences alone tolerated"
+    ],
+    "limitations": [
+      "Raster visual audit, not recovery of underlying scientific data",
+      "One curated diverse pilot; not a population-wide quality estimate",
+      "Compilation failures assessed as unusable as-is without counting hypothetical repairs",
+      "Provisional visual pass still needs human confirmation"
+    ],
+    "input_provenance": {
+      "baseline_results_sha256": "9efc48b084fa74df7f510733740e08d237929acf617c8158263581494207c24b",
+      "compilation_results_sha256": "de4011c33288a2093b25976b35ce4e57189bc4ecdafbe9364d679d2c7e002554",
+      "baseline_artifacts_verified": 100,
+      "manual_repairs_or_retries_included": false
+    }
+  }
+}

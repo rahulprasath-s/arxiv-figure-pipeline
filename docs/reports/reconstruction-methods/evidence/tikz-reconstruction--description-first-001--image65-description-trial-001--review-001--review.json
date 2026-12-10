@@ -1,0 +1,51 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/review-001/review.json",
+  "original_sha256": "445539a56ad441803fb246ad4db6a8b47e260f80d14f6441a58f7b99ba75118a",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "image": 65,
+    "comparison": "Fresh same-backend image-only control versus image plus mechanically normalized 27B description",
+    "review_method": "Assistant visual inspection of original and both one-page renders, plus unchanged source code inspection",
+    "findings": {
+      "image_only": {
+        "compiled": true,
+        "truncated": false,
+        "scientific_issues": [
+          "Incorrect categories: V4/via GPT3.5 replaces VA/w/o GRPO; Qwen label altered.",
+          "Incorrect right axis: Affectivity Index (1-5) replaces Neutrality Score.",
+          "Left first value 29.95 replaces 28.9; second 44.12 replaces 44.1.",
+          "Annotations lose precision on right: 2.9, 3, 3.8 replace 2.91, 3.04, 3.75."
+        ],
+        "render_issues": [
+          "Overlapping titles and axis labels.",
+          "Four left bars instead of three: gray and red duplicate of third category.",
+          "Missing right third category tick label.",
+          "Canvas/panel proportions differ markedly from original."
+        ],
+        "accepted_training_pair": false
+      },
+      "image_plus_description": {
+        "compiled": true,
+        "truncated": false,
+        "improvements": [
+          "All six underlying values exactly preserved: 28.9, 44.1, 60.0; 2.91, 3.04, 3.75.",
+          "Category strings and both y-axis labels corrected.",
+          "Right printed value precision preserved."
+        ],
+        "render_issues": [
+          "Overlapping panel titles.",
+          "Four left bars instead of three: third value duplicated in gray and red.",
+          "Bar grouping and insufficient x padding clip outer bars at panel borders.",
+          "Right third category tick label missing.",
+          "Left annotations omit percent signs; orange source bars become bright red.",
+          "Canvas/panel proportions differ markedly from original."
+        ],
+        "accepted_training_pair": false
+      }
+    },
+    "conclusion": "Description conditioning improves numerical and textual fidelity on this one figure, but neither output is usable unchanged. This single case does not establish performance across the dataset.",
+    "previous_files_verified_unchanged": 203,
+    "code_repairs_applied": 0,
+    "accepted_training_pairs": 0
+  }
+}

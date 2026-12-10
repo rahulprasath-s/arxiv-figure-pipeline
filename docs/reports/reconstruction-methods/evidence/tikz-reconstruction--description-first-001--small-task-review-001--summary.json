@@ -1,0 +1,106 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/small-task-review-001/summary.json",
+  "original_sha256": "458ed9befaf971a56f8b8c4a2de9052abb440fb1752a3fa53ab56391f990f187",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "review_date": "2026-12-07",
+    "reviewed_images": 5,
+    "reviewed_tasks": 16,
+    "response_hashes_verified": 16,
+    "valid_json": 16,
+    "invalid_json": 0,
+    "truncated": 0,
+    "task_verdicts": {
+      "pass_for_task": 2,
+      "pass_with_advisory": 1,
+      "factual_errors": 8,
+      "needs_revision": 5
+    },
+    "pass_for_task": [
+      "017-layout",
+      "091-arrow_formulas"
+    ],
+    "pass_with_advisory": [
+      "017-legend"
+    ],
+    "needs_revision": [
+      "062-boxes",
+      "062-groups",
+      "065-left_bar_values",
+      "065-right_bar_values",
+      "091-arrow_geometry"
+    ],
+    "factual_errors": [
+      "017-blue_solid",
+      "017-blue_dashed",
+      "017-red_solid",
+      "017-red_dashed",
+      "030-left_geometry",
+      "030-right_geometry",
+      "062-connections",
+      "091-regions"
+    ],
+    "complete_image_descriptions_accepted": 0,
+    "training_pairs_accepted": 0,
+    "tikz_generated": 0,
+    "previous_versions_modified": 0,
+    "previous_gpu_pinned_files_matched": 43,
+    "comparison": [
+      {
+        "pilot_number": 17,
+        "previous": "Two-panel layout invented; legend styles reversed; curve values unreliable.",
+        "current": "Single-panel layout and legend styles corrected; all four curve requests still invent/misassign numeric samples.",
+        "assessment": "Partial factual improvement in layout/legend; no reliable quantitative reconstruction.",
+        "complete_image_description_accepted_as_is": false
+      },
+      {
+        "pilot_number": 30,
+        "previous": "Wrong zero-valued tables and incorrect fill boundaries.",
+        "current": "Coordinates replaced by literal pixel_estimated strings; ceiling bend/fill boundaries still absent or wrong.",
+        "assessment": "No demonstrated geometry improvement; placeholders are not recovered coordinates.",
+        "complete_image_description_accepted_as_is": false
+      },
+      {
+        "pilot_number": 62,
+        "previous": "Overview main chain mostly correct; lower crop split internal text into fictitious boxes.",
+        "current": "Real box text is grouped correctly, but node positions wrong; duplicate branch names/directions and missing ellipsis path remain.",
+        "assessment": "Better than the previous lower crop; not a clear improvement over all prior overview content.",
+        "complete_image_description_accepted_as_is": false
+      },
+      {
+        "pilot_number": 65,
+        "previous": "All three JSON responses truncated. Overview prefix already held six correct printed values.",
+        "current": "Both outputs complete with 6/6 correct printed category/value mappings; both still call vertical bars horizontal.",
+        "assessment": "Clear completeness improvement; printed-value fidelity preserved, orientation error persists.",
+        "complete_image_description_accepted_as_is": false
+      },
+      {
+        "pilot_number": 91,
+        "previous": "Formula fragments correct; invented graph edges and wrong label placement.",
+        "current": "Both rho formulas correct; no invented arrow-to-text edge, but nesting and endpoint/label geometry remain wrong or underspecified.",
+        "assessment": "Partial structural improvement; no complete accepted geometry.",
+        "complete_image_description_accepted_as_is": false
+      }
+    ],
+    "technical_comparison": {
+      "previous_valid_json": 12,
+      "previous_total": 15,
+      "previous_truncated": 3,
+      "current_valid_json": 16,
+      "current_total": 16,
+      "current_truncated": 0
+    },
+    "factual_comparison_conclusion": "Partial factual gains in panel count, legend mapping and separating box text. Numerical curve extraction and geometry remain unreliable; no full-image bundle passes as-is.",
+    "comparison_limits": [
+      "Task definitions, number, schemas and prompt lengths differ, so pass fractions across runs are not directly comparable accuracy estimates.",
+      "This is assistant review of a five-image development sample using verified-source previews, not independent human-validated benchmark accuracy.",
+      "Both shorter outputs and narrower task prompts changed; this review does not isolate a causal contribution of each change.",
+      "Pass-for-task applies only to requested content, never to the whole figure or a training pair."
+    ],
+    "input_hashes": {
+      "observations_jsonl": "0372150b824d858f9b0dd019bf5960cdfdcba69e534576928b6a1914177d295d",
+      "run_config": "40b4482e9f202959ca3d008b94e6ae2aee6a7a59e98e6fd90ee4ded0fce9d149",
+      "previous_review": "4963941b239895bb2457f85d125a89bff04352d69b68130f1c09905caefe5972"
+    }
+  }
+}

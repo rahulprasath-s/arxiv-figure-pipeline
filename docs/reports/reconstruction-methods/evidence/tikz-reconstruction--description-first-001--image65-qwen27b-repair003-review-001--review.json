@@ -1,0 +1,72 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-repair003-review-001/review.json",
+  "original_sha256": "b171f657371afdeb3e42d0aa0e86daec97b042729e2cbb1daabfccaf12baeb77",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "pilot_number": 65,
+    "model_id": "Qwen/Qwen3.5-27B",
+    "model_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+    "compile_status": "compiled",
+    "pdf_pages": 1,
+    "render_available": true,
+    "token_limit_reached": false,
+    "fixed": [
+      "The previous second-axis coordinate-parsing failure was removed; the unchanged repair compiles to a one-page PDF.",
+      "Both panels retain the correct six values: 28.9, 44.1, 60.0; 2.91, 3.04, 3.75.",
+      "Exactly three bars per panel, with the third bar orange-red; the invalid overlay node was replaced with a colored data series.",
+      "Panel titles and y-axis labels are correct and no longer overlap."
+    ],
+    "remaining_issues": [
+      {
+        "severity": "major",
+        "issue": "VA (Full) category label is missing from BOTH panels.",
+        "source_evidence": "xtick=data derives ticks from the first gray series, which has only two categories."
+      },
+      {
+        "severity": "major",
+        "issue": "The outer bars are clipped at panel boundaries, and bars are offset from category ticks.",
+        "source_evidence": "Separate gray/red ybar series apply grouping offsets; x padding does not cover the full outer bars."
+      },
+      {
+        "severity": "moderate",
+        "issue": "Method x-axis labels are missing in both panels."
+      },
+      {
+        "severity": "moderate",
+        "issue": "Left annotations show 28.9, 44.1 and 60 without percent signs; the source has 28.9%, 44.1%, 60.0%."
+      },
+      {
+        "severity": "minor",
+        "issue": "Right y-axis labels show 0, 2 and 4 rather than the original integer ticks 0 through 5."
+      },
+      {
+        "severity": "minor",
+        "issue": "Fonts, panel spacing, bar widths/colors and grid styling differ; the reconstruction adds vertical grid lines."
+      }
+    ],
+    "assessment": "Automatic compiler repair succeeded, but major visual/label errors remain; not accepted as a training pair.",
+    "review_method": "Assistant visual comparison of full original image and all pages of the unchanged one-page repaired output, with source checks.",
+    "manual_code_repairs_applied": 0,
+    "accepted_training_pairs": 0,
+    "previous_local_files_verified_unchanged": 281,
+    "alex_protected_hashes_matched_locally": 20,
+    "alex_protected_files_not_available_locally": [
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-qwen27b-compiler-repair-001/run_config.json",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-qwen27b-compiler-repair-002/run_config.json"
+    ],
+    "initial_compile_attempts": [
+      {
+        "folder": "image65-qwen27b-repair003-compilation-001",
+        "outcome": "environment error: sandbox denied Tectonic cache access"
+      },
+      {
+        "folder": "image65-qwen27b-repair003-compilation-002",
+        "outcome": "environment error: cached TeX format resources missing"
+      },
+      {
+        "folder": "image65-qwen27b-repair003-compilation-003",
+        "outcome": "compiled after fetching required TeX resources; same program bytes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source_artifact": "tikz-reconstruction/pilot-100/baseline-mirror/summary.json",
+  "original_sha256": "a745edd2e78840e17329bca4ec75713dd3fbb6aab6a987265b68adabff3304e6",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "pilot_images": 100,
+    "saved_generations": 100,
+    "remaining_images": 0,
+    "complete": true,
+    "task": "reconstruction",
+    "token_limit_reached": 39,
+    "complete_document_markers": 61,
+    "compilation_status": "not_run",
+    "visual_review_status": "pending",
+    "note": "Saved code is an unverified reconstruction, not ground-truth TikZ."
+  }
+}

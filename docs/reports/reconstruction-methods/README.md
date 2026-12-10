@@ -1,0 +1,20 @@
+# Scientific figure reconstruction: experimental reports
+
+Prepared 10 December 2026 for discussion with the research supervisor and later
+presentation development.
+
+| Report | Evidence and outcome |
+| --- | --- |
+| [Method 1: direct image-to-TikZ](01-direct-image-to-tikz.md) | 100 original EdiTikZ-9B outputs; 53 compiled, 1 provisionally usable, 5 needing correction. |
+| [Method 2: description-first reconstruction](02-description-first-reconstruction.md) | Description-stage evaluations and an image 65 generation/repair case study; partial improvements but no accepted pair in the reviewed results. |
+
+Each report contains example figures, failure explanations, limitations and a
+PowerPoint slide outline. Do not equate compilation with scientific correctness,
+or treat development-case counts as independent benchmark accuracy. The latest
+follow-up repair is explicitly unreviewed at the report cutoff.
+
+`assets/` contains only the 11 referenced illustrations. `evidence/` contains small
+JSON snapshots of the saved audits/configurations with machine-specific path
+prefixes removed. Original source-artifact hashes are retained for traceability;
+these snapshots are not model outputs, credentials or full datasets. The original
+experiment folders remain outside the repository and unchanged.

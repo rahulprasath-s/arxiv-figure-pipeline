@@ -1,0 +1,2315 @@
+{
+  "source_artifact": "tikz-reconstruction/pilot-100/validation-baseline-100/compilation_results.jsonl",
+  "original_sha256": "de4011c33288a2093b25976b35ce4e57189bc4ecdafbe9364d679d2c7e002554",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": [
+    {
+      "pilot_number": 1,
+      "image_id": "49a6413610297d256213d58a0b74d7c8b28daa323ddae75aa420750e25b52237",
+      "token_limit_reached": true,
+      "source_sha256": "ccc2ffb052191fd0d70742846e616f33f0bccb2632a32def80f4d290b2bf4740",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/01",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/01/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.574,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 2,
+      "image_id": "b258a3d23a148b371fff34b20a162e27f54f6e4ee79479a5816817dbd9615be8",
+      "token_limit_reached": false,
+      "source_sha256": "8849b999ab0926f26b42360f30e63a0aca6edea3f333b1eef582dfaeb5ef0eba",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/02",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/02/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.087,
+      "compiler_errors": [],
+      "pdf_file": "pdf/02/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/02-reconstructed.png"
+    },
+    {
+      "pilot_number": 3,
+      "image_id": "6d19ca069864b975e0f3cdbaa712d355853eaf50ef8f441feef36aee3b7f7265",
+      "token_limit_reached": false,
+      "source_sha256": "47cb30968b6a711aced44f6fe349a38027b4938d568ed45e409616bcfadcb089",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/03",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/03/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.215,
+      "compiler_errors": [],
+      "pdf_file": "pdf/03/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/03-reconstructed.png"
+    },
+    {
+      "pilot_number": 4,
+      "image_id": "02fd092c6e5113d98c9b7101682cf0ff1efeb6975ed1d6b10964abb0110d3799",
+      "token_limit_reached": false,
+      "source_sha256": "31448c02aea2ff6cad9a63e3186582614bc6e2137496bc0dd5ac030bac4ec340",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/04",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/04/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.787,
+      "compiler_errors": [],
+      "pdf_file": "pdf/04/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/04-reconstructed.png"
+    },
+    {
+      "pilot_number": 5,
+      "image_id": "f3779b0ded555503bf0a1c023afded06de1c1e977c36e94dc51bb0cbcde6d44c",
+      "token_limit_reached": true,
+      "source_sha256": "668a60a8c3b463c8b188c85acfe9e1d7aa053e23cecac818db908d4b40a896a8",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/05",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/05/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.582,
+      "compiler_errors": [
+        "error: figure.tex:275: Package xcolor Error: Undefined color `darkblue'.",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package xcolor Error: Undefined color `darkblue'.",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 6,
+      "image_id": "91a043c93cf7c8fee7765284bbf0baa39feda82f8626f63a6abe729fc7938f5a",
+      "token_limit_reached": false,
+      "source_sha256": "3991a1303447c240d2bb95da8c6eab95aa40944affb5f91218a6f80bb0b8f36d",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/06",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/06/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.341,
+      "compiler_errors": [],
+      "pdf_file": "pdf/06/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/06-reconstructed.png"
+    },
+    {
+      "pilot_number": 7,
+      "image_id": "04c217a81100631fc09f51a34027e29e2cc7234e5100a0b693f6b85f494d0699",
+      "token_limit_reached": false,
+      "source_sha256": "49dbfacf278a390e84e363fc6bd605c50af5368f70d39dbadb032091bc0101bb",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/07",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/07/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.995,
+      "compiler_errors": [],
+      "pdf_file": "pdf/07/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/07-reconstructed.png"
+    },
+    {
+      "pilot_number": 8,
+      "image_id": "f385294a1f32ef56de7346c1ece1b263e99c6ea0d1b63e5f43163e45a332f5c0",
+      "token_limit_reached": false,
+      "source_sha256": "ba69193e7568cb5976f1ad0a91b4a779d7b2368fc5aae153f4dbc34261eacab8",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/08",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/08/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.825,
+      "compiler_errors": [],
+      "pdf_file": "pdf/08/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/08-reconstructed.png"
+    },
+    {
+      "pilot_number": 9,
+      "image_id": "cb937090f293c3c955c2a05dca203ad28ffb7ad8ebc1567d0d6c328b81c54d37",
+      "token_limit_reached": false,
+      "source_sha256": "296664676cdb33ff8fd02e9d1cb85b9271ecc8b15f712fe1fc4823a43f5a1503",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/09",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/09/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.904,
+      "compiler_errors": [],
+      "pdf_file": "pdf/09/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/09-reconstructed.png"
+    },
+    {
+      "pilot_number": 10,
+      "image_id": "973bd087f8af7a8b073de7352527311eb165fe48d1884264d9e28547847c4779",
+      "token_limit_reached": true,
+      "source_sha256": "adef565c023990de6912365afc0b2d2bc34002d19a8ecac7cdcbc9f075f72a3b",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/10",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/10/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.335,
+      "compiler_errors": [
+        "error: figure.tex:20: Package color Error: Argument `-0.2' not in range [0,1].",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package color Error: Argument `-0.2' not in range [0,1].",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 11,
+      "image_id": "9d2193ad531c3f0bacddba5b8d741ea8ecf34042adb7b95a09645a6ccb1b585b",
+      "token_limit_reached": false,
+      "source_sha256": "814b4d89ae54d00eea9890ecb78b68ade777ed4703d18b5c1f3ef45354d6b2df",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/11",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/11/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 2.097,
+      "compiler_errors": [
+        "error: figure.tex:242: Missing = inserted for \\ifnum",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 12,
+      "image_id": "a980b1b0e76aba42e0d90242bc286390b7c483e18d8fc86cc380278cfe47a643",
+      "token_limit_reached": false,
+      "source_sha256": "b02407b73d2377ada6b6e373ad83ae8d5ff38222549bd9bfb9a7be2afd20272a",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/12",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/12/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.87,
+      "compiler_errors": [],
+      "pdf_file": "pdf/12/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/12-reconstructed.png"
+    },
+    {
+      "pilot_number": 13,
+      "image_id": "5d2744b16e00b75bc2fb3b6f4a63c5e1f5516ed1c320e325bd69837a1356aa8c",
+      "token_limit_reached": true,
+      "source_sha256": "1eac5942e4399273ab63b9df7cafbc0b74a48360703316d50386fa299c481fca",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/13",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/13/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 1.057,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\XC@definecolor",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 14,
+      "image_id": "6f8461d08d60a1e21f4a048cb19c0a08c416a8a7ef2574cd43757e5a570fad08",
+      "token_limit_reached": false,
+      "source_sha256": "4f0d8789d0d8f05405338e170cc8474d8c8da0bcbf3dc443c68b2d0454cafd75",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/14",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/14/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.612,
+      "compiler_errors": [],
+      "pdf_file": "pdf/14/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/14-reconstructed.png"
+    },
+    {
+      "pilot_number": 15,
+      "image_id": "29cb856641ceadd1d98e1188c9afb7ab7d865484f70540967ee3b4ceb97d45e6",
+      "token_limit_reached": true,
+      "source_sha256": "ccbe349a976bee9587b89fd1044903573a02290fc4a115d0294e2fa56b150359",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/15",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/15/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.345,
+      "compiler_errors": [
+        "error: figure.tex:70: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 16,
+      "image_id": "ce682ac68ec3459e614346d01711f9c60d516f5d01d4175ceea8a48054e4fcf8",
+      "token_limit_reached": false,
+      "source_sha256": "e3f6247340712d34360ad599e1b46b6cc557952f4b19cd7ce1e6e15209edd510",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/16",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/16/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.432,
+      "compiler_errors": [],
+      "pdf_file": "pdf/16/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/16-reconstructed.png"
+    },
+    {
+      "pilot_number": 17,
+      "image_id": "d361da70783fdd807cf7a926645f87f325338910a08304809f45d01dab581a20",
+      "token_limit_reached": false,
+      "source_sha256": "1c784a8ebe08131f03d1b4ba7df01f30a68beb2445aaf7e920f7116b853a1c52",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/17",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/17/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.888,
+      "compiler_errors": [],
+      "pdf_file": "pdf/17/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/17-reconstructed.png"
+    },
+    {
+      "pilot_number": 18,
+      "image_id": "a9003eb08ed05badc20c372b43b43ec3516de448bfc3b73afdc372c468e59efb",
+      "token_limit_reached": true,
+      "source_sha256": "c2d54234bc1f711697d43a3d3954b679164e91b2aec8a01204240b2a4a91355a",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/18",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/18/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.345,
+      "compiler_errors": [
+        "error: !Emergency stop",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 19,
+      "image_id": "5da73e65427002bab71874934c2730a6066ce9bf6951195419313f74ab8c2d3f",
+      "token_limit_reached": true,
+      "source_sha256": "c62b18c5fc28c12ed62ccbbc71646c84dda48de7a15f0c84f4c8d19d46891621",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/19",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/19/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.343,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@@environment@axis",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 20,
+      "image_id": "f7caa6e7bb562c9a127b61f0e278ef09058d7cb71deea57c6d2b4ce7e6875b23",
+      "token_limit_reached": true,
+      "source_sha256": "727770f5404801ea6b686b18be47f1a58e36689bd19556747a598f1352d373fc",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/20",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/20/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.357,
+      "compiler_errors": [
+        "error: figure.tex:52: Package pgfplots Error: Sorry, the color component value 'black' is no number. Did you mean 'color=black'? The error occured near `rgb(0pt)=(black) (color no 0)  (color no 0) '.",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package pgfplots Error: Sorry, the color component value 'black' is no number",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 21,
+      "image_id": "03cd1140362add0dd1726e160cbb69942321c5720181eac7b81ef5f33e3489e6",
+      "token_limit_reached": true,
+      "source_sha256": "a92884e34518b5ff2e1dd8d1fbfdfd6ba532917416deb3a7c7b9e68f06200f23",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/21",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/21/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.394,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@addplotimpl",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 22,
+      "image_id": "0712263bcbdf9235e1516e5fb2d02b5bb7d6a3d265eae0495d1406c444908aba",
+      "token_limit_reached": true,
+      "source_sha256": "62952c0263b7a10dc345d886dd665c0279233e9236e53ed24bc7c5dfc4b43c79",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/22",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/22/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.426,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 23,
+      "image_id": "52bc7189287702cc8f84bc3ff159ac08674867bf3373737def40f00065abd284",
+      "token_limit_reached": true,
+      "source_sha256": "7c1b35cd299aacd0fdcb545d19cd792b3f6243d908b61cc0e2476559fc2a8bda",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/23",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/23/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 2.315,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfutil@next",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 24,
+      "image_id": "3c62e2a12accb96d7b5356727335e70e2f7eed2f356a402e2bb9114a01f6c966",
+      "token_limit_reached": false,
+      "source_sha256": "f71c980b7f647f62ec68ef50a9612551e4ff534f3a210e0fcec18e212184b1a1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/24",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/24/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.866,
+      "compiler_errors": [],
+      "pdf_file": "pdf/24/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/24-reconstructed.png"
+    },
+    {
+      "pilot_number": 25,
+      "image_id": "0510d89a8eefd25f630ee410c6fea724bfe7349569ca93c8ad2fa8f5dc9f334b",
+      "token_limit_reached": true,
+      "source_sha256": "bd471383a2efd1daebecd33bdb1cae986ecf6d2bdb0cbc62a746a0ecb826dc6c",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/25",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/25/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 1.542,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@addplotimpl@coordinates",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 26,
+      "image_id": "fdf405554d28c1e7921ba2026c4281936b40ca32d507f5e709a8f5454c8a7840",
+      "token_limit_reached": false,
+      "source_sha256": "03daed79c01f5a7b230f324d4a26f86f6b540eded0cb14f11c50189f328cb346",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/26",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/26/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.834,
+      "compiler_errors": [],
+      "pdf_file": "pdf/26/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/26-reconstructed.png"
+    },
+    {
+      "pilot_number": 27,
+      "image_id": "b7fa4c6709873a5b0925051a824454388cd72c986269fcc1043f092133cc5bda",
+      "token_limit_reached": true,
+      "source_sha256": "56ddae8f8ff98bda7fab6928dfb30c286db11ff9a0caa10ba3cc7291829f18a5",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/27",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/27/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.589,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@@environment@axis",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 28,
+      "image_id": "7933690227fc197ac201432d7e3fca66439d494439d2000925e2abbced0915bf",
+      "token_limit_reached": false,
+      "source_sha256": "af4d148d82c02a8db64bfde1434433eb9497199e2d3bfa7c9bb023acbf883316",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/28",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/28/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.392,
+      "compiler_errors": [],
+      "pdf_file": "pdf/28/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/28-reconstructed.png"
+    },
+    {
+      "pilot_number": 29,
+      "image_id": "b9f7c2774eb4663e729c8ff0c32391948ed4afe541a7a59b4509a3617d4188e8",
+      "token_limit_reached": false,
+      "source_sha256": "d7017e0b5ac83d2a5fbd6bcfef041f53bddd26193385c16ca935402df50fdff4",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/29",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/29/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.957,
+      "compiler_errors": [],
+      "pdf_file": "pdf/29/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/29-reconstructed.png"
+    },
+    {
+      "pilot_number": 30,
+      "image_id": "cb780c77f80537a849489e5607f46de3cf115b25b0d2484a56cc32e737ef24e4",
+      "token_limit_reached": false,
+      "source_sha256": "8ddb49c7b033fad22705e3ec33c3b2f80652a8573e57e1f87f121044f8134493",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/30",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/30/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.905,
+      "compiler_errors": [],
+      "pdf_file": "pdf/30/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/30-reconstructed.png"
+    },
+    {
+      "pilot_number": 31,
+      "image_id": "3fdd942103670f73a112ccd39eeea41d5f8646c483c77acf7b9a413b11d9aba8",
+      "token_limit_reached": true,
+      "source_sha256": "7c52445dcb76cb521fbabbad7ec5ab378dd0b4b7243899bdead8ab0b78bade48",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/31",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/31/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.396,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\tikz@scan@no@calculator",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 32,
+      "image_id": "bc08b82818a7ec3de1f8f7db458440aa8f6642746ea25cb8ba6cb9802038778f",
+      "token_limit_reached": false,
+      "source_sha256": "a913cad4c3f98839f766b12ac45685ed9ca1da736da6841b4811266695badf57",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/32",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/32/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.985,
+      "compiler_errors": [],
+      "pdf_file": "pdf/32/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/32-reconstructed.png"
+    },
+    {
+      "pilot_number": 33,
+      "image_id": "bacaa0fea19dc7a1157b57900b74009a2acaf78e88fe95d668944410ca703fab",
+      "token_limit_reached": true,
+      "source_sha256": "e0d9d25e9800ef83fa79b621011b64d280b809957dc60ba1d9603a6f483b8616",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/33",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/33/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.442,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 34,
+      "image_id": "a45e91c081c970302dfe4606899ce63fd2bc1b779caf054db15f67371a4ebe0f",
+      "token_limit_reached": true,
+      "source_sha256": "547d46890c9ad35c3cb3cd5c62b3984d89a60e00d630c8a50ccdce52a85d8b2a",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/34",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/34/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.36,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 35,
+      "image_id": "a0291f537fe922dc99be6816ef9ffac1db796584d84641f633851c3b169af8d1",
+      "token_limit_reached": false,
+      "source_sha256": "eaa88aa7ba27f1c6a5415e3a970bb09840e01b3e422d73453a49c267f89ff736",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/35",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/35/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 10.467,
+      "compiler_errors": [],
+      "pdf_file": "pdf/35/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/35-reconstructed.png"
+    },
+    {
+      "pilot_number": 36,
+      "image_id": "86f1dbf602301f62289c9c95e1a768db6c371dfa2ced3bbdd868652cab837cd7",
+      "token_limit_reached": false,
+      "source_sha256": "52d8f3d0abf65803de77e64970c781c72ddd8900d2572eec0662192e7d6432f1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/36",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/36/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.191,
+      "compiler_errors": [],
+      "pdf_file": "pdf/36/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/36-reconstructed.png"
+    },
+    {
+      "pilot_number": 37,
+      "image_id": "5ce96c466e541f389dbe836aa6bc566f64eb08c2e03bbb99cf83549d31e935f1",
+      "token_limit_reached": false,
+      "source_sha256": "74b5abd8162662cb7032e9ebb10c0a5d06d46727e3085fbfc9457467c48a0e06",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/37",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/37/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.366,
+      "compiler_errors": [],
+      "pdf_file": "pdf/37/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/37-reconstructed.png"
+    },
+    {
+      "pilot_number": 38,
+      "image_id": "e02b7cca0aef215e4d2506a5c1f1ef73b64901d20dc6ff444a3f1a5d7f2f1250",
+      "token_limit_reached": true,
+      "source_sha256": "17d10161c0af1b1306a223fcf1cb3eda8e30bf16f0c18605cf898df706dacd1d",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/38",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/38/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.399,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@@environment@axis",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 39,
+      "image_id": "d798dcf2928f17132cb9771b5390953f98aaedafa57f1ce8fd80da37659f7ec5",
+      "token_limit_reached": true,
+      "source_sha256": "d6d4a45dc90d3cea5ab974f3ba3366929752bc07e76a2d33b92ca3d218b4ad28",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/39",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/39/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.344,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@addplotimpl@coordinates",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 40,
+      "image_id": "7ac76408ea909680bea4d57f9491702c0dd42213f572df554d73442d86302c55",
+      "token_limit_reached": false,
+      "source_sha256": "d0cd5b962adc264c55c01c3d1e082c08828cce0820e7d1289b874da74e57b648",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/40",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/40/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.82,
+      "compiler_errors": [],
+      "pdf_file": "pdf/40/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/40-reconstructed.png"
+    },
+    {
+      "pilot_number": 41,
+      "image_id": "ccc320c1aa313c303f195df4d060256e6fc6d2950bf7fdc0c72282c2aac17629",
+      "token_limit_reached": true,
+      "source_sha256": "2d2d63c0f72493aefea6e9831f9297fd5a52f627daf1750e157d67cedf3fe128",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/41",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/41/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.454,
+      "compiler_errors": [
+        "error: figure.tex:75: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 42,
+      "image_id": "3968c966358033267dd339b9adb1ac0287794ae736c9701b9b7a6f3cb2ba40d1",
+      "token_limit_reached": false,
+      "source_sha256": "ed11dacb3a138e1a7e7a31ac894592815dd49461e332e3a41d8e1742da69daec",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/42",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/42/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.934,
+      "compiler_errors": [],
+      "pdf_file": "pdf/42/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/42-reconstructed.png"
+    },
+    {
+      "pilot_number": 43,
+      "image_id": "4e262c0481f5ba5ac4c2fa8c71431c15fe89c78acb04e4f8ffd914b70773a4c0",
+      "token_limit_reached": false,
+      "source_sha256": "754daf05f9ec1e8a629c7ed2483caf1712c76691b8a0c9600da2ddca559c8ba2",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/43",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/43/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 2.584,
+      "compiler_errors": [
+        "error: figure.tex:49: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 44,
+      "image_id": "2f36ea1a87cca7a7c2cfa3ddd2dfd87b8dc0a15094ab461a6b2030c76d72609b",
+      "token_limit_reached": false,
+      "source_sha256": "0b7a032edab93ae76a0d74f07d6892ce7e38ec7613f2bf534a7e66ed7317a561",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/44",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/44/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.584,
+      "compiler_errors": [],
+      "pdf_file": "pdf/44/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/44-reconstructed.png"
+    },
+    {
+      "pilot_number": 45,
+      "image_id": "7712ccea58df7712f7091710dbc012af29e3c2d4825ddd8525cb7b9f78664697",
+      "token_limit_reached": true,
+      "source_sha256": "f3e92ef9b0782f8c53398bf539061c7c46e147b860b43d42fe140b73e2144869",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/45",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/45/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.332,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@addplotimpl@coordinates",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 46,
+      "image_id": "9b901b66911333db74cd7f05a52ac6c723e535b8cb5555ebba1900cc23e90eea",
+      "token_limit_reached": true,
+      "source_sha256": "8e187e08aabef292ed30947b42a3b00d20d27e459bf6343e45ffe8a00ae654b6",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/46",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/46/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.502,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 47,
+      "image_id": "d3817459dae9849842b891d882c45ab36de9676ed16d03891c692546a9e0e4dc",
+      "token_limit_reached": false,
+      "source_sha256": "fd8a3b471e7a3c7157319e954e8c6a54e840f1c2d9d9694cd7c3ebb47a63beed",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/47",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/47/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.467,
+      "compiler_errors": [],
+      "pdf_file": "pdf/47/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/47-reconstructed.png"
+    },
+    {
+      "pilot_number": 48,
+      "image_id": "8c970ea7e0b633094cb0b211944fec1e56931623a08f1fb1b2cecf27ac5032c9",
+      "token_limit_reached": false,
+      "source_sha256": "6ac8bf519c13d1daba314a457959a95a6c44a1687d98533b64474a2dfa75ca57",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/48",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/48/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.52,
+      "compiler_errors": [],
+      "pdf_file": "pdf/48/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/48-reconstructed.png"
+    },
+    {
+      "pilot_number": 49,
+      "image_id": "9ca62fbcb59ee259ab0e77053629b445fe7b9734618fdc0f99154e18488ee5e9",
+      "token_limit_reached": false,
+      "source_sha256": "1fbeb0bec0065ec7c3020e89e8d2d634c02215ba329662b9d891a36fde322cf1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/49",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/49/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.791,
+      "compiler_errors": [],
+      "pdf_file": "pdf/49/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/49-reconstructed.png"
+    },
+    {
+      "pilot_number": 50,
+      "image_id": "c277fb1ed2ecb943c371ac27fc8d7dd4b0c5f73c108f89f6030b4d960738d94a",
+      "token_limit_reached": false,
+      "source_sha256": "a5096d38560048475ae7bc3b8e53ca892457c1bb28520589c37d4af28a7b9b76",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/50",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/50/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.796,
+      "compiler_errors": [],
+      "pdf_file": "pdf/50/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/50-reconstructed.png"
+    },
+    {
+      "pilot_number": 51,
+      "image_id": "0989237752f7d0d4301b7ab2ea3fd7279b496c4651fb09fd611065f73510ba5e",
+      "token_limit_reached": false,
+      "source_sha256": "6e7c8e83752724d5c9a3e348990b9610a30fa3453129af1c9986660032c171d6",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/51",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/51/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.223,
+      "compiler_errors": [],
+      "pdf_file": "pdf/51/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/51-reconstructed.png"
+    },
+    {
+      "pilot_number": 52,
+      "image_id": "af3da177fa220feb60f3e25da62353882a2fed45ae29b4757d9fd38fe066d01e",
+      "token_limit_reached": true,
+      "source_sha256": "cb8a3111d32f93d0ae64c6e05ded440fb10440132df4fb85956eb416b99bf2ba",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/52",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/52/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.483,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\tikz@scan@no@calculator",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 53,
+      "image_id": "efe0ead2c923589b3505b097d03ccbb3a2557a468a07df61a6724afa54230e90",
+      "token_limit_reached": false,
+      "source_sha256": "bc48cc62e6c8309c39896e63f69703178c58feb08d33386a36706fe53fbb3757",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/53",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/53/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.398,
+      "compiler_errors": [
+        "error: figure.tex:59: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 54,
+      "image_id": "119387ddf4356af5f9daa9b7fe54dee8b1c1eb198b9abe0474c0f390ab47dda6",
+      "token_limit_reached": true,
+      "source_sha256": "d7dacbf71c78cde83ee759a67ccbf5bd6ce04dd4121742d05b3af3b7aaad2993",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/54",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/54/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.378,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 55,
+      "image_id": "07436c6e00f7ae051a1944149965aed2b0d547b46222953e68d61dfa1b96b0f9",
+      "token_limit_reached": false,
+      "source_sha256": "f5699ecf71242daf6610f0068c9428bb1088cb53abd3cc04a5b35ff44ec112b1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/55",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/55/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.604,
+      "compiler_errors": [],
+      "pdf_file": "pdf/55/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/55-reconstructed.png"
+    },
+    {
+      "pilot_number": 56,
+      "image_id": "0897c88461734525dade1d443806e849e37848579e793aecee1c42b06ff4b55b",
+      "token_limit_reached": false,
+      "source_sha256": "9902aefeb2afc7088db0b53ac2be3b5e454a480f0f6ad6f6e491e788fb8525e0",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/56",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/56/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.496,
+      "compiler_errors": [],
+      "pdf_file": "pdf/56/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/56-reconstructed.png"
+    },
+    {
+      "pilot_number": 57,
+      "image_id": "b098c60b0ae6119ab1d49f4bbd5bd02d04efc77c8b002d6a7378d02f1ff4ff41",
+      "token_limit_reached": false,
+      "source_sha256": "84b119b209ac06b5d21e7a01df709f523977ea3e464e8876ae27849bd15ba1f1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/57",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/57/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.929,
+      "compiler_errors": [],
+      "pdf_file": "pdf/57/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/57-reconstructed.png"
+    },
+    {
+      "pilot_number": 58,
+      "image_id": "4f4cb2133fd0e51764eafcd932a050a210de87197ae6b376b7e6116e6c0dd713",
+      "token_limit_reached": false,
+      "source_sha256": "1e5c52fc8a401340643a567cddf5884ca0cc15cc5a24cf8b4b83b1607008772d",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/58",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/58/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 19.457,
+      "compiler_errors": [
+        "error: figure.tex:20: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 59,
+      "image_id": "98397846839959f3aca23489ca8d5465305b5959c04b8a94f417e0f8ea5b428f",
+      "token_limit_reached": false,
+      "source_sha256": "4783b2403755f1c6dfa8a10c87f661c7fe3d2702cff23da627408d56d5568abb",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/59",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/59/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.377,
+      "compiler_errors": [],
+      "pdf_file": "pdf/59/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/59-reconstructed.png"
+    },
+    {
+      "pilot_number": 60,
+      "image_id": "09beb4d9be1b483959efee69ce12258f7d9c38955eb7f4aa8947bc280ca97dfc",
+      "token_limit_reached": false,
+      "source_sha256": "0b9fdb1cf0bd7404514a6fd4d5010a11aedd6da24aea16d3ceeec7543a8d3be9",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/60",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/60/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.819,
+      "compiler_errors": [],
+      "pdf_file": "pdf/60/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/60-reconstructed.png"
+    },
+    {
+      "pilot_number": 61,
+      "image_id": "3de25d03aefad2dada7fe0a2ac1f70e99d89c9108a4aa9fe7331471652a5168b",
+      "token_limit_reached": false,
+      "source_sha256": "c9b8c485eafc9c5a5cbc73c736b5832ee290cf233d772ef996f33853bb99955e",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/61",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/61/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.812,
+      "compiler_errors": [],
+      "pdf_file": "pdf/61/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/61-reconstructed.png"
+    },
+    {
+      "pilot_number": 62,
+      "image_id": "d4c73982adb16da12c87d3795ab708ee709075689eeb5f9a10d275b2b6a068ec",
+      "token_limit_reached": false,
+      "source_sha256": "36296a52c7f3d935ca2e21dcc8bfc4e705fca57a01c7f0b3ceda23f9b5571d33",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/62",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/62/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.186,
+      "compiler_errors": [
+        "error: figure.tex:6: Package tikz Error: I did not find the tikz library 'quantikz2'. I looked for files named tikzlibraryquantikz2.code.tex and pgflibraryquantikz2.code.tex, but neither could be found in the current texmf trees..",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package tikz Error: I did not find the tikz library 'quantikz2'. I looked for",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 63,
+      "image_id": "ca2d3d4036e4e3a1c9c99ad5fd0b3238b1a3fb55937fb96b341a2886e0c046ce",
+      "token_limit_reached": true,
+      "source_sha256": "f068d72c85d4b09fcc37070bf3ad2120f95923d240f8d17e72475f746ddf7dc0",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/63",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/63/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.5,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\path",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 64,
+      "image_id": "3ab2bb6d718ff0a359ffc2f32dc779afdc8fae244a6c586a4743fe0736b7b70e",
+      "token_limit_reached": false,
+      "source_sha256": "75eb9bacad1ba4187d67daa8a4ea004cf8aab2cb0b3c21fc1d1095653524d2d2",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/64",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/64/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.54,
+      "compiler_errors": [],
+      "pdf_file": "pdf/64/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/64-reconstructed.png"
+    },
+    {
+      "pilot_number": 65,
+      "image_id": "8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2",
+      "token_limit_reached": false,
+      "source_sha256": "154d275a5ffd4cd27155c3c5d50dee78c2661557145826ccef957374568cdba3",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/65",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/65/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.007,
+      "compiler_errors": [],
+      "pdf_file": "pdf/65/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/65-reconstructed.png"
+    },
+    {
+      "pilot_number": 66,
+      "image_id": "13980895c88e206481fe8559e31ad4288bc1b1ff8a5bcf737db29bf3c45c6528",
+      "token_limit_reached": true,
+      "source_sha256": "4cb6cd93cf65fb979ceb0c94100886f7b4bf11c21128d8858cbd0b2028618ff6",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/66",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/66/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.459,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 67,
+      "image_id": "f61a96d11db5b2e010875046e320bf44af54091e910bcc127375844706c69cfe",
+      "token_limit_reached": true,
+      "source_sha256": "94144e6fd6e23a5ca42853ad4e9bb2a0bc3eee5ce9939b995a0032c746712f86",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/67",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/67/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.38,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 68,
+      "image_id": "a83443d5d2004bec178a8d33402157dcad3997cdf14f7269126aef97e2ef0a3b",
+      "token_limit_reached": false,
+      "source_sha256": "1fac740d18905265e5532d6691ddd56f392cb21fbe7f435df2ca2062a0261e34",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/68",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/68/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.412,
+      "compiler_errors": [
+        "error: figure.tex:54: Package pgfplots Error: CRITICAL: shader=interp: got unsupported pdf shading type '0'. This may corrupt your pdf!.",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package pgfplots Error: CRITICAL: shader=interp: got unsupported pdf shading",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 69,
+      "image_id": "ea12ade3fb5d0a3a02d9d813c44095976e63ba4a2d8d18b034e3563b66cb7238",
+      "token_limit_reached": false,
+      "source_sha256": "9721b0e4ad0a634781ae4207af297fde527c60631c80895cc63e538df29a8c25",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/69",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/69/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.503,
+      "compiler_errors": [],
+      "pdf_file": "pdf/69/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/69-reconstructed.png"
+    },
+    {
+      "pilot_number": 70,
+      "image_id": "fac3ccd2b52e3b10faaf368d5066d53a152549297a72e0fe6e71012302b17fb3",
+      "token_limit_reached": true,
+      "source_sha256": "dbfef070b7ab36c7e905d6154baa0b172bc4efb122c476e372d88394ef218f67",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/70",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/70/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.343,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 71,
+      "image_id": "c3ff48f19029911c3342a5240784138a7f39da1564b713a9fda6db9f9c0c5980",
+      "token_limit_reached": false,
+      "source_sha256": "549d66a3f2c0a3d1c55750436c72e81df4c699bc7df8cc11898c347f2bf60740",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/71",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/71/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.918,
+      "compiler_errors": [],
+      "pdf_file": "pdf/71/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/71-reconstructed.png"
+    },
+    {
+      "pilot_number": 72,
+      "image_id": "abf1ca74679f38b53aa6db7c83efd99a5bd1df45efc25fdf30fe3f538264ba3a",
+      "token_limit_reached": false,
+      "source_sha256": "6d6f517831e7527112f80fe5afc0ee139386a1aa09ef6c66d2b8847fb32c108e",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/72",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/72/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 3.773,
+      "compiler_errors": [],
+      "pdf_file": "pdf/72/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/72-reconstructed.png"
+    },
+    {
+      "pilot_number": 73,
+      "image_id": "60cf50785c708d56f4ff44686c5da91ad7388614e82355176389e034a732d206",
+      "token_limit_reached": true,
+      "source_sha256": "5b0bd6229194187a087610e520bfe054ba2e0c33df24ae5b516595dd24b1b8a1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/73",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/73/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.321,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@@environment@groupplot",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 74,
+      "image_id": "b3b04911c21517f668a7390c082359484ceae60410a3276d51e007994af75941",
+      "token_limit_reached": false,
+      "source_sha256": "18adc6d84833ad19587f08242ce2cf3ad958d19631466b3558a006ff9333f5e3",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/74",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/74/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.91,
+      "compiler_errors": [],
+      "pdf_file": "pdf/74/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/74-reconstructed.png"
+    },
+    {
+      "pilot_number": 75,
+      "image_id": "7688db2f0024872676942363a4b10ad07f4ef3f2b69c6786c7a9171fd18ab9e5",
+      "token_limit_reached": false,
+      "source_sha256": "4efb74f2898da42e30aa5452154da3087c20fa7009ae36239bb402f9e1ee9b84",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/75",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/75/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.92,
+      "compiler_errors": [],
+      "pdf_file": "pdf/75/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/75-reconstructed.png"
+    },
+    {
+      "pilot_number": 76,
+      "image_id": "94db4d8bf03a6a4499c4516af39d35ff9ba894cb40d4915142a1175d81a8c861",
+      "token_limit_reached": false,
+      "source_sha256": "bbe89b20df9b5cceb3d00e3c304eb70ad1da31427a19a8efa0e754e995f5bc58",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/76",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/76/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.809,
+      "compiler_errors": [],
+      "pdf_file": "pdf/76/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/76-reconstructed.png"
+    },
+    {
+      "pilot_number": 77,
+      "image_id": "f3f99fd87c9b05dfd8b11bc2edcf34969c6e871e8f9e6e013d3c57cb5d717d10",
+      "token_limit_reached": false,
+      "source_sha256": "1e69e9164ba67cf7988e22496a7cb368a26e51d1996d87847325ce17bf9d7900",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/77",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/77/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.13,
+      "compiler_errors": [],
+      "pdf_file": "pdf/77/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/77-reconstructed.png"
+    },
+    {
+      "pilot_number": 78,
+      "image_id": "7288dedb7ed6c2927833218251ef733a1891400077ed7fe286193f03b5657e6e",
+      "token_limit_reached": true,
+      "source_sha256": "ab126b87460e3405939245ded4c83c69dde2d984d38f31dfb715beaf88eb067b",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/78",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/78/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.524,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@addplotimpl",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 79,
+      "image_id": "b6d518d3b82d03c89eeefb01a6062569df4b88bf6ceb949e7715002e4214a1a5",
+      "token_limit_reached": true,
+      "source_sha256": "7da1d8c22c90d568fe1462f46e3d84bc53b06ad0b2c78496eaba60eb6d7065a7",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/79",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/79/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.344,
+      "compiler_errors": [
+        "error: !File ended while scanning definition of \\figoffsy",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 80,
+      "image_id": "a0c3d281645b66b3479a5e12e75f47c4951868a923270f45bed10097a274639a",
+      "token_limit_reached": false,
+      "source_sha256": "bcc8ae82d504fd549324617b00c17eee7b78be79b8506a986d301164b313a386",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/80",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/80/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.072,
+      "compiler_errors": [],
+      "pdf_file": "pdf/80/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/80-reconstructed.png"
+    },
+    {
+      "pilot_number": 81,
+      "image_id": "be46351f120e811a27bee9f8b8a316f669590bee1f2f64fac0ccdc9699e45fca",
+      "token_limit_reached": false,
+      "source_sha256": "80d23cb968c93ca716a0b507b361a764bb6402ce900e3a389a0ef8d88db28a32",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/81",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/81/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.315,
+      "compiler_errors": [],
+      "pdf_file": "pdf/81/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/81-reconstructed.png"
+    },
+    {
+      "pilot_number": 82,
+      "image_id": "1de24c13ccd5390aea5ae474356efb3d2845a87d76941909238bd2af5c37e225",
+      "token_limit_reached": true,
+      "source_sha256": "332eefa01903eb3f208e6823d995722b5229d294efdd644d98293d856e668733",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/82",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/82/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.363,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 83,
+      "image_id": "197e6808e0787c9794d22945b6e2600d73c8b7b3d180309e000d813a82dc3899",
+      "token_limit_reached": true,
+      "source_sha256": "a3cbbe19499917186daa7647441352f3c61799807ec405793dc6f9b2690fcf92",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/83",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/83/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.362,
+      "compiler_errors": [
+        "error: !Emergency stop",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 84,
+      "image_id": "4a6147edf2f26f3ab4b86b43cfba2ad4063fb61ee33df51f89a8404631f703aa",
+      "token_limit_reached": false,
+      "source_sha256": "d2cc211e697de5d74889181ff009d994882320ed2f4c11d7e7d9a54959b0081b",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/84",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/84/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.708,
+      "compiler_errors": [],
+      "pdf_file": "pdf/84/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/84-reconstructed.png"
+    },
+    {
+      "pilot_number": 85,
+      "image_id": "5f63318e2f543bfe4df22b9dcc5493b054e769099742ef3392a4978352d4bc4a",
+      "token_limit_reached": true,
+      "source_sha256": "f4a77ff56a7f85ae352b871c3ad932c93f2f55d86ae3f95ab729e7f3e15fc3d7",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/85",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/85/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 1.369,
+      "compiler_errors": [
+        "error: !Package pgfplots Error: Sorry, the supplied plot command is unknown or unsupported by pgfplots! Ignoring it..",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package pgfplots Error: Sorry, the supplied plot command is unknown or unsupp",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 86,
+      "image_id": "1459ae7e1560b95142767510d87186dc4d4a30d21b52bc368aa956671e782fef",
+      "token_limit_reached": true,
+      "source_sha256": "bf6794ed14ac10d1568d7ea6ab86e9af43a50cd794c47cdad8e3f915e364df81",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/86",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/86/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 1.199,
+      "compiler_errors": [
+        "error: figure.tex:171: Misplaced \\cr",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 87,
+      "image_id": "097ed8396d9851615f0d109804709be19694e12b94cf53311c02f5d380d3e73c",
+      "token_limit_reached": true,
+      "source_sha256": "2eb88d3ba227011d70e2e05dec72e1984e8ac461cfef28d0f23dccb184a6ab5c",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/87",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/87/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.455,
+      "compiler_errors": [
+        "error: !Package pgfplots Error: Sorry, the supplied plot command is unknown or unsupported by pgfplots! Ignoring it..",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package pgfplots Error: Sorry, the supplied plot command is unknown or unsupp",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 88,
+      "image_id": "da153d94421238de7f666842032b069b16bd7d11ccf880bd23cf77013e97b2f9",
+      "token_limit_reached": false,
+      "source_sha256": "75a21426665ae2bb3d4d82ac9b808aec70587ff5eb879eb88c848985cc6dc90a",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/88",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/88/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.851,
+      "compiler_errors": [],
+      "pdf_file": "pdf/88/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/88-reconstructed.png"
+    },
+    {
+      "pilot_number": 89,
+      "image_id": "c4ae63a7edf470c9ec4a14f42d73f53aa7dcafbfa13dd60f6ed8a797db9fbd7e",
+      "token_limit_reached": true,
+      "source_sha256": "0c5aa5846813689ebef448570a9696b40039e107ae06e463edc1319453fab868",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/89",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/89/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.412,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\tikz@scan@no@calculator",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 90,
+      "image_id": "106cf3a4e29404e578cbc5c54bbb7d16f3703e9126eae72784aece28b9a77569",
+      "token_limit_reached": true,
+      "source_sha256": "dcec9a1dc32433d4ac7d1c14a5cb0b4a5660d390879400986d33407cc43380d2",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/90",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/90/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.541,
+      "compiler_errors": [
+        "error: !Emergency stop",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 91,
+      "image_id": "601c7a4f0520808093e1e2bdc1b24004f8322fa46cb42260e761c7e1658fc422",
+      "token_limit_reached": false,
+      "source_sha256": "47b3aa535cdc6f41b486e3d2a0fde11e83313f06ad578ffe862f14f3292cc376",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/91",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/91/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.318,
+      "compiler_errors": [],
+      "pdf_file": "pdf/91/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/91-reconstructed.png"
+    },
+    {
+      "pilot_number": 92,
+      "image_id": "57a17ebb98d188bc792360dae8ac706b6c96ed7eaf853aa7daa3accaa4044d00",
+      "token_limit_reached": true,
+      "source_sha256": "e81a7b214c6a4c3966e30830ad265d110d6a454144670bf62e820be77a40ac82",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/92",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/92/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.381,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplotstablecollectoneargwithpreparecatcodes@end",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 93,
+      "image_id": "42470722d613418bcd819e10681b7d16c8efa55853978028cd1da23813b006ce",
+      "token_limit_reached": false,
+      "source_sha256": "3044fcc1fba64d94f3f2c196a04766c689e550e414c020f7d2116a3f0115529d",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/93",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/93/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.205,
+      "compiler_errors": [
+        "error: inputenc.sty:165: Package inputenc Error: inputenc is not designed for xetex or luatex.",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "! Package inputenc Error: inputenc is not designed for xetex or luatex.",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 94,
+      "image_id": "8298fb739328a8a9fb048a162f894c77481bc0444bb86932a125c756d6c689f0",
+      "token_limit_reached": false,
+      "source_sha256": "3fb4d551eaf71e6cf630e4db18c6883e2d0bf9eb780a45859d03a690e3c31c1c",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/94",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/94/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.079,
+      "compiler_errors": [],
+      "pdf_file": "pdf/94/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/94-reconstructed.png"
+    },
+    {
+      "pilot_number": 95,
+      "image_id": "63621a38f652fd9d9e7162c7df3ea851b6170d29c23ac5c7f03e6dfb896d9dab",
+      "token_limit_reached": false,
+      "source_sha256": "a8a93e011dff3dbe29353842d10e450503429572c6f506f29d5463270cf9ea16",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/95",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/95/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.476,
+      "compiler_errors": [
+        "error: figure.tex:96: Undefined control sequence",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 96,
+      "image_id": "4aa98e5f0befd7b6d3280f35435359f5b5d830d0a4ab726139f85e77de8675fb",
+      "token_limit_reached": false,
+      "source_sha256": "c1cae02e6edd15852328dc5825169b13ef3489d14578960e6d4faea974c953e1",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/96",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/96/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.07,
+      "compiler_errors": [],
+      "pdf_file": "pdf/96/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/96-reconstructed.png"
+    },
+    {
+      "pilot_number": 97,
+      "image_id": "e33206ebec730c0f5cb0ed6179f3a2f73ee2506419fdcece7bce037c30284850",
+      "token_limit_reached": true,
+      "source_sha256": "f13193f39cd5e93d01cb9bdf346492c9e22a2b6731866e8b4e88040c6a187d4f",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/97",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/97/figure.tex"
+      ],
+      "status": "compilation_failed",
+      "exit_code": 1,
+      "compile_seconds": 0.399,
+      "compiler_errors": [
+        "error: !File ended while scanning use of \\pgfplots@@environment@axis",
+        "error: something bad happened inside XeTeX; its output follows:",
+        "error: the XeTeX engine had an unrecoverable error"
+      ]
+    },
+    {
+      "pilot_number": 98,
+      "image_id": "1f41e984108b5c77540cc10f7be3311b15f303491d8678d960a646e5a79d6ea8",
+      "token_limit_reached": false,
+      "source_sha256": "fdad00839ff109d47e6a655718bacb120e74f086a815ea96aee2b9a2560cf9fb",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/98",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/98/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 0.877,
+      "compiler_errors": [],
+      "pdf_file": "pdf/98/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/98-reconstructed.png"
+    },
+    {
+      "pilot_number": 99,
+      "image_id": "a4f10a0ed407a10882bdd9aec45f36d1d2232956938df0625cc8ffac33d6ea79",
+      "token_limit_reached": false,
+      "source_sha256": "deb1c9d9fdf306552a022f0fc34584effabb852a4cd2c25aa89320fdd72ee6bf",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/99",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/99/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 2.843,
+      "compiler_errors": [],
+      "pdf_file": "pdf/99/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/99-reconstructed.png"
+    },
+    {
+      "pilot_number": 100,
+      "image_id": "f29f701ed46c857a87668064348a96b1304d18e635eaf2e3f1274d31a5254bc7",
+      "token_limit_reached": false,
+      "source_sha256": "f41dbf817387f264cb84031bfa112b49ccc20142a988105bb5b9f27c73adff26",
+      "source_modified": false,
+      "compiler_command": [
+        "<local-home>/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/tectonic",
+        "--untrusted",
+        "--keep-logs",
+        "--outdir",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/100",
+        "<workspace>/tikz-reconstruction/pilot-100/validation-baseline-100/pdf/100/figure.tex"
+      ],
+      "status": "compiled",
+      "exit_code": 0,
+      "compile_seconds": 1.051,
+      "compiler_errors": [],
+      "pdf_file": "pdf/100/figure.pdf",
+      "pdf_pages": 1,
+      "render_exit_code": 0,
+      "preview_file": "previews/100-reconstructed.png"
+    }
+  ]
+}

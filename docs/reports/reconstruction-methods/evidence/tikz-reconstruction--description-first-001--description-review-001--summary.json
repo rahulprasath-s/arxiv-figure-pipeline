@@ -1,0 +1,88 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/description-review-001/summary.json",
+  "original_sha256": "c49970e9bccfc6d5d069b115bfb3324eeeab590ef12a58a06c717f358a5c9704",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "reviewed_descriptions": 20,
+    "description_hashes_verified": 20,
+    "source_identities_verified": 20,
+    "description_status_counts": {
+      "major_revision": 15,
+      "moderate_revision": 3,
+      "minor_revision": 1,
+      "ready_with_advisories": 1
+    },
+    "provisionally_usable_with_advisories": [
+      91
+    ],
+    "needs_revision": [
+      11,
+      17,
+      18,
+      23,
+      30,
+      39,
+      41,
+      44,
+      52,
+      57,
+      59,
+      62,
+      65,
+      69,
+      79,
+      87,
+      90,
+      93,
+      99
+    ],
+    "minor_revision": [
+      65
+    ],
+    "moderate_revision": [
+      23,
+      39,
+      93
+    ],
+    "major_revision": [
+      11,
+      17,
+      18,
+      30,
+      41,
+      44,
+      52,
+      57,
+      59,
+      62,
+      69,
+      79,
+      87,
+      90,
+      99
+    ],
+    "description_model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "description_model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "description_inference_complete": true,
+    "description_semantic_review_passed_for_all": false,
+    "original_descriptions_modified": 0,
+    "raw_images_modified": 0,
+    "tikz_generated": 0,
+    "training_pairs_accepted": 0,
+    "reviewer": "assistant_visual_review",
+    "human_confirmation": "pending",
+    "limitations": [
+      "Reviewed pixel-verified source previews, not underlying scientific data.",
+      "These are development cases from the previously audited pilot, not a held-out evaluation.",
+      "10 plots and 10 diagrams: findings do not estimate the full dataset prevalence.",
+      "Ready with advisories means suitable for a provisional image-conditioned experiment, not ground-truth or an accepted training pair.",
+      "Suggested correction notes are assistant annotations and must not be counted as fully automated descriptions."
+    ],
+    "recommendation": "Pause bulk TikZ generation. Retry the description stage on a small development subset with actual canvas dimensions, panel-level observations, explicit edge lists and numerical tables. Evaluate factual corrections, not just output completeness.",
+    "input_hashes": {
+      "manifest": "541b6e5ade8a5a5f9b31bd1f9460aead5384c57e54b351a320e56cf2e7525927",
+      "descriptions_jsonl": "084569373ec7c4ea618270e0b49523c61731ac5eeb558ea6f42f071754d25fb5",
+      "run_config": "95c5561b8eafdfaae40339963c146f00c45e23825f4bf9045a140b6a85245414"
+    }
+  }
+}

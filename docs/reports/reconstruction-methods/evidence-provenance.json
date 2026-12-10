@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-10",
+  "evidence": [
+    {
+      "source_artifact": "arxiv-curation/publish-curated-001/verification.json",
+      "original_sha256": "4a54f25664cf9339357fa21497aa1cb2e656dc049e1c444ca7239aed844111e9",
+      "snapshot": "evidence/arxiv-curation--publish-curated-001--verification.json",
+      "snapshot_sha256": "4a5942977e1360d01d71ef03b433b0c1b3108daf5a3b5223cfbf60b1a3683dc0"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/crop-review-001/summary.json",
+      "original_sha256": "21aa0ccca0f41394082d88dfde44874331558f264d3c9dfd676baaa299e049d6",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--crop-review-001--summary.json",
+      "snapshot_sha256": "180c85d37171ac991365cd635d27618e359acc58253f07779c473418e9b7032d"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/description-review-001/review.jsonl",
+      "original_sha256": "5fdf3075bc245c71abde5ea74fe9113338a52f07528ce8c2c7e030e12c4217c0",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--description-review-001--review.json",
+      "snapshot_sha256": "687e362517372e95dcf625070596cedeb4ab7afbc6c87aa8c216a7616ffa48e4"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/description-review-001/summary.json",
+      "original_sha256": "c49970e9bccfc6d5d069b115bfb3324eeeab590ef12a58a06c717f358a5c9704",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--description-review-001--summary.json",
+      "snapshot_sha256": "1e2066e0afb671c0ac47329792772a75259f0e6449f7d5ea928b449ecaf6a2e9"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/inputs/image65-description.json",
+      "original_sha256": "51742f93cf79902ccafc2176fa01ea3c294d4e0aa1b344499d7c8831a97d9177",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-description-trial-001--inputs--image65-description.json",
+      "snapshot_sha256": "88e66bb84fdcaa3a0b78845d9b811cacd5d69057229f68ddd0d93249c0830f85"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/review-001/review.json",
+      "original_sha256": "445539a56ad441803fb246ad4db6a8b47e260f80d14f6441a58f7b99ba75118a",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-description-trial-001--review-001--review.json",
+      "snapshot_sha256": "e999cf92b6cb9348d828f89d25e700dd127178a558194ed98428cbe657abcf95"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/run_config.json",
+      "original_sha256": "8d47ca00e192ced0c5a2968f892398d56d4ed341363cd6a2300221ccf28a10f0",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-description-trial-001--run-001--run_config.json",
+      "snapshot_sha256": "49156b2f767a393c93c5c9af404213526ef665887526a38141ddcde145ccd5c6"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-generation-001/run_config.json",
+      "original_sha256": "b9eeb3e5230456968620bba09a7be541dd37f4d32a221ada00a74a6a39de8224",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-qwen27b-generation-001--run_config.json",
+      "snapshot_sha256": "3d6f76df1b56950ec432e4498c4a3800f5a1f88ee398a99a84d8dca4208319c6"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-repair003-review-001/review.json",
+      "original_sha256": "b171f657371afdeb3e42d0aa0e86daec97b042729e2cbb1daabfccaf12baeb77",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-qwen27b-repair003-review-001--review.json",
+      "snapshot_sha256": "10656ff88feb4a4f522367a7c80afa1e24ff0028079f1a50abda1f1c3dc5442a"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-review-001/review.json",
+      "original_sha256": "e44a1ae18d46d63fc5243bb03adee832d3721984d113fece0b800da447cf4cac",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-qwen27b-review-001--review.json",
+      "snapshot_sha256": "721641f76044f06204ef5cbbdbeb3775cee4d2899fcdd533aca311e174cf0b74"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-visual-review-001/review.json",
+      "original_sha256": "29ec6defab88a022bd141a26bc1d0aa6b1ac7f698c44840e91b2962c5e0ba6cb",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--image65-qwen27b-visual-review-001--review.json",
+      "snapshot_sha256": "3d2b07e4834faa18c4f0817d685e6094dea2dd85154c707f8eb4a30430854321"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/review-27b-001/summary.json",
+      "original_sha256": "fb277754718aa3560e9bf7a355c0918253b624a1a17d7d97761bc3db26e34eec",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--review-27b-001--summary.json",
+      "snapshot_sha256": "70a8a53a44f72dda1ab1a6bd7aa62551418480ba8a54b06863d77fcb1868c489"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/description-first-001/small-task-review-001/summary.json",
+      "original_sha256": "458ed9befaf971a56f8b8c4a2de9052abb440fb1752a3fa53ab56391f990f187",
+      "snapshot": "evidence/tikz-reconstruction--description-first-001--small-task-review-001--summary.json",
+      "snapshot_sha256": "857e4965222a70cff228a832c8290f12b1bd901879434285adf3c7e4880d8a55"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/pilot-100/baseline-mirror/run_config.json",
+      "original_sha256": "e3628d7954ee29f619233e4cdec2ad56c049010471400d342d5f673183ad6fba",
+      "snapshot": "evidence/tikz-reconstruction--pilot-100--baseline-mirror--run_config.json",
+      "snapshot_sha256": "d748b410290d63fbfd76ed40a26fcdb1c6033aac7afd132d34dfa9069313f3dd"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/pilot-100/baseline-mirror/summary.json",
+      "original_sha256": "a745edd2e78840e17329bca4ec75713dd3fbb6aab6a987265b68adabff3304e6",
+      "snapshot": "evidence/tikz-reconstruction--pilot-100--baseline-mirror--summary.json",
+      "snapshot_sha256": "2fdd13cdd50afeda1b3cda376a5452b34f81d36365561ed43c5f33f8dd492e1f"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/pilot-100/baseline-usability-audit-001/audit.jsonl",
+      "original_sha256": "0871ed9e8dd847e72b9c3121f4138bc1e758cf02a460bfeb19d1040a22e25bb0",
+      "snapshot": "evidence/tikz-reconstruction--pilot-100--baseline-usability-audit-001--audit.json",
+      "snapshot_sha256": "b7f64b209497611ca4c88c369e8f78ccf117d6d5c6994c94a4ba3e00806e5abc"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/pilot-100/baseline-usability-audit-001/summary.json",
+      "original_sha256": "c85774af64390ccb051beed5ae1504b5b6ce1f77c147c68ae2858f8daeaf615d",
+      "snapshot": "evidence/tikz-reconstruction--pilot-100--baseline-usability-audit-001--summary.json",
+      "snapshot_sha256": "b6565247d49edbdb41589c9c943b56429083e670672e4de3c7c752b59a514459"
+    },
+    {
+      "source_artifact": "tikz-reconstruction/pilot-100/validation-baseline-100/compilation_results.jsonl",
+      "original_sha256": "de4011c33288a2093b25976b35ce4e57189bc4ecdafbe9364d679d2c7e002554",
+      "snapshot": "evidence/tikz-reconstruction--pilot-100--validation-baseline-100--compilation_results.json",
+      "snapshot_sha256": "6af576c4c91d956bdc962f5ef43e2f85bfc72562ac0d8447f542a7176bed6bfa"
+    }
+  ],
+  "reports": [
+    {
+      "file": "01-direct-image-to-tikz.md",
+      "sha256": "f0438ed0858c76543b361f069a08542c60731b217cc373544eb6904e8465ee16"
+    },
+    {
+      "file": "02-description-first-reconstruction.md",
+      "sha256": "54982a51e0f222d7922b051d20873e2de74f9caa5d8e3b8de217e1575e5fac0b"
+    }
+  ],
+  "asset_count": 11,
+  "pending_unreviewed_followup_job": 5165232
+}

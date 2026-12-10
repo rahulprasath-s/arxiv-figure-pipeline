@@ -1,0 +1,90 @@
+[
+  {
+    "asset": "image065-original.jpg",
+    "sha256": "89f7fff0969d0d8790a71cbe55c8f35330ab8da51235c276e08783eba79dee33",
+    "source_artifact": "tikz-reconstruction/pilot-100/review-inputs/065-original.jpg",
+    "pilot_number": 65,
+    "paper_id": "2607.06374v1",
+    "paper_url": "https://arxiv.org/abs/2607.06374v1"
+  },
+  {
+    "asset": "image065-direct-editikz.png",
+    "sha256": "3dac42a081968e9c2b9232eefed77f101e5d56dc1d22ba57a579740f31580cae",
+    "source_artifact": "tikz-reconstruction/pilot-100/validation-baseline-100/previews/65-reconstructed.png",
+    "pilot_number": 65,
+    "paper_id": "2607.06374v1",
+    "paper_url": "https://arxiv.org/abs/2607.06374v1"
+  },
+  {
+    "asset": "image091-original.jpg",
+    "sha256": "38cbb0c206f50baf67f1bf5752c67fd4d607d48fc6f2cc128fc6e8fc7a047f90",
+    "source_artifact": "tikz-reconstruction/pilot-100/review-inputs/091-original.jpg",
+    "pilot_number": 91,
+    "paper_id": "2607.06162v1",
+    "paper_url": "https://arxiv.org/abs/2607.06162v1"
+  },
+  {
+    "asset": "image091-direct-editikz.png",
+    "sha256": "52b98afc022414fdd9cd44ebd8884b0f6248acd21fa010e904ad859e88b0940c",
+    "source_artifact": "tikz-reconstruction/pilot-100/validation-baseline-100/previews/91-reconstructed.png",
+    "pilot_number": 91,
+    "paper_id": "2607.06162v1",
+    "paper_url": "https://arxiv.org/abs/2607.06162v1"
+  },
+  {
+    "asset": "image076-original.jpg",
+    "sha256": "b3d0855e06dba4947ab3cf07e6dc77cde861bb3dd84d7557a419de48eae6a153",
+    "source_artifact": "tikz-reconstruction/pilot-100/review-inputs/076-original.jpg",
+    "pilot_number": 76,
+    "paper_id": "2607.21623v1",
+    "paper_url": "https://arxiv.org/abs/2607.21623v1"
+  },
+  {
+    "asset": "image076-direct-editikz.png",
+    "sha256": "12e3d08e1d8807b44469444ba14bd812f93edc4618622c0b24bb838fab1e6695",
+    "source_artifact": "tikz-reconstruction/pilot-100/validation-baseline-100/previews/76-reconstructed.png",
+    "pilot_number": 76,
+    "paper_id": "2607.21623v1",
+    "paper_url": "https://arxiv.org/abs/2607.21623v1"
+  },
+  {
+    "asset": "image017-original.jpg",
+    "sha256": "366d6f75f83dbe06bb2d3a89b76887b3ccd879fb8be56ef460c932bd1331eb40",
+    "source_artifact": "tikz-reconstruction/pilot-100/review-inputs/017-original.jpg",
+    "pilot_number": 17,
+    "paper_id": "2607.11350v1",
+    "paper_url": "https://arxiv.org/abs/2607.11350v1"
+  },
+  {
+    "asset": "image062-original.jpg",
+    "sha256": "8475b5226aa68a9e5a24c30e1d2feae5f38d8bddf08db59ef69505999f3e704c",
+    "source_artifact": "tikz-reconstruction/pilot-100/review-inputs/062-original.jpg",
+    "pilot_number": 62,
+    "paper_id": "2607.08102v1",
+    "paper_url": "https://arxiv.org/abs/2607.08102v1"
+  },
+  {
+    "asset": "image065-fresh-editikz-image-only.png",
+    "sha256": "d4f4562e8db42d9fd3301c639fce32fcb9b1350aacbb8109244784479014666f",
+    "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/compilation-001/image_only/previews/65-reconstructed.png",
+    "pilot_number": 65,
+    "paper_id": "2607.06374v1",
+    "paper_url": "https://arxiv.org/abs/2607.06374v1"
+  },
+  {
+    "asset": "image065-editikz-with-description.png",
+    "sha256": "23690ba3cda1543157c73d74a4ba509e4e1a2f3f134533221c5d515fe7298e94",
+    "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/compilation-001/image_plus_description/previews/65-reconstructed.png",
+    "pilot_number": 65,
+    "paper_id": "2607.06374v1",
+    "paper_url": "https://arxiv.org/abs/2607.06374v1"
+  },
+  {
+    "asset": "image065-qwen27b-compiler-repair.png",
+    "sha256": "d5d15c2bdff2a9f54b48e1db759715b7802efabb1624b5f525dc21a0281cdbe9",
+    "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-repair003-compilation-003/previews/65-reconstructed.png",
+    "pilot_number": 65,
+    "paper_id": "2607.06374v1",
+    "paper_url": "https://arxiv.org/abs/2607.06374v1"
+  }
+]

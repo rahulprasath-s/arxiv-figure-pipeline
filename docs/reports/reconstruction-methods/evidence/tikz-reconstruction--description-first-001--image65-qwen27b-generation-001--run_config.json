@@ -1,0 +1,53 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-generation-001/run_config.json",
+  "original_sha256": "b9eeb3e5230456968620bba09a7be541dd37f4d32a221ada00a74a6a39de8224",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "model_id": "Qwen/Qwen3.5-27B",
+    "model_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+    "prompt": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Reconstruct the supplied scientific figure as a complete self-contained LaTeX standalone TikZ/PGFPlots document. Output only LaTeX. Include all required packages and definitions. Draw vector objects only: do not embed images, load external data or execute shell commands. Original canvas: 998 x 347 pixels. Match the original layout, aspect ratio, text, axes, ticks, numerical annotations and colors. Keep code compact. Use the original image for information not specified in the following reviewed description.\n\nLeft panel:\nTitle: (a) External Link Validity (3 tasks pooled)\nY-axis label: Link Validity Rate (%)\nBar orientation: vertical\nCategories in visible left-to-right order, printed value, colour:\n- Qwen + Search: 28.9%; gray\n- VA (w/o GRPO): 44.1%; gray\n- VA (Full): 60.0%; red\n\nRight panel:\nTitle: (b) Neutrality under Ambiguity (3 tasks pooled)\nY-axis label: Neutrality Score\nBar orientation: vertical\nCategories in visible left-to-right order, printed value, colour:\n- Qwen + Search: 2.91; grey\n- VA (w/o GRPO): 3.04; grey\n- VA (Full): 3.75; red<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repetition_penalty": 1.0,
+      "seed": 20261208
+    },
+    "enable_thinking": false,
+    "max_new_tokens": 8192,
+    "vision_pixels": {
+      "min_pixels": 100352,
+      "max_pixels": 802816
+    },
+    "image_id": "8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2",
+    "image_size": [
+      998,
+      347
+    ],
+    "description_sha256": "db41f39e39a656b705462e41d736fe0bddad797f41d92573060392d4dc2213cd",
+    "protected_hashes": {
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/inputs/description.txt": "7c4cb170a8cfeaa768e31f3992cee9a42d45db32fb081aff948a9db917c6e290",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/inputs/image65-description.json": "51742f93cf79902ccafc2176fa01ea3c294d4e0aa1b344499d7c8831a97d9177",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/.writer.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/summary.json": "064ab0755f452e5f64f9cc08d8a8e2d762bb9324aa19afec03100f0fae46e561",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/run_config.json": "8d47ca00e192ced0c5a2968f892398d56d4ed341363cd6a2300221ccf28a10f0",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_only/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.json": "fe1aff644eb3511e89dfaf1592c27ddd779be45e16790842515f26bf77515370",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_only/results.jsonl": "c989c1c6c49b6cc1e3dbd7d82c69793c7cad2938a96918dfecc55df931aaad44",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_only/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.tex": "8cde5eba4aa5cecd954252468d039eed9a679e4fac87cd40edc8e8d5de44fdb3",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_only/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.txt": "8cde5eba4aa5cecd954252468d039eed9a679e4fac87cd40edc8e8d5de44fdb3",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_plus_description/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.json": "0b6d0219441593a3ce83e270fb386e5ae95f6c66f3199725af3129ebf827a763",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_plus_description/results.jsonl": "6875fa81aba57ac6fcc1034d3f826eba35c61b79464acce8d82d4832d96519e5",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_plus_description/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.tex": "bbe3a933283d9f12ef6a045e1b8e45cf99527e932fefe691cb011f5967009e3a",
+      "<alex-workspace>/tikz-reconstruction/description-first-001/image65-description-trial-001/run-001/image_plus_description/65-8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.txt": "bbe3a933283d9f12ef6a045e1b8e45cf99527e932fefe691cb011f5967009e3a"
+    },
+    "packages": {
+      "vllm": "0.25.0",
+      "torch": "2.11.0",
+      "transformers": "5.26.0",
+      "Pillow": "13.0.0"
+    },
+    "comparison_note": "Same original and description; native preprocessing, prompt and sampling differ from EdiTikZ."
+  }
+}

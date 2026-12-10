@@ -1,0 +1,122 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/review-27b-001/summary.json",
+  "original_sha256": "fb277754718aa3560e9bf7a355c0918253b624a1a17d7d97761bc3db26e34eec",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "review_date": "2026-12-07",
+    "reviewed_images": 5,
+    "reviewed_tasks": 16,
+    "response_hashes_verified": 16,
+    "valid_json": 15,
+    "invalid_json": 1,
+    "truncated": 1,
+    "failed_task": "091-regions",
+    "failed_task_token_limit": 768,
+    "invalid_and_truncated_same_task": true,
+    "task_verdicts_27b": {
+      "pass_for_task": 5,
+      "needs_revision": 5,
+      "factual_errors": 3,
+      "pass_with_advisory": 2,
+      "failed_truncated": 1
+    },
+    "task_verdicts_7b": {
+      "pass_for_task": 2,
+      "pass_with_advisory": 1,
+      "factual_errors": 8,
+      "needs_revision": 5
+    },
+    "passes_27b": [
+      "017-layout",
+      "017-legend",
+      "062-boxes",
+      "065-left_bar_values",
+      "091-arrow_formulas"
+    ],
+    "passes_with_advisory_27b": [
+      "062-connections",
+      "065-right_bar_values"
+    ],
+    "needs_revision_27b": [
+      "017-blue_solid",
+      "017-blue_dashed",
+      "017-red_dashed",
+      "062-groups",
+      "091-arrow_geometry"
+    ],
+    "factual_errors_27b": [
+      "017-red_solid",
+      "030-left_geometry",
+      "030-right_geometry"
+    ],
+    "accepted_curve_value_tasks_7b": 0,
+    "accepted_curve_value_tasks_27b": 0,
+    "comparison": [
+      {
+        "pilot_number": 17,
+        "7b": "Correct one-panel layout and legend styles; all four numeric tables invented/misassigned samples.",
+        "27b": "Correct layout/legend/series identities. Three curve tables mostly abstain with placeholders; red solid has proper signs/x locations but final y remains wrong.",
+        "assessment": "Safer/more correct semantic mapping, no accepted curve-value extraction (0/4 for both models)."
+      },
+      {
+        "pilot_number": 30,
+        "7b": "Nonnumeric placeholders and invented/incorrect Gain space line geometry.",
+        "27b": "Nonnumeric placeholders persist and both red ceilings are omitted.",
+        "assessment": "No usable geometry improvement; some false content removed at the expense of missing essential content."
+      },
+      {
+        "pilot_number": 62,
+        "7b": "Correct box text, wrong positions; ambiguous repeated branches and missing ellipsis path.",
+        "27b": "Seven real boxes/coarse placement correct. All nine main/ellipsis connections distinguish Subgraph 1/k; one connector style wrong. Group fill/border fields underspecified.",
+        "assessment": "Clear improvement in diagram topology and box layout; full styling still needs work."
+      },
+      {
+        "pilot_number": 65,
+        "7b": "All six printed values correct, but both panels labelled horizontal bars.",
+        "27b": "All six values remain correct and both orientations now vertical. Right values contain data_values wrappers.",
+        "assessment": "Best candidate for a small image-plus-description generation trial after separate mechanical value-format normalization; not an accepted training pair."
+      },
+      {
+        "pilot_number": 91,
+        "7b": "Formulas correct; wrong nesting and generic arrow endpoints/label positions.",
+        "27b": "Formulas and specific inner-boundary endpoints correct. Region prefix fixes nesting, but regions output truncates. Vertical-arrow label placement still wrong.",
+        "assessment": "Partial factual improvement, with one technical regression blocking the full bundle."
+      }
+    ],
+    "candidate_for_generation_trial_after_format_normalization": [
+      65
+    ],
+    "complete_image_descriptions_accepted_as_is": 0,
+    "training_pairs_accepted": 0,
+    "tikz_generated": 0,
+    "previous_versions_modified": 0,
+    "previous_gpu_pinned_files_matched": 63,
+    "conclusion": "27B improves box/connection understanding and bar orientation, and is more cautious about several curves; it still does not recover reliable curve coordinates or a fully usable set of five reconstruction specifications.",
+    "comparison_limits": [
+      "Assistant visual audit of five development figures; human confirmation remains pending.",
+      "Same task definitions/crops/schemas/output budgets, but 27B native vision processing and non-thinking sampling differ from 7B greedy decoding; not a model-size-only causal experiment.",
+      "Fewer explicit factual errors partly reflects missing values/abstention, not successful coordinate recovery.",
+      "Task-level passes do not certify full figures or training pairs. The failed region output was reviewed as a prefix and was not repaired."
+    ],
+    "model_27b": {
+      "model_id": "Qwen/Qwen3.5-27B",
+      "model_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+      "sampling": {
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5,
+        "repetition_penalty": 1.0,
+        "seed": 20261206
+      },
+      "enable_thinking": false
+    },
+    "input_hashes": {
+      "27b_observations": "e3357f1c0ea4e6559349901c9cc3b2157247859297b479ce0b5d8376115f028c",
+      "27b_config": "6dcbcbcc3342da0668bfffcc0baa4b5ddc6abdb3a086754a3e9d28099edc5df9",
+      "7b_observations": "0372150b824d858f9b0dd019bf5960cdfdcba69e534576928b6a1914177d295d",
+      "7b_review": "a8de214f8306244758dbf814033a12d8d4702640475e4c596833d908f3c793ba"
+    }
+  }
+}

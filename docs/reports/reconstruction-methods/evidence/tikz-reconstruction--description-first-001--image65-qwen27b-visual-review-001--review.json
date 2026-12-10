@@ -1,0 +1,52 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-visual-review-001/review.json",
+  "original_sha256": "29ec6defab88a022bd141a26bc1d0aa6b1ac7f698c44840e91b2962c5e0ba6cb",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "pilot_number": 65,
+    "raw_compilation": "compilation_failed",
+    "raw_errors": [
+      "error: figure.tex:1: LaTeX Error: Missing \\begin{document}.",
+      "error: something bad happened inside XeTeX; its output follows:",
+      "! LaTeX Error: Missing \\begin{document}.",
+      "error: the XeTeX engine had an unrecoverable error"
+    ],
+    "code_block_only_compilation": "compilation_failed",
+    "code_block_only_errors": [
+      "error: figure.tex:39: Package pgfplots Error: Sorry, the input coordinate `Qwen' has not been defined with 'symbolic x coords={Qwen + Search, VA (w/o GRPO), VA (Full)}... Maybe it has been misspelled? Or did you mean something like [normalized]Qwen?.",
+      "error: something bad happened inside XeTeX; its output follows:",
+      "! Package pgfplots Error: Sorry, the input coordinate `Qwen' has not been defin",
+      "error: the XeTeX engine had an unrecoverable error"
+    ],
+    "code_block_extraction": "One latex fenced block copied verbatim; no edits inside it; original output retained.",
+    "new_render_available": false,
+    "assessment": "Regression from the previous compiling repair; do not replace the previous version or accept a training pair.",
+    "source_level_changes": [
+      "Adds Method labels, explicit y ticks and angled category text, but these improvements are unverified because no render exists."
+    ],
+    "issues": [
+      {
+        "severity": "blocking",
+        "issue": "Raw output includes explanation and Markdown in the .tex file. The current extractor only strips a fence when the entire response is fenced, so it did not handle this response. Raw compilation fails before the document begins."
+      },
+      {
+        "severity": "blocking",
+        "issue": "The exact code block also fails compilation: the whitespace-delimited table splits the multiword category Qwen + Search into cells, producing an undefined symbolic coordinate Qwen."
+      },
+      {
+        "severity": "major",
+        "issue": "Several abandoned alternative left-panel plotting blocks remain in executable source. They would risk duplicated bars if earlier syntax issues were repaired."
+      },
+      {
+        "severity": "major",
+        "issue": "Explicit point metadata 0/1 is used with nodes near coords, risking annotations of metadata instead of the required bar values."
+      }
+    ],
+    "comparison": "Original target and previous successful one-page render visually inspected. New visual fidelity cannot be evaluated because both raw and code-block-only compile attempts fail.",
+    "token_limit_reached": false,
+    "previous_local_files_verified_unchanged": 322,
+    "alex_protected_hashes_matched_locally": 21,
+    "manual_code_repairs_applied": 0,
+    "accepted_training_pairs": 0
+  }
+}

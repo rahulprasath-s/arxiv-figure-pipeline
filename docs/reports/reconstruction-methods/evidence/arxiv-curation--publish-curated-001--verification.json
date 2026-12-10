@@ -1,0 +1,21 @@
+{
+  "source_artifact": "arxiv-curation/publish-curated-001/verification.json",
+  "original_sha256": "4a54f25664cf9339357fa21497aa1cb2e656dc049e1c444ca7239aed844111e9",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "status": "verified",
+    "repo_id": "Uruva/arxiv-scientific-figures-curated",
+    "private": true,
+    "revision": "dd1336309b79658664ae1777b2b100556d42fb26",
+    "images": 61215,
+    "verified_files": 61220,
+    "verified_image_bytes": 15689210648,
+    "source_repo": "Uruva/arxiv-scientific-figures-no-tikz",
+    "source_revision_unchanged": "e0ffa84c28c729f5bdcbefed617de6748c55f33d",
+    "local_source_metadata_unchanged": true,
+    "local_images_deleted": 0,
+    "verification": "Exact file set plus every file size and LFS SHA256 or Git blob SHA1",
+    "curation_status": "keep_candidates_not_certified_clean",
+    "training_pairs_accepted": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source_artifact": "tikz-reconstruction/pilot-100/baseline-mirror/run_config.json",
+  "original_sha256": "e3628d7954ee29f619233e4cdec2ad56c049010471400d342d5f673183ad6fba",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "model": "<alex-workspace>/tikz-reconstruction/models/EdiTikZ-9B",
+    "model_id": "nllg/EdiTikZ-9B",
+    "model_revision": "3068aa294b354af4c589a7f5067d3ea5368baa8e",
+    "manifest_sha256": "bf110c1430991fa32ff865b8a98a6408e2895884f461b3da600f6433911265f1",
+    "raw": "<alex-workspace>/arxiv-curation/raw",
+    "prompt": "<TASK_RECONSTRUCTION>\nThis is an image of a scientific figure. Reconstruct it in TikZ.\nWrap your code using \\documentclass[tikz]{standalone}, and include \\begin{document} ... \\end{document}. Only output valid LaTeX code with no extra text.",
+    "derived": "<alex-workspace>/arxiv-curation/outputs/derived-crops-001",
+    "task": "reconstruction",
+    "image_size": [
+      448,
+      448
+    ],
+    "image_resize": "bicubic",
+    "generation": {
+      "max_new_tokens": 4096,
+      "do_sample": true,
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "use_cache": true
+    },
+    "base_seed": 42,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "packages": {
+      "torch": "2.7.1",
+      "transformers": "5.3.0",
+      "accelerate": "1.12.0",
+      "Pillow": "13.0.0"
+    }
+  }
+}

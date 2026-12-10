@@ -1,0 +1,120 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/crop-review-001/summary.json",
+  "original_sha256": "21aa0ccca0f41394082d88dfde44874331558f264d3c9dfd676baaa299e049d6",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "reviewed_images": 5,
+    "reviewed_views": 15,
+    "valid_json_observations": 12,
+    "invalid_json_observations": 3,
+    "truncated_observations": 3,
+    "invalid_and_truncated_same_views": true,
+    "view_verdicts": {
+      "factual_errors": 9,
+      "usable_fragment": 2,
+      "needs_revision": 1,
+      "failed_truncated": 3
+    },
+    "failed_view_keys": [
+      "065-overview",
+      "065-left_panel",
+      "065-right_panel"
+    ],
+    "factual_error_view_keys": [
+      "017-overview",
+      "017-whole_plot",
+      "030-overview",
+      "030-left_panel",
+      "030-right_panel",
+      "062-upper_region",
+      "062-lower_region",
+      "091-overview",
+      "091-left_arrow_label"
+    ],
+    "needs_revision_view_keys": [
+      "062-overview"
+    ],
+    "usable_fragment_view_keys": [
+      "017-legend_detail",
+      "091-upper_arrow_label"
+    ],
+    "complete_image_descriptions_accepted": 0,
+    "raw_images_modified": 0,
+    "previous_versions_modified": 0,
+    "tikz_generated": 0,
+    "training_pairs_accepted": 0,
+    "reviewer": "assistant_visual_review",
+    "human_confirmation": "pending",
+    "cases": [
+      {
+        "pilot_number": 17,
+        "views_reviewed": 3,
+        "complete_reconstruction_description_accepted": false,
+        "view_verdicts": {
+          "overview": "factual_errors",
+          "whole_plot": "factual_errors",
+          "legend_detail": "usable_fragment"
+        }
+      },
+      {
+        "pilot_number": 30,
+        "views_reviewed": 3,
+        "complete_reconstruction_description_accepted": false,
+        "view_verdicts": {
+          "overview": "factual_errors",
+          "left_panel": "factual_errors",
+          "right_panel": "factual_errors"
+        }
+      },
+      {
+        "pilot_number": 62,
+        "views_reviewed": 3,
+        "complete_reconstruction_description_accepted": false,
+        "view_verdicts": {
+          "overview": "needs_revision",
+          "upper_region": "factual_errors",
+          "lower_region": "factual_errors"
+        }
+      },
+      {
+        "pilot_number": 65,
+        "views_reviewed": 3,
+        "complete_reconstruction_description_accepted": false,
+        "view_verdicts": {
+          "overview": "failed_truncated",
+          "left_panel": "failed_truncated",
+          "right_panel": "failed_truncated"
+        }
+      },
+      {
+        "pilot_number": 91,
+        "views_reviewed": 3,
+        "complete_reconstruction_description_accepted": false,
+        "view_verdicts": {
+          "overview": "factual_errors",
+          "upper_arrow_label": "usable_fragment",
+          "left_arrow_label": "factual_errors"
+        }
+      }
+    ],
+    "comparison_with_first_pass": {
+      "17": "No reliable numerical recovery: invented samples and wrong series remain.",
+      "30": "No reliable curve/fill recovery; zero tables are wrong.",
+      "62": "Main overview flow improved, but geometry, ellipsis branch and focus edges remain wrong.",
+      "65": "All three views truncated; overview prefix recovers six printed values, but no complete observation.",
+      "91": "Formula crops preserve rho; overview and left focus introduce invented graph edges."
+    },
+    "recommendation": "Do not generate TikZ from the raw combined observations. Keep useful text fragments separate. Diagnose a more compact task-specific extraction format on a few cases before another bulk retry; larger token budgets alone do not address invented values or connections.",
+    "limitations": [
+      "Assistant review, not independent human-validated ground truth.",
+      "Original-source previews were used for visual review; underlying scientific data are unavailable.",
+      "Review-guided crop selection, structured schema and prompting changed together; this does not isolate a crop-only effect.",
+      "Correct fragments do not make a whole observation or image description accepted."
+    ],
+    "input_hashes": {
+      "observations_jsonl": "83160a9e8ca7782b4775a6caaac71fa2180fb05c37426ec1f041b12194bbafb0",
+      "run_config": "86b2d45d8159750b087db7c36129b143a08c984c556e1e6d1d2c49e7bd627217",
+      "recipes": "af2335a4eca23f687da273dac0d62cc7ef52acac69a3e44e72a7fbb35d14d331"
+    }
+  }
+}

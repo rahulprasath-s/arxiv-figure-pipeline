@@ -1,0 +1,35 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-qwen27b-review-001/review.json",
+  "original_sha256": "e44a1ae18d46d63fc5243bb03adee832d3721984d113fece0b800da447cf4cac",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "pilot_number": 65,
+    "model_id": "Qwen/Qwen3.5-27B",
+    "model_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+    "unchanged_compilation": "compilation_failed",
+    "compiler_errors": [
+      "error: figure.tex:53: Argument of \\pgfplots@evalute@tikz@coord@system@interface@xy has an extra }",
+      "error: something bad happened inside XeTeX; its output follows:",
+      "error: the XeTeX engine had an unrecoverable error"
+    ],
+    "render_available": false,
+    "token_limit_reached": false,
+    "source_review": [
+      "Both numeric triples match the target: 28.9, 44.1, 60.0; 2.91, 3.04, 3.75.",
+      "Source retains the correct category strings, panel titles, y-axis labels and y limits.",
+      "Left third bar is gray, rather than the target orange-red.",
+      "Both Method x-axis labels are omitted.",
+      "Left value annotations do not specify percent signs.",
+      "The right highlight is attempted as a separate node over a gray bar, using physical height rather than a data-scaled colored bar.",
+      "PGFPlots reports a coordinate-parsing error when closing the second axis. The custom node uses an unbraced symbolic category containing parentheses. No PDF pages were produced."
+    ],
+    "comparison": "The EdiTikZ description-conditioned program compiled with major layout errors. Qwen27B preserves the supplied values/labels in source but fails compilation; there is no evidence of improved rendered reconstruction.",
+    "assessment": "Not usable unchanged; no accepted training pair.",
+    "review_method": "Visual inspection of original and previous EdiTikZ render; unchanged Qwen source and compiler-log review. Qwen visual fidelity cannot be scored without a render.",
+    "same_description_verified": true,
+    "remote_protected_hashes_matched_locally": 13,
+    "previous_files_verified_unchanged": 260,
+    "code_repairs_applied": 0,
+    "accepted_training_pairs": 0
+  }
+}

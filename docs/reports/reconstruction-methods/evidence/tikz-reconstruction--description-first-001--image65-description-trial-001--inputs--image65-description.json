@@ -1,0 +1,123 @@
+{
+  "source_artifact": "tikz-reconstruction/description-first-001/image65-description-trial-001/inputs/image65-description.json",
+  "original_sha256": "51742f93cf79902ccafc2176fa01ea3c294d4e0aa1b344499d7c8831a97d9177",
+  "publication_note": "Snapshot for the report. Machine-specific path prefixes are replaced; scientific content and original audit verdicts are retained.",
+  "data": {
+    "version": 1,
+    "pilot_number": 65,
+    "image_id": "8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2",
+    "manifest_sha256": "541b6e5ade8a5a5f9b31bd1f9460aead5384c57e54b351a320e56cf2e7525927",
+    "row": {
+      "image_id": "8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2",
+      "file_name": "8a/8aff83692d907c7a716d0e1fd494a734830facc3f0bb65eba42d6596a890a2a2.png",
+      "paper_id": "2607.06374v1",
+      "image_origin": "raw",
+      "width": 998,
+      "height": 347,
+      "pilot_number": 65,
+      "figure_type": "plot",
+      "curation_decision": "keep_candidate",
+      "baseline_tex_sha256": "154d275a5ffd4cd27155c3c5d50dee78c2661557145826ccef957374568cdba3",
+      "baseline_raw_text_sha256": "154d275a5ffd4cd27155c3c5d50dee78c2661557145826ccef957374568cdba3",
+      "selection_seed": 20261206,
+      "selection_status": "description_first_development_sample",
+      "baseline_results_sha256": "9efc48b084fa74df7f510733740e08d237929acf617c8158263581494207c24b"
+    },
+    "captioner_model_id": "Qwen/Qwen3.5-27B",
+    "captioner_revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+    "source_config_sha256": "6dcbcbcc3342da0668bfffcc0baa4b5ddc6abdb3a086754a3e9d28099edc5df9",
+    "source_records": [
+      {
+        "task_key": "065-left_bar_values",
+        "record_sha256": "38214a9cfbbbdab72261e13c968fd3201a519c01092736181f9b8f0f02503839",
+        "response_sha256": "7b6cf8046173bc1a5f6eb19a81c565c747aa2b5eeca122c7bd26d04bd144ea94"
+      },
+      {
+        "task_key": "065-right_bar_values",
+        "record_sha256": "8938862ec57b12a12ec7af3e80ee11b1b6cc92e3d883af830ab406dece5b0174",
+        "response_sha256": "f0ff355de80915a7b190b98c49174d7adafbaa2c050c0463e7bfef40edec1ab6"
+      }
+    ],
+    "normalized_panels": [
+      {
+        "region": "left",
+        "observation": {
+          "title": "(a) External Link Validity (3 tasks pooled)",
+          "y_label": "Link Validity Rate (%)",
+          "rows": [
+            {
+              "category": "Qwen + Search",
+              "printed_value": "28.9%",
+              "colour": "gray"
+            },
+            {
+              "category": "VA (w/o GRPO)",
+              "printed_value": "44.1%",
+              "colour": "gray"
+            },
+            {
+              "category": "VA (Full)",
+              "printed_value": "60.0%",
+              "colour": "red"
+            }
+          ],
+          "orientation": "vertical",
+          "uncertain": []
+        }
+      },
+      {
+        "region": "right",
+        "observation": {
+          "title": "(b) Neutrality under Ambiguity (3 tasks pooled)",
+          "y_label": "Neutrality Score",
+          "rows": [
+            {
+              "category": "Qwen + Search",
+              "printed_value": "2.91",
+              "colour": "grey"
+            },
+            {
+              "category": "VA (w/o GRPO)",
+              "printed_value": "3.04",
+              "colour": "grey"
+            },
+            {
+              "category": "VA (Full)",
+              "printed_value": "3.75",
+              "colour": "red"
+            }
+          ],
+          "orientation": "vertical",
+          "uncertain": []
+        }
+      }
+    ],
+    "format_changes": [
+      {
+        "field": "rows[0].printed_value",
+        "before": "data_values: [2.91]",
+        "after": "2.91",
+        "task_key": "065-right_bar_values"
+      },
+      {
+        "field": "rows[1].printed_value",
+        "before": "data_values: [3.04]",
+        "after": "3.04",
+        "task_key": "065-right_bar_values"
+      },
+      {
+        "field": "rows[2].printed_value",
+        "before": "data_values: [3.75]",
+        "after": "3.75",
+        "task_key": "065-right_bar_values"
+      }
+    ],
+    "description": "Left panel:\nTitle: (a) External Link Validity (3 tasks pooled)\nY-axis label: Link Validity Rate (%)\nBar orientation: vertical\nCategories in visible left-to-right order, printed value, colour:\n- Qwen + Search: 28.9%; gray\n- VA (w/o GRPO): 44.1%; gray\n- VA (Full): 60.0%; red\n\nRight panel:\nTitle: (b) Neutrality under Ambiguity (3 tasks pooled)\nY-axis label: Neutrality Score\nBar orientation: vertical\nCategories in visible left-to-right order, printed value, colour:\n- Qwen + Search: 2.91; grey\n- VA (w/o GRPO): 3.04; grey\n- VA (Full): 3.75; red",
+    "description_sha256": "db41f39e39a656b705462e41d736fe0bddad797f41d92573060392d4dc2213cd",
+    "numeric_values_changed": false,
+    "normalization_scope": "Strip data_values: [number] wrappers only; preserve all other fields.",
+    "review_status": "assistant_reviewed_extraction_with_mechanical_format_cleanup",
+    "training_pair_accepted": false,
+    "tikz_generated": false
+  }
+}

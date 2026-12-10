@@ -82,6 +82,10 @@ Then try [automatic compiler feedback](docs/qwen-compiler-feedback.md),
 [compiler repair with retained visual requirements](docs/qwen-visual-compiler-repair.md).
 The [keep-only publication workflow](docs/keep-only-publication.md) copies the curated
 subset into a separate private Hub dataset and verifies every destination file.
+The [reconstruction experiment reports](docs/reports/reconstruction-methods/README.md)
+document direct and description-first results with selected figures, audit evidence
+and slide outlines. Only the 11 selected report illustrations are included; datasets and generated
+experiment directories remain outside Git.
 
 ## Tests
 
