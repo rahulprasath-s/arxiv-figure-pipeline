@@ -77,6 +77,9 @@ The [EdiTikZ pilot](docs/reconstruction.md) records reconstruction and rendering
 and checkpoint migration. Keep the scripts together: several import sibling helpers.
 For subsequent experiments, see [description and render-feedback trials](docs/image65-description-and-feedback.md)
 and [pinned Qwen3.5-27B extraction and generation](docs/qwen27b-generation.md).
+Then try [automatic compiler feedback](docs/qwen-compiler-feedback.md),
+[two-image visual refinement](docs/qwen-render-feedback.md), and
+[compiler repair with retained visual requirements](docs/qwen-visual-compiler-repair.md).
 The [keep-only publication workflow](docs/keep-only-publication.md) copies the curated
 subset into a separate private Hub dataset and verifies every destination file.
 
