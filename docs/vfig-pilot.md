@@ -48,3 +48,31 @@ verifies dimensions and RGB pixel hashes for cases **17, 30, 62, 65 and 91**.
 It tokenizes all five original images without loading weights or writing outputs.
 It does not prove that GPU inference will fit or complete. Previous models,
 descriptions, repairs and original figures remain read-only inputs.
+
+## GPU generation
+
+Transfer `run_vfig_pilot.py` and `vfig_inputs.py` to `tikz-reconstruction` on Alex,
+then run the same preflight arguments with `--output` pointing to a NEW directory
+and `--check-only`. `configs/vfig-five.sbatch` requests one GPU for 30 minutes.
+It uses the existing environment's Transformers backend, not the vLLM engine;
+the environment name does not select an inference engine. PyTorch uses BF16 and
+SDPA, greedy decoding and an 8192-token output budget per original image.
+
+```bash
+sbatch --export=ALL,ARXIV_WORKSPACE="$ARXIV_WORKSPACE" \
+  --output="$ARXIV_WORKSPACE/tikz-reconstruction/vfig-five-%j.log" \
+  configs/vfig-five.sbatch
+```
+
+The output is `tikz-reconstruction/vfig-five-001/run-JOBID`. Each raw response,
+extracted SVG (if one unambiguous document exists), identity and content hashes
+are saved as soon as that case completes. XML status and token-budget flags are
+recorded separately. No syntax repairs, raster embedding substitutions or manual
+description conditioning are performed. Well-formed XML is not a security,
+rendering or scientific-fidelity certificate.
+
+This small runner refuses an existing output directory. It does not resume a
+partially completed run; retain that run and use a new version, rather than
+overwriting results. A Python exception writes an incomplete summary; a forced
+Slurm kill can leave only per-case files. Inspect `results.jsonl` and the job log
+if `summary.json` is absent. Thirty minutes is a request, not a completion guarantee.
