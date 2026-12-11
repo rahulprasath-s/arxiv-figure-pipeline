@@ -87,6 +87,13 @@ document direct and description-first results with selected figures, audit evide
 and slide outlines. Only the 11 selected report illustrations are included; datasets and generated
 experiment directories remain outside Git.
 
+For the API-free SVG experiment, see the [VFIG-8B pilot runbook](docs/vfig-pilot.md)
+and [five-image review protocol](docs/vfig-review.md). This uses the authors'
+released weights for direct image-to-SVG inference; it is separate from their
+Gemini describe-and-generate data pipeline and from our TikZ experiments.
+Download and input checks run without a GPU; generation uses a new job-specific
+folder. No VFIG output has been accepted as a training pair by these scripts.
+
 ## Tests
 
 ```bash
@@ -96,3 +103,6 @@ PYTHONPATH=src python -B -W error::ResourceWarning -m unittest discover -s tests
 Tests use temporary data and a fake Hugging Face API. They do not use credentials,
 upload real data, or clean up an actual collection. No image dataset, SQLite
 database, token, or runtime cache is tracked in this Git repository.
+The VFIG tests exercise pixel identity, protected paths, shard presence, ambiguous
+or malformed SVG responses, truncation flags and preservation of existing output.
+They use tiny temporary fixtures, not a downloaded checkpoint or GPU inference.

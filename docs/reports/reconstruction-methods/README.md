@@ -18,3 +18,13 @@ JSON snapshots of the saved audits/configurations with machine-specific path
 prefixes removed. Original source-artifact hashes are retained for traceability;
 these snapshots are not model outputs, credentials or full datasets. The original
 experiment folders remain outside the repository and unchanged.
+
+## Follow-up: local VFIG experiment
+
+The later [VFIG-8B pilot](../../vfig-pilot.md) tests the authors' released SVG
+checkpoint on the same five development figures. It does not rerun the
+Gemini-3-Pro describe-and-generate pipeline from Appendix A.2. The historical
+reports above remain observations about our EdiTikZ/Qwen configurations, not
+evidence that VFIG or description-first reconstruction generally fails.
+Follow the [separate review protocol](../../vfig-review.md); no VFIG quality
+results or accepted training pairs are claimed in this documentation update.
