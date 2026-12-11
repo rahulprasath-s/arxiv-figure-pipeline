@@ -23,6 +23,21 @@ conditioning, not a guarantee of official training support.
 
 ## Render feedback
 
+For fresh, image-grounded retries of reviewed pilot cases, use
+`retry_editikz_feedback.py` and `configs/retry-editikz-feedback.sbatch`.
+Each feedback JSONL record identifies `pilot_number`, `image_id`,
+`baseline_tex_sha256`, and nonempty `feedback`. The runner checks these against
+the original 100-case manifest and reference checkpoints before inference.
+Run with `--check-only` first; this verifies inputs without loading weights.
+The Slurm template requires `ARXIV_WORKSPACE` pointing to the cluster workspace;
+transfer this runner alongside `run_editikz_curated.py` and its sibling helpers.
+Choose a new `--output` for every retry. The default template output is a single
+version and must be changed before resubmitting after an earlier attempt.
+The runner saves raw responses, extracted LaTeX, prompts and provenance. Its
+completion flag means generation finished, not that any training pair passed
+compilation or factual review. This historical retry path is separate from the
+VFIG SVG experiment.
+
 `refine_image65_render.py` accepts `--trial`, `--inputs`, `--raw`, `--model`,
 `--output`, optional `--derived`, and `--check-only`. It expects a versioned trial
 with `inputs/image65-description.json`, `run-001/run_config.json`, and the guided
