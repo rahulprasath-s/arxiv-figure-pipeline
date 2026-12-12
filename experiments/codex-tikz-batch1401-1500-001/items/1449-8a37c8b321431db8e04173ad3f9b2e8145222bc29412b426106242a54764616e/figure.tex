@@ -1,0 +1,171 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=-0.6,xmax=1,ymin=0,ymax=330,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={$\cos\theta_\mu$},ylabel={Number of events / 0.08},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={Signal sample FGD2Y}]
+\addplot[draw=none,forget plot] coordinates {(-0.6,0)(1,330)};
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.5968,0) rectangle (axis cs:-0.5232,0.48);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.5168,0) rectangle (axis cs:-0.4432,0.52);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.4368,0) rectangle (axis cs:-0.3632,0.64);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.3568,0) rectangle (axis cs:-0.2832,0.8);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.2768,0) rectangle (axis cs:-0.2032,0.8);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.1968,0) rectangle (axis cs:-0.1232,0.6);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.1168,0) rectangle (axis cs:-0.0432,0.48);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:-0.0368,0) rectangle (axis cs:0.0368,0.4);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.0432,0) rectangle (axis cs:0.1168,0.48);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.1232,0) rectangle (axis cs:0.1968,0.64);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.2032,0) rectangle (axis cs:0.2768,0.88);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.2832,0) rectangle (axis cs:0.3568,1.2);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.3632,0) rectangle (axis cs:0.4368,1.52);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.4432,0) rectangle (axis cs:0.5168,1.72);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.5232,0) rectangle (axis cs:0.5968,2);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.6032,0) rectangle (axis cs:0.6768,2.36);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.6832,0) rectangle (axis cs:0.7568,2.72);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.7632,0) rectangle (axis cs:0.8368,3.4);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.8432,0) rectangle (axis cs:0.9168,5.6);
+\path[fill=cPink,draw=black!60,line width=.25pt] (axis cs:0.9232,0) rectangle (axis cs:0.9968,12.4);
+\addlegendimage{area legend,fill=cPink,draw=black!40}
+\addlegendentry{Non-C}
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.5968,0.48) rectangle (axis cs:-0.5232,1.08);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.5168,0.52) rectangle (axis cs:-0.4432,1.17);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.4368,0.64) rectangle (axis cs:-0.3632,1.44);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.3568,0.8) rectangle (axis cs:-0.2832,1.8);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.2768,0.8) rectangle (axis cs:-0.2032,1.8);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.1968,0.6) rectangle (axis cs:-0.1232,1.35);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.1168,0.48) rectangle (axis cs:-0.0432,1.08);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:-0.0368,0.4) rectangle (axis cs:0.0368,0.9);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.0432,0.48) rectangle (axis cs:0.1168,1.08);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.1232,0.64) rectangle (axis cs:0.1968,1.44);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.2032,0.88) rectangle (axis cs:0.2768,1.98);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.2832,1.2) rectangle (axis cs:0.3568,2.7);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.3632,1.52) rectangle (axis cs:0.4368,3.42);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.4432,1.72) rectangle (axis cs:0.5168,3.87);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.5232,2) rectangle (axis cs:0.5968,4.5);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.6032,2.36) rectangle (axis cs:0.6768,5.31);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.6832,2.72) rectangle (axis cs:0.7568,6.12);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.7632,3.4) rectangle (axis cs:0.8368,7.65);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.8432,5.6) rectangle (axis cs:0.9168,12.6);
+\path[fill=cPurple,draw=black!60,line width=.25pt] (axis cs:0.9232,12.4) rectangle (axis cs:0.9968,27.9);
+\addlegendimage{area legend,fill=cPurple,draw=black!40}
+\addlegendentry{O-other}
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.5968,1.08) rectangle (axis cs:-0.5232,2.88);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.5168,1.17) rectangle (axis cs:-0.4432,3.12);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.4368,1.44) rectangle (axis cs:-0.3632,3.84);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.3568,1.8) rectangle (axis cs:-0.2832,4.8);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.2768,1.8) rectangle (axis cs:-0.2032,4.8);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.1968,1.35) rectangle (axis cs:-0.1232,3.6);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.1168,1.08) rectangle (axis cs:-0.0432,2.88);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:-0.0368,0.9) rectangle (axis cs:0.0368,2.4);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.0432,1.08) rectangle (axis cs:0.1168,2.88);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.1232,1.44) rectangle (axis cs:0.1968,3.84);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.2032,1.98) rectangle (axis cs:0.2768,5.28);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.2832,2.7) rectangle (axis cs:0.3568,7.2);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.3632,3.42) rectangle (axis cs:0.4368,9.12);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.4432,3.87) rectangle (axis cs:0.5168,10.32);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.5232,4.5) rectangle (axis cs:0.5968,12);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.6032,5.31) rectangle (axis cs:0.6768,14.16);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.6832,6.12) rectangle (axis cs:0.7568,16.32);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.7632,7.65) rectangle (axis cs:0.8368,20.4);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.8432,12.6) rectangle (axis cs:0.9168,33.6);
+\path[fill=yellow!70,draw=black!60,line width=.25pt] (axis cs:0.9232,27.9) rectangle (axis cs:0.9968,74.4);
+\addlegendimage{area legend,fill=yellow!70,draw=black!40}
+\addlegendentry{O-CC1pi}
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.5968,2.88) rectangle (axis cs:-0.5232,3.36);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.5168,3.12) rectangle (axis cs:-0.4432,3.64);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.4368,3.84) rectangle (axis cs:-0.3632,4.48);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.3568,4.8) rectangle (axis cs:-0.2832,5.6);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.2768,4.8) rectangle (axis cs:-0.2032,5.6);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.1968,3.6) rectangle (axis cs:-0.1232,4.2);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.1168,2.88) rectangle (axis cs:-0.0432,3.36);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:-0.0368,2.4) rectangle (axis cs:0.0368,2.8);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.0432,2.88) rectangle (axis cs:0.1168,3.36);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.1232,3.84) rectangle (axis cs:0.1968,4.48);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.2032,5.28) rectangle (axis cs:0.2768,6.16);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.2832,7.2) rectangle (axis cs:0.3568,8.4);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.3632,9.12) rectangle (axis cs:0.4368,10.64);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.4432,10.32) rectangle (axis cs:0.5168,12.04);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.5232,12) rectangle (axis cs:0.5968,14);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.6032,14.16) rectangle (axis cs:0.6768,16.52);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.6832,16.32) rectangle (axis cs:0.7568,19.04);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.7632,20.4) rectangle (axis cs:0.8368,23.8);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.8432,33.6) rectangle (axis cs:0.9168,39.2);
+\path[fill=cGreen,draw=black!60,line width=.25pt] (axis cs:0.9232,74.4) rectangle (axis cs:0.9968,86.8);
+\addlegendimage{area legend,fill=cGreen,draw=black!40}
+\addlegendentry{C-other}
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.5968,3.36) rectangle (axis cs:-0.5232,4.56);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.5168,3.64) rectangle (axis cs:-0.4432,4.94);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.4368,4.48) rectangle (axis cs:-0.3632,6.08);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.3568,5.6) rectangle (axis cs:-0.2832,7.6);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.2768,5.6) rectangle (axis cs:-0.2032,7.6);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.1968,4.2) rectangle (axis cs:-0.1232,5.7);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.1168,3.36) rectangle (axis cs:-0.0432,4.56);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:-0.0368,2.8) rectangle (axis cs:0.0368,3.8);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.0432,3.36) rectangle (axis cs:0.1168,4.56);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.1232,4.48) rectangle (axis cs:0.1968,6.08);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.2032,6.16) rectangle (axis cs:0.2768,8.36);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.2832,8.4) rectangle (axis cs:0.3568,11.4);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.3632,10.64) rectangle (axis cs:0.4368,14.44);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.4432,12.04) rectangle (axis cs:0.5168,16.34);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.5232,14) rectangle (axis cs:0.5968,19);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.6032,16.52) rectangle (axis cs:0.6768,22.42);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.6832,19.04) rectangle (axis cs:0.7568,25.84);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.7632,23.8) rectangle (axis cs:0.8368,32.3);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.8432,39.2) rectangle (axis cs:0.9168,53.2);
+\path[fill=cOrange,draw=black!60,line width=.25pt] (axis cs:0.9232,86.8) rectangle (axis cs:0.9968,117.8);
+\addlegendimage{area legend,fill=cOrange,draw=black!40}
+\addlegendentry{C-CC1pi}
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.5968,4.56) rectangle (axis cs:-0.5232,12);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.5168,4.94) rectangle (axis cs:-0.4432,13);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.4368,6.08) rectangle (axis cs:-0.3632,16);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.3568,7.6) rectangle (axis cs:-0.2832,20);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.2768,7.6) rectangle (axis cs:-0.2032,20);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.1968,5.7) rectangle (axis cs:-0.1232,15);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.1168,4.56) rectangle (axis cs:-0.0432,12);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:-0.0368,3.8) rectangle (axis cs:0.0368,10);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.0432,4.56) rectangle (axis cs:0.1168,12);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.1232,6.08) rectangle (axis cs:0.1968,16);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.2032,8.36) rectangle (axis cs:0.2768,22);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.2832,11.4) rectangle (axis cs:0.3568,30);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.3632,14.44) rectangle (axis cs:0.4368,38);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.4432,16.34) rectangle (axis cs:0.5168,43);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.5232,19) rectangle (axis cs:0.5968,50);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.6032,22.42) rectangle (axis cs:0.6768,59);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.6832,25.84) rectangle (axis cs:0.7568,68);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.7632,32.3) rectangle (axis cs:0.8368,85);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.8432,53.2) rectangle (axis cs:0.9168,140);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.9232,117.8) rectangle (axis cs:0.9968,310);
+\addlegendimage{area legend,fill=cBlue,draw=black!40}
+\addlegendentry{C-CC0pi}
+\addplot[black,thick,only marks,mark=+,mark size=1.6pt,error bars/.cd,y dir=both,y explicit] coordinates {(-0.56,22) +- (0,6) (-0.48,25) +- (0,6) (-0.4,26) +- (0,6) (-0.32,32) +- (0,6) (-0.24,31) +- (0,6) (-0.16,20) +- (0,6) (-0.08,12) +- (0,6) (0,14) +- (0,6) (0.08,20) +- (0,6) (0.16,26) +- (0,6) (0.24,36) +- (0,6) (0.32,49) +- (0,6) (0.4,53) +- (0,6) (0.48,60) +- (0,6) (0.56,74) +- (0,6) (0.64,85) +- (0,6) (0.72,92) +- (0,6) (0.8,102) +- (0,6) (0.88,120) +- (0,6) (0.96,270) +- (0,18)};
+\addlegendentry{Data}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

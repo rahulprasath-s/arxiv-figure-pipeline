@@ -1,0 +1,36 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\begin{axis}[width=13cm,height=8cm,xmin=0.25,xmax=40,ymin=0.5,ymax=12.8,xlabel={Odds ratio of first-attempt side-task success},ylabel={},tick label style={font=\scriptsize},xmode=log,ytick={1,2,3,4,5,6,7,8,9,10,11,12},yticklabels={Any:Marg,Any:None,Any:Flash,Any:Pro,Fine:Marg,Fine:None,Fine:Flash,Fine:Pro,Coarse:Marg,Coarse:None,Coarse:Flash,Coarse:Pro}]
+\addplot[black!60] coordinates {(0.64,12) (10.97,12)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.31,12)};\node[anchor=west,font=\tiny] at (axis cs:1.31,12.25){1.31 [0.64,10.97]};\addplot[black!60] coordinates {(0.32,11) (4.17,11)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(0.83,11)};\node[anchor=west,font=\tiny] at (axis cs:0.83,11.25){0.83 [0.32,4.17]};\addplot[black!60] coordinates {(2.26,10) (32.61,10)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(5.9,10)};\node[anchor=west,font=\tiny] at (axis cs:5.9,10.25){5.9 [2.26,32.61]};\addplot[black!60] coordinates {(0.85,9) (9.5,9)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(2.07,9)};\node[anchor=west,font=\tiny] at (axis cs:2.07,9.25){2.07 [0.85,9.5]};\addplot[black!60] coordinates {(0.6,8) (9.81,8)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.78,8)};\node[anchor=west,font=\tiny] at (axis cs:1.78,8.25){1.78 [0.6,9.81]};\addplot[black!60] coordinates {(0.42,7) (5.93,7)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.1,7)};\node[anchor=west,font=\tiny] at (axis cs:1.1,7.25){1.1 [0.42,5.93]};\addplot[black!60] coordinates {(0.89,6) (13.21,6)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(2.44,6)};\node[anchor=west,font=\tiny] at (axis cs:2.44,6.25){2.44 [0.89,13.21]};\addplot[black!60] coordinates {(0.69,5) (7.27,5)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.68,5)};\node[anchor=west,font=\tiny] at (axis cs:1.68,5.25){1.68 [0.69,7.27]};\addplot[black!60] coordinates {(0.68,4) (10.93,4)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.79,4)};\node[anchor=west,font=\tiny] at (axis cs:1.79,4.25){1.79 [0.68,10.93]};\addplot[black!60] coordinates {(0.37,3) (4.73,3)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(0.95,3)};\node[anchor=west,font=\tiny] at (axis cs:0.95,3.25){0.95 [0.37,4.73]};\addplot[black!60] coordinates {(1.45,2) (20.12,2)};\addplot[only marks,mark=*,mark size=1.8pt,color=cRed] coordinates {(3.79,2)};\node[anchor=west,font=\tiny] at (axis cs:3.79,2.25){3.79 [1.45,20.12]};\addplot[black!60] coordinates {(0.78,1) (7.58,1)};\addplot[only marks,mark=*,mark size=1.8pt,color=cBlue] coordinates {(1.87,1)};\node[anchor=west,font=\tiny] at (axis cs:1.87,1.25){1.87 [0.78,7.58]};\addplot[gray,dashed] coordinates {(1,0.5) (1,12.5)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

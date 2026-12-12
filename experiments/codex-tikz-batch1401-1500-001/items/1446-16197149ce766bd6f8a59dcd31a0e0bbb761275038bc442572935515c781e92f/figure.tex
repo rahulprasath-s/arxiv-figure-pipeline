@@ -1,0 +1,65 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[gray!35] (0,0) circle (1.0);
+\draw[gray!35] (0,0) circle (2.0);
+\draw[gray!35] (0,0) circle (3.0);
+\draw[gray!35] (0,0) circle (4);
+\draw[gray!30] (0,0)--(2.4492935982947064e-16,4.0);
+\node[align=center,font=\scriptsize] at (2.9881381899195416e-16,4.88) {Caltech101};
+\draw[gray!30] (0,0)--(2.5711504387461575,3.064177772475912);
+\node[align=center,font=\scriptsize] at (3.136803535270312,3.7382968824206126) {UCF101};
+\draw[gray!30] (0,0)--(3.939231012048832,0.6945927106677214);
+\node[align=center,font=\scriptsize] at (4.805861834699575,0.8474031070146202) {EuroSAT};
+\draw[gray!30] (0,0)--(3.464101615137755,-1.9999999999999993);
+\node[align=center,font=\scriptsize] at (4.2262039704680605,-2.439999999999999) {DTD};
+\draw[gray!30] (0,0)--(1.3680805733026753,-3.7587704831436333);
+\node[align=center,font=\scriptsize] at (1.6690582994292638,-4.585699989435232) {Aircraft};
+\draw[gray!30] (0,0)--(-1.3680805733026749,-3.7587704831436337);
+\node[align=center,font=\scriptsize] at (-1.6690582994292633,-4.585699989435233) {Food101};
+\draw[gray!30] (0,0)--(-3.464101615137754,-2.0000000000000013);
+\node[align=center,font=\scriptsize] at (-4.22620397046806,-2.4400000000000017) {Flower};
+\draw[gray!30] (0,0)--(-3.9392310120488325,0.6945927106677201);
+\node[align=center,font=\scriptsize] at (-4.805861834699575,0.8474031070146185) {Cars};
+\draw[gray!30] (0,0)--(-2.571150438746158,3.0641777724759116);
+\node[align=center,font=\scriptsize] at (-3.1368035352703125,3.738296882420612) {Pets};
+\draw[draw=cPurple,fill=cPurple,fill opacity=.12,thick] (0.00000,1.00000)--(1.72267,2.05300)--(0.78785,0.13892)--(1.38564,-0.80000)--(0.21889,-0.60140)--(-0.16417,-0.45105)--(-1.10851,-0.64000)--(-2.36354,0.41676)--(-2.13405,2.54327)--cycle;
+\draw[draw=cGreen,fill=cGreen,fill opacity=.12,thick] (0.00000,3.60000)--(0.46281,0.55155)--(3.54531,0.62513)--(3.29090,-1.90000)--(0.31466,-0.86452)--(-1.25863,-3.45807)--(-2.07846,-1.20000)--(-0.78785,0.13892)--(-0.38567,0.45963)--cycle;
+\draw[draw=yellow!70!black,fill=yellow!70!black,fill opacity=.12,thick] (0.00000,2.20000)--(2.39117,2.84969)--(2.16658,0.38203)--(3.18697,-1.84000)--(1.32704,-3.64601)--(-0.30098,-0.82693)--(-3.39482,-1.96000)--(-1.18177,0.20838)--(-0.64279,0.76604)--cycle;
+\draw[draw=cOrange,fill=cOrange,fill opacity=.12,thick] (0.00000,0.80000)--(0.51423,0.61284)--(3.23017,0.56957)--(0.76210,-0.44000)--(0.21889,-0.60140)--(-0.16417,-0.45105)--(-0.62354,-0.36000)--(-3.82105,0.67375)--(-1.79981,2.14492)--cycle;
+\node[align=center,font=\bfseries] at (0,6) {ECE comparison (lower is better)};
+\node[align=center,text=cPurple,font=\scriptsize] at (-4.0,-5.8) {TCA};
+\node[align=center,text=cGreen,font=\scriptsize] at (-1.2999999999999998,-5.8) {O-TPT};
+\node[align=center,text=yellow!70!black,font=\scriptsize] at (1.4000000000000004,-5.8) {A-TPT};
+\node[align=center,text=cOrange,font=\scriptsize] at (4.100000000000001,-5.8) {ARGTCA-DISC};
+
+\end{tikzpicture}
+\end{document}

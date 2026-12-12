@@ -1,0 +1,55 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=yellow!55,minimum width=2.5cm,minimum height=1.2cm,text width=2.35cm,align=center,inner sep=3pt,] (data) at (0,0) {GSM8K Dataset};
+\node[draw, rectangle,fill=blue!30,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (policy) at (3.5,0) {Policy Model\\(Qwen2.5-0.5B)};
+\path[draw,fill=orange!20,] (6,-3.3) rectangle ++(12,7);
+\node[align=center,] at (12,3.2) {The Experiment Layer};
+\node[draw, rectangle,fill=white,minimum width=2.6cm,minimum height=1cm,text width=2.45cm,align=center,inner sep=3pt,] (extract) at (8,2) {Extract Final\\Answer};
+\node[draw, rectangle,fill=white,minimum width=2.6cm,minimum height=1cm,text width=2.45cm,align=center,inner sep=3pt,] (compare) at (12,2) {Compare to the\\Ground Truth};
+\node[draw, rectangle,fill=white,minimum width=2.5cm,minimum height=1cm,text width=2.35cm,align=center,inner sep=3pt,] (binary) at (16,2) {Return Binary\\Reward};
+\node[draw, rectangle,fill=white,minimum width=2.6cm,minimum height=1.8cm,text width=2.45cm,align=center,inner sep=3pt,] (lookup) at (8,-0.4) {Look up expected\\steps and numbers};
+\node[draw, rectangle,fill=white,minimum width=2.4cm,minimum height=1.8cm,text width=2.25cm,align=center,inner sep=3pt,] (match) at (11,-0.4) {Match predicted\\vs expected};
+\node[draw, rectangle,fill=white,minimum width=2.3cm,minimum height=1.8cm,text width=2.15cm,align=center,inner sep=3pt,] (reward) at (14,-0.4) {Calculate\\Reward Score};
+\node[draw, rectangle,fill=white,minimum width=10cm,minimum height=1.2cm,text width=9.85cm,align=center,inner sep=3pt,] (combine) at (12,-2.4) {Combine Signals: weighted sum of process and outcome rewards\\0.1/0.9,0.5/0.5,0.9/0.1 variants};
+\node[draw, rectangle,fill=gray!40,minimum width=3cm,minimum height=6cm,text width=2.85cm,align=center,inner sep=3pt,] (grpo) at (20,0) {GRPO Optimization\\Rank responses\\Compute advantages\\Update weights};
+\draw[->,] (data) -- (policy);
+\draw[->,] (policy) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Generate reasoning} (lookup);
+\draw[->,] (extract) -- (compare);
+\draw[->,] (compare) -- (binary);
+\draw[->,] (lookup) -- (match);
+\draw[->,] (match) -- (reward);
+\draw[->,] (reward) -- (combine);
+\draw[->,] (binary) -- (combine);
+\draw[->,] (combine) -- (grpo);
+\draw[->,blue!60] (grpo.north) |- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Update model weights} (policy.north);
+\end{tikzpicture}
+\end{document}

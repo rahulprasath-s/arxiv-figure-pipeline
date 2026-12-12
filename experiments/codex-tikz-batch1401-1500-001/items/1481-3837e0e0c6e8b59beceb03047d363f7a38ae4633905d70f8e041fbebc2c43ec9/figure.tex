@@ -1,0 +1,52 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,font=\bfseries] at (0,5) {ADA};
+\draw[gray!45] (0,0) circle (1.0);
+\node[align=center,font=\tiny] at (0.2,1.0) {0.75};
+\draw[gray!45] (0,0) circle (2.0);
+\node[align=center,font=\tiny] at (0.2,2.0) {1};
+\draw[gray!45] (0,0) circle (3.0);
+\node[align=center,font=\tiny] at (0.2,3.0) {1.25};
+\draw[gray!45] (0,0) circle (4.0);
+\node[align=center,font=\tiny] at (0.2,4.0) {1.5};
+\draw[gray!40] (0,0)--(2.6942229581241775e-16,4.4);
+\node[align=center,] at (2.9391523179536476e-16,4.8) {0};
+\draw[gray!40] (0,0)--(4.4,9.769962616701378e-16);
+\node[align=center,] at (4.8,1.0658141036401502e-15) {15};
+\draw[gray!40] (0,0)--(2.2234148191526935e-15,-4.4);
+\node[align=center,] at (2.4255434390756654e-15,-4.8) {30};
+\draw[gray!40] (0,0)--(-4.4,-5.388445916248355e-16);
+\node[align=center,] at (-4.8,-5.878304635907295e-16) {45};
+\draw[draw=blue,fill=red,fill opacity=.8,thick] (0.00000,4.40000)--(0.28432,2.70510)--(0.48236,2.26930)--(0.76636,2.35862)--(0.86228,1.93672)--(1.12000,1.93990)--(1.24610,1.71512)--(1.55238,1.72410)--(1.30793,1.17767)--(1.74748,1.26962)--(1.62813,0.94000)--(1.79055,0.79720)--(1.67386,0.54387)--(1.79979,0.38256)--(2.30729,0.24251)--(1.92000,0.00000)--(1.63102,-0.17143)--(1.68241,-0.35761)--(1.71190,-0.55623)--(1.90017,-0.84601)--(1.97454,-1.14000)--(1.65039,-1.19908)--(1.54574,-1.39179)--(1.33826,-1.48629)--(1.29313,-1.77984)--(0.92000,-1.59349)--(0.78093,-1.75401)--(0.71692,-2.20645)--(0.41582,-1.95630)--(0.31359,-2.98357)--(0.00000,-2.28000)--(-0.19233,-1.82992)--(-0.40751,-1.91717)--(-0.66748,-2.05428)--(-0.81347,-1.82709)--(-1.10000,-1.90526)--(-1.36366,-1.87692)--(-1.25797,-1.39711)--(-1.60519,-1.44532)--(-1.55331,-1.12855)--(-1.93990,-1.12000)--(-1.93672,-0.86228)--(-2.35862,-0.76636)--(-2.15192,-0.45741)--(-2.30729,-0.24251)--(-2.92000,-0.00000)--(-2.14817,0.22578)--(-2.03455,0.43246)--(-2.20645,0.71692)--(-2.37522,1.05752)--(-1.83597,1.06000)--(-1.87692,1.36366)--(-1.78355,1.60591)--(-1.68621,1.87272)--(-1.36366,1.87692)--(-1.30000,2.25167)--(-1.02498,2.30213)--(-0.84053,2.58687)--(-0.53225,2.50406)--(-0.32195,3.06313)--cycle;
+
+\end{tikzpicture}
+\end{document}

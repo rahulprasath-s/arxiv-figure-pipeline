@@ -1,0 +1,9 @@
+Reconstruct an editable diagram. ATSInfer pipeline split by initialization and execution. Static performance profiling and tensor placement load a model; load-aware dynamic transfer builds an asynchronous CPU-GPU runtime with performance recording. user: User requests; positioned at (0,0), rectangle, fill white. llm: LLM Model
+Layers L0...Ln; positioned at (0,2.5), rectangle, fill red!10. hw: Hardware
+GPU,CPU,PCIe,DRAM; positioned at (0,-2.5), rectangle, fill green!10. profile: Performance
+Profile; positioned at (4,2.5), rectangle, fill red!10. place: Static Tensor
+Placement; positioned at (7.3,2.5), rectangle, fill red!10. static: GPU / CPU tensor grid; positioned at (11,2.5), rectangle, fill orange!10. load: Load Model; positioned at (15,2.5), rectangle, fill red!10. dynamic: Load-aware
+Dynamic Transfer; positioned at (4,-2), rectangle, fill green!10. grid: GPU,CPU and
+transfer tensors; positioned at (8,-2), rectangle, fill orange!10. build: Build Runtime; positioned at (11.5,-2), rectangle, fill green!10. coord: Asynchronous CPU-GPU
+Coordination
+Performance Recorder; positioned at (15,-2), rectangle, fill green!10. Annotation: Initialization. Annotation: Execution. llm to profile. profile to place. place to static. static to load. hw to dynamic. user to dynamic. dynamic to grid. grid to build. build to coord. Tensor cells and hardware icons are summarized; static/dynamic stage ordering is retained.

@@ -1,0 +1,61 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, ellipse,fill=blue!60,minimum width=1.8cm,minimum height=0.7cm,text width=1.6500000000000001cm,align=center,inner sep=3pt,text=white] (start) at (0,4) {Start};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q0) at (0,2) {Performance or function new or novel?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q1) at (4,2) {Performance or function bounded by demonstrated capability?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q2) at (8,2) {Performance or function demonstrated operationally?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q3) at (2,-0.5) {Form and fit bounded by demonstrated capability?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q4) at (10,-0.5) {Form and fit demonstrated operationally?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q5) at (4,-3) {Environments bounded by demonstrated capability?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q6) at (12,-3) {Environment less adverse than operationally demonstrated?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q7) at (6,-5.5) {Interface within accepting system capability?};
+\node[draw, diamond,fill=blue!65,minimum width=3.4cm,minimum height=1.7cm,text width=3.25cm,align=center,inner sep=3pt,text=white,font=\scriptsize] (q8) at (12,-5.5) {No process change in manufacture?};
+\node[draw, rectangle,fill=red!70,minimum width=5cm,minimum height=1cm,text width=4.85cm,align=center,inner sep=3pt,] (new) at (1,-8) {New Technology};
+\node[draw, rectangle,fill=orange!80,minimum width=5cm,minimum height=1cm,text width=4.85cm,align=center,inner sep=3pt,] (eng) at (6,-8) {Engineering};
+\node[draw, rectangle,fill=green!60,minimum width=5cm,minimum height=1cm,text width=4.85cm,align=center,inner sep=3pt,] (heritage) at (11,-8) {Heritage};
+\draw[->,] (start) -- (q0);
+\draw[->,] (q0) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (q1);
+\draw[->,] (q1) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (q2);
+\draw[->,] (q1) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q3);
+\draw[->,] (q2) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q4);
+\draw[->,] (q3) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q5);
+\draw[->,] (q4) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q6);
+\draw[->,] (q5) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q7);
+\draw[->,] (q6) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (q8);
+\draw[->,] (q3) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (new);
+\draw[->,] (q5) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (new);
+\draw[->,] (q7) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (new);
+\draw[->,] (q8) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (heritage);
+\draw[->,] (q8) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {No} (eng);
+\draw[->,] (q0) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Yes} (new);
+\end{tikzpicture}
+\end{document}

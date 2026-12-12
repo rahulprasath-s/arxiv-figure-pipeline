@@ -1,0 +1,50 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=orange!15,minimum width=3.5cm,minimum height=1.4cm,text width=3.35cm,align=center,inner sep=3pt,] (problem) at (0,3) {Binary Combinatorial\\Optimization Problem\\(e.g.MCLP)};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=0.9cm,text width=2.85cm,align=center,inner sep=3pt,] (qubo) at (0,1) {QUBO};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (ising) at (0,-1) {Ising Hamiltonian $H_C$};
+\node[draw, rectangle,fill=white,minimum width=3.5cm,minimum height=2cm,text width=3.35cm,align=center,inner sep=3pt,] (param) at (0,-3.4) {Parameters\\Linear ramp:angles beta,gamma};
+\node[draw, rectangle,fill=white,minimum width=4cm,minimum height=1.2cm,text width=3.85cm,align=center,inner sep=3pt,] (lp) at (6,3) {Linear Programming\\relaxation};
+\node[draw, rectangle,fill=yellow!15,minimum width=4cm,minimum height=1.1cm,text width=3.85cm,align=center,inner sep=3pt,] (opt) at (6,1) {Warm-start Optimization};
+\node[draw, rectangle,fill=blue!15,minimum width=8cm,minimum height=3.6cm,text width=7.85cm,align=center,inner sep=3pt,] (circuit) at (7,-2.5) {QAOA\\Initial state |s>\\Alternating mixer and cost unitaries\\Repeated p layers\\Measurements};
+\node[draw, rectangle,fill=yellow!15,minimum width=5cm,minimum height=1.2cm,text width=4.85cm,align=center,inner sep=3pt,] (out) at (7,-5.5) {Classical Optimization\\Minimize expectation of HC};
+\draw[->,] (problem) -- (qubo);
+\draw[->,] (qubo) -- (ising);
+\draw[->,] (ising) -- (param);
+\draw[->,] (problem) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {If warm starting} (lp);
+\draw[->,] (lp) -- (opt);
+\draw[->,] (opt) -- (circuit);
+\draw[->,] (param) -- (circuit);
+\draw[->,] (circuit) -- (out);
+\draw[->,] (out.east) -| node[font=\scriptsize,fill=white,inner sep=1pt,above] {Update angles} (circuit.east);
+\end{tikzpicture}
+\end{document}

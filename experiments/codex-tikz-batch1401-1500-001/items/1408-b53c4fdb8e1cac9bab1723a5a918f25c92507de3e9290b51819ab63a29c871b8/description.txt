@@ -1,0 +1,8 @@
+Reconstruct an editable diagram. Synthetic video data workflow. Real-world videos and camera movement labels feed Gemini3-Pro prompt generation,then Veo3.1 video generation. Manual quality checking routes videos to discard,reclassify or accept; refinement loops to the prompt,while useful outputs enter a final synthetic video set. real: Real-world videos
+Camera movement labels
+Pan left / Push in / Truck left; positioned at (0,0), rectangle, fill blue!5. prompt: Gemini-3-Pro
+Prompt Generation; positioned at (5,1.5), rectangle, fill blue!8. veo: Veo3.1
+Video Generation; positioned at (10,1.5), rectangle, fill green!8. check: Manual Quality Check; positioned at (10,-0.5), rectangle, fill yellow!12. discard: Discard
+Unclassifiable and incoherent; positioned at (4,-3), rectangle, fill red!8. reclass: Reclassified
+Different movement; positioned at (9,-3), rectangle, fill orange!10. accept: Accepted
+Correct movement; positioned at (14,-3), rectangle, fill green!10. final: Final Synthetic Video Set; positioned at (10,-5.2), rectangle, fill blue!10. real to prompt. prompt to veo. veo to check. check to discard. check to reclass. check to accept. check.west to prompt.south: Prompt refinement. reclass to final. accept to final. Video thumbnails and service logos are replaced by native labels.

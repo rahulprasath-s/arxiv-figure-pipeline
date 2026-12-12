@@ -1,0 +1,57 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[gray,line width=1.5pt] (0,0)--(1.5,0)--(1.5,1.7)--(.2,2)--(0,0);
+\draw[gray,line width=1.5pt] (.2,.1)--(-.2,-1);
+\draw[gray,line width=1.5pt] (1.3,.1)--(1.8,-1);
+\draw[gray,line width=1.5pt] (0,.1)--(1.5,-.4);
+\draw[gray,line width=1.5pt] (.2,2)--(.2,3)--(1.4,2.8)--(1.5,1.7);
+\node[draw, rectangle,fill=violet!8,minimum width=3cm,minimum height=2cm,text width=2.85cm,align=center,inner sep=3pt,] (gt) at (4,1) {3D Ground Truth\\PointCloud};
+\node[draw, rectangle,fill=green!8,minimum width=3.2cm,minimum height=1.5cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,] (p0) at (8,3.0) {2D perspective view 1};
+\node[draw, rectangle,fill=green!8,minimum width=3.2cm,minimum height=1.5cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,] (p1) at (8,0.7999999999999998) {2D perspective view 2};
+\node[draw, rectangle,fill=green!8,minimum width=3.2cm,minimum height=1.5cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,] (p2) at (8,-1.4000000000000004) {2D perspective view 3};
+\node[draw, rectangle,fill=white,minimum width=3.5cm,minimum height=1.5cm,text width=3.35cm,align=center,inner sep=3pt,] (m0) at (12,3.0) {Distance matrix\\Visibility vector};
+\node[draw, rectangle,fill=white,minimum width=3.5cm,minimum height=1.5cm,text width=3.35cm,align=center,inner sep=3pt,] (m1) at (12,0.7999999999999998) {Distance matrix\\Visibility vector};
+\node[draw, rectangle,fill=white,minimum width=3.5cm,minimum height=1.5cm,text width=3.35cm,align=center,inner sep=3pt,] (m2) at (12,-1.4000000000000004) {Distance matrix\\Visibility vector};
+\node[draw, rectangle,fill=blue!8,minimum width=4cm,minimum height=2cm,text width=3.85cm,align=center,inner sep=3pt,] (rec) at (17,1) {3D Reconstruction\\with3DMPE};
+\node[align=center,] at (11,-4) {Our Contribution: view geometry to3D reconstruction};
+\draw[->,] (1.5,.8) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Point sampling} (gt);
+\draw[->,] (gt) -- (p0);
+\draw[->,] (gt) -- (p1);
+\draw[->,] (gt) -- (p2);
+\draw[->,] (p0) -- (m0);
+\draw[->,] (p1) -- (m1);
+\draw[->,] (p2) -- (m2);
+\draw[->,] (m0) -- (rec);
+\draw[->,] (m1) -- (rec);
+\draw[->,] (m2) -- (rec);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,12 @@
+Reconstruct an editable diagram. GRPO reward pipeline. GSM8K dataset enters a Qwen2.5-0.5B policy model. An orange experiment layer evaluates final answers and step-by-step reasoning, combines process/outcome rewards, then a gray GRPO optimizer updates the model. data: GSM8K Dataset; positioned at (0,0), rectangle, fill yellow!55. policy: Policy Model
+(Qwen2.5-0.5B); positioned at (3.5,0), rectangle, fill blue!30. Annotation: The Experiment Layer. extract: Extract Final
+Answer; positioned at (8,2), rectangle, fill white. compare: Compare to the
+Ground Truth; positioned at (12,2), rectangle, fill white. binary: Return Binary
+Reward; positioned at (16,2), rectangle, fill white. lookup: Look up expected
+steps and numbers; positioned at (8,-0.4), rectangle, fill white. match: Match predicted
+vs expected; positioned at (11,-0.4), rectangle, fill white. reward: Calculate
+Reward Score; positioned at (14,-0.4), rectangle, fill white. combine: Combine Signals: weighted sum of process and outcome rewards
+0.1/0.9,0.5/0.5,0.9/0.1 variants; positioned at (12,-2.4), rectangle, fill white. grpo: GRPO Optimization
+Rank responses
+Compute advantages
+Update weights; positioned at (20,0), rectangle, fill gray!40. data to policy. policy to lookup: Generate reasoning. extract to compare. compare to binary. lookup to match. match to reward. reward to combine. binary to combine. combine to grpo. grpo.north to policy.north: Update model weights. Detailed verbosity checks and arithmetic rules are summarized rather than inferred from tiny print.

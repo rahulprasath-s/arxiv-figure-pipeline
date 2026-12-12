@@ -1,0 +1,10 @@
+Reconstruct an editable diagram. FP8 lookup-table arithmetic mechanism. E4M3 is split into one sign bit,four exponent bits and three mantissa bits. Mantissa products are enumerated,normalized,rounded and stored in a lookup table. A query combines mantissa lookup,exponent bias and sign XOR into an eight-bit FP8 output. bits: E4M3 FP8
+Sign:1 | Exponent:4 | Mantissa:3; positioned at (0,3), rectangle, fill blue!8. enum: Activation and weight mantissas
+Enumerate products; positioned at (0,0), rectangle, fill green!10. norm: Normalize and round; positioned at (5,0), rectangle, fill orange!12. lut: FP8 LUT
+Index | Exponent | Mantissa
+0 | 0000 | 000
+1 | 0000 | 001
+... | ... | ...; positioned at (10,0), rectangle, fill gray!8. query: Query and transform
+Lookup product
+Exponent correction
+Sign XOR; positioned at (15,0), rectangle, fill violet!8. out: 8-bit FP8 result; positioned at (20,0), rectangle, fill blue!10. bits to enum. enum to norm. norm to lut. lut to query. bits.east to query.north. query to out. Table rows illustrate bit-field structure rather than reproducing exact arithmetic entries; this is a schematic,not a verified FP8 implementation.

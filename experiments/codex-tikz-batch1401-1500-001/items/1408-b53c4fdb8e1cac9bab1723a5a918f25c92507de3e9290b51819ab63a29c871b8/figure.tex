@@ -1,0 +1,50 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=blue!5,minimum width=4cm,minimum height=4cm,text width=3.85cm,align=center,inner sep=3pt,] (real) at (0,0) {Real-world videos\\Camera movement labels\\Pan left / Push in / Truck left};
+\node[draw, rectangle,fill=blue!8,minimum width=3.4cm,minimum height=1.5cm,text width=3.25cm,align=center,inner sep=3pt,] (prompt) at (5,1.5) {Gemini-3-Pro\\Prompt Generation};
+\node[draw, rectangle,fill=green!8,minimum width=3.4cm,minimum height=1.5cm,text width=3.25cm,align=center,inner sep=3pt,] (veo) at (10,1.5) {Veo3.1\\Video Generation};
+\node[draw, rectangle,fill=yellow!12,minimum width=4cm,minimum height=1cm,text width=3.85cm,align=center,inner sep=3pt,] (check) at (10,-0.5) {Manual Quality Check};
+\node[draw, rectangle,fill=red!8,minimum width=3.8cm,minimum height=1.5cm,text width=3.65cm,align=center,inner sep=3pt,] (discard) at (4,-3) {Discard\\Unclassifiable and incoherent};
+\node[draw, rectangle,fill=orange!10,minimum width=3.8cm,minimum height=1.5cm,text width=3.65cm,align=center,inner sep=3pt,] (reclass) at (9,-3) {Reclassified\\Different movement};
+\node[draw, rectangle,fill=green!10,minimum width=3.8cm,minimum height=1.5cm,text width=3.65cm,align=center,inner sep=3pt,] (accept) at (14,-3) {Accepted\\Correct movement};
+\node[draw, rectangle,fill=blue!10,minimum width=8cm,minimum height=1.2cm,text width=7.85cm,align=center,inner sep=3pt,] (final) at (10,-5.2) {Final Synthetic Video Set};
+\draw[->,] (real) -- (prompt);
+\draw[->,] (prompt) -- (veo);
+\draw[->,] (veo) -- (check);
+\draw[->,] (check) -- (discard);
+\draw[->,] (check) -- (reclass);
+\draw[->,] (check) -- (accept);
+\draw[->,] (check.west) -| node[font=\scriptsize,fill=white,inner sep=1pt,above] {Prompt refinement} (prompt.south);
+\draw[->,] (reclass) -- (final);
+\draw[->,] (accept) -- (final);
+\end{tikzpicture}
+\end{document}

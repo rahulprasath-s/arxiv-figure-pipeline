@@ -1,0 +1,6 @@
+Reconstruct an editable diagram. Frozen-teacher and active-student temporal segmentation Annotation: Frozen-teacher and active-student temporal segmentation. n0: T1 image; positioned at (0,2), rectangle, fill blue!8. n1: Frozen teacher encoder
+Selective SSM scan; positioned at (4,2), rectangle, fill green!10. n2: Memory decoders
+Dec1,Dec2,...Dec(t-1); positioned at (8,2), rectangle, fill orange!12. n3: Teacher logits and features; positioned at (12,2), rectangle, fill violet!10. n4: T2 image; positioned at (0,-2), rectangle, fill blue!8. n5: Active shared student encoder
+Selective SSM scan; positioned at (4,-2), rectangle, fill green!10. n6: Domain residual unit; positioned at (8,-2), rectangle, fill orange!12. n7: Current decoder; positioned at (12,-2), rectangle, fill violet!10. n8: Student logits and features; positioned at (16,-2), rectangle, fill blue!8. n9: Ground truth; positioned at (16,-5), rectangle, fill green!10. n10: L_CBD distillation
+L_MFM feature matching
+L_CE segmentation; positioned at (16,2), rectangle, fill orange!12. n0 to n1. n1 to n2. n2 to n3. n4 to n5. n5 to n6. n6 to n7. n7 to n8. n3 to n10. n8 to n10. n9 to n10. Small icons,thumbnails and fine mathematical annotations are summarized; principal labeled stages and connections are retained.

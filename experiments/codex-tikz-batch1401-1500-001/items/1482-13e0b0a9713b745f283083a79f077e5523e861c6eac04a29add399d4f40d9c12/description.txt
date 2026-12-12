@@ -1,0 +1,1 @@
+Two-class binary clause activation heatmap,250clause indices. Both rows are mostly yellowones with narrow purplezero-columns. True label and prediction areMalicious1,and decision isCorrect. Two source rows are downsampled and thresholded for editable binary cells; exact clause values are not original model outputs. Thin columns can merge or disappear.

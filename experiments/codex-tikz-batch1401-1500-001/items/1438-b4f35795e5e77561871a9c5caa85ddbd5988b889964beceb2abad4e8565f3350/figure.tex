@@ -1,0 +1,45 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=blue!8,minimum width=6cm,minimum height=1.2cm,text width=5.85cm,align=center,inner sep=3pt,] (bits) at (0,3) {E4M3 FP8\\Sign:1 | Exponent:4 | Mantissa:3};
+\node[draw, rectangle,fill=green!10,minimum width=4cm,minimum height=1.8cm,text width=3.85cm,align=center,inner sep=3pt,] (enum) at (0,0) {Activation and weight mantissas\\Enumerate products};
+\node[draw, rectangle,fill=orange!12,minimum width=4cm,minimum height=1.4cm,text width=3.85cm,align=center,inner sep=3pt,] (norm) at (5,0) {Normalize and round};
+\node[draw, rectangle,fill=gray!8,minimum width=4cm,minimum height=3cm,text width=3.85cm,align=center,inner sep=3pt,] (lut) at (10,0) {FP8 LUT\\Index | Exponent | Mantissa\\0 | 0000 | 000\\1 | 0000 | 001\\... | ... | ...};
+\node[draw, rectangle,fill=violet!8,minimum width=4cm,minimum height=3cm,text width=3.85cm,align=center,inner sep=3pt,] (query) at (15,0) {Query and transform\\Lookup product\\Exponent correction\\Sign XOR};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (out) at (20,0) {8-bit FP8 result};
+\draw[->,] (bits) -- (enum);
+\draw[->,] (enum) -- (norm);
+\draw[->,] (norm) -- (lut);
+\draw[->,] (lut) -- (query);
+\draw[->,] (bits.east) -| (query.north);
+\draw[->,] (query) -- (out);
+\end{tikzpicture}
+\end{document}

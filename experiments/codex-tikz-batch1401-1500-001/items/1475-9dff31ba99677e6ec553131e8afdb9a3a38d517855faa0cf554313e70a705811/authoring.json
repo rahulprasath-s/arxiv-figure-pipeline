@@ -1,0 +1,14 @@
+{
+  "sample_number": 1475,
+  "image_id": "9dff31ba99677e6ec553131e8afdb9a3a38d517855faa0cf554313e70a705811",
+  "source_image_sha256": "094bb562cc550123256ad5fd7214648910518d30ddb2ddd9985e6830e8d03f40",
+  "authoring_method": "structured_tikz",
+  "construction_method": "authored_pgfplots_chart",
+  "semantic_cleanup_required": true,
+  "data_provenance": "visible_geometry_sampled_from_source_pixels",
+  "training_pair_accepted": true,
+  "review_candidate_number": 128,
+  "chart_type": "scatter",
+  "geometry_provenance": "provenance/source-samples.json",
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}

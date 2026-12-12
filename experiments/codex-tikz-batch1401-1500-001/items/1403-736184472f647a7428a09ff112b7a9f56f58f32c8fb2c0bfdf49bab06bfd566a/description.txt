@@ -1,0 +1,11 @@
+Reconstruct an editable diagram. Cross-case scientific discovery workflow inside a rounded gray container. Triple decomposition statistics become flow-regime fingerprint encoding, top-K tree-distance search and dynamic anchors, evolving knowledge substrate, and an analysis agent with cross-case discoveries. input: Triple Decomposition
+Statistics; positioned at (-3,1), rectangle, fill white. encode: Flow-Regime Fingerprint Encoding
+Fingerprint + graph representation; positioned at (2,1), rectangle, fill blue!15. search: Top-K search and Dynamic anchors
+Jaccard Tree Distance
+Discrete topological branch overlap; positioned at (2,-2.6), rectangle, fill yellow!25. agent: Analysis agent
+Geometry and flow configuration
+Global statistics
+Spatial distribution
+Turbulence character; positioned at (8,1), rectangle, fill green!15. knowledge: Evolving knowledge substrate
+Historical instance anchors
+DIT,channel flow,backward-facing step,propeller; positioned at (8,-2.7), rectangle, fill orange!20. input to encode. encode to agent: Current case. encode to search. search to knowledge. knowledge to agent: Retrieve top-K similar cases. agent.north to 8,4: Cross-case discoveries. Pictorial examples, fingerprint textures and mesh thumbnails are replaced by native labeled blocks.

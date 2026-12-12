@@ -1,0 +1,6 @@
+Reconstruct an editable diagram. Point-cloud reconstruction from2D views. A chair is point-sampled into a3D ground-truth cloud; three perspective views with correspondence yield distance matrices and visibility vectors. These feed3DMPE reconstruction. A broad arrow marks the contribution. gt: 3D Ground Truth
+PointCloud; positioned at (4,1), rectangle, fill violet!8. p0: 2D perspective view 1; positioned at (8,3.0), rectangle, fill green!8. p1: 2D perspective view 2; positioned at (8,0.7999999999999998), rectangle, fill green!8. p2: 2D perspective view 3; positioned at (8,-1.4000000000000004), rectangle, fill green!8. m0: Distance matrix
+Visibility vector; positioned at (12,3.0), rectangle, fill white. m1: Distance matrix
+Visibility vector; positioned at (12,0.7999999999999998), rectangle, fill white. m2: Distance matrix
+Visibility vector; positioned at (12,-1.4000000000000004), rectangle, fill white. rec: 3D Reconstruction
+with3DMPE; positioned at (17,1), rectangle, fill blue!8. 1.5,.8 to gt: Point sampling. gt to p0. gt to p1. gt to p2. p0 to m0. p1 to m1. p2 to m2. m0 to rec. m1 to rec. m2 to rec. Annotation: Our Contribution: view geometry to3D reconstruction. Colored point clouds and numeric matrix entries are summarized rather than traced; a native chair outline preserves the source object.

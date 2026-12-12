@@ -1,0 +1,217 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,] at (-0.7,0.0) {$q_0$};
+\draw[] (0,0.0)--(18,0.0);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x00) at (0.5,0.0) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y00) at (1.3,0.0) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z00) at (2.1,0.0) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x01) at (3.5,0.0) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y01) at (4.3,0.0) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z01) at (5.1,0.0) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x02) at (6.5,0.0) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y02) at (7.3,0.0) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z02) at (8.1,0.0) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x03) at (9.5,0.0) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y03) at (10.3,0.0) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z03) at (11.1,0.0) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x04) at (12.5,0.0) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y04) at (13.3,0.0) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z04) at (14.1,0.0) {$R_z$};
+\node[align=center,] at (-0.7,-1.1) {$q_1$};
+\draw[] (0,-1.1)--(18,-1.1);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x10) at (0.5,-1.1) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y10) at (1.3,-1.1) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z10) at (2.1,-1.1) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x11) at (3.5,-1.1) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y11) at (4.3,-1.1) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z11) at (5.1,-1.1) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x12) at (6.5,-1.1) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y12) at (7.3,-1.1) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z12) at (8.1,-1.1) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x13) at (9.5,-1.1) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y13) at (10.3,-1.1) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z13) at (11.1,-1.1) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x14) at (12.5,-1.1) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y14) at (13.3,-1.1) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z14) at (14.1,-1.1) {$R_z$};
+\node[align=center,] at (-0.7,-2.2) {$q_2$};
+\draw[] (0,-2.2)--(18,-2.2);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x20) at (0.5,-2.2) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y20) at (1.3,-2.2) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z20) at (2.1,-2.2) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x21) at (3.5,-2.2) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y21) at (4.3,-2.2) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z21) at (5.1,-2.2) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x22) at (6.5,-2.2) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y22) at (7.3,-2.2) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z22) at (8.1,-2.2) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x23) at (9.5,-2.2) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y23) at (10.3,-2.2) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z23) at (11.1,-2.2) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x24) at (12.5,-2.2) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y24) at (13.3,-2.2) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z24) at (14.1,-2.2) {$R_z$};
+\node[align=center,] at (-0.7,-3.3000000000000003) {$q_3$};
+\draw[] (0,-3.3000000000000003)--(18,-3.3000000000000003);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x30) at (0.5,-3.3000000000000003) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y30) at (1.3,-3.3000000000000003) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z30) at (2.1,-3.3000000000000003) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x31) at (3.5,-3.3000000000000003) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y31) at (4.3,-3.3000000000000003) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z31) at (5.1,-3.3000000000000003) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x32) at (6.5,-3.3000000000000003) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y32) at (7.3,-3.3000000000000003) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z32) at (8.1,-3.3000000000000003) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x33) at (9.5,-3.3000000000000003) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y33) at (10.3,-3.3000000000000003) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z33) at (11.1,-3.3000000000000003) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x34) at (12.5,-3.3000000000000003) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y34) at (13.3,-3.3000000000000003) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z34) at (14.1,-3.3000000000000003) {$R_z$};
+\node[align=center,] at (-0.7,-4.4) {$q_4$};
+\draw[] (0,-4.4)--(18,-4.4);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x40) at (0.5,-4.4) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y40) at (1.3,-4.4) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z40) at (2.1,-4.4) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x41) at (3.5,-4.4) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y41) at (4.3,-4.4) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z41) at (5.1,-4.4) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x42) at (6.5,-4.4) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y42) at (7.3,-4.4) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z42) at (8.1,-4.4) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x43) at (9.5,-4.4) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y43) at (10.3,-4.4) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z43) at (11.1,-4.4) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x44) at (12.5,-4.4) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y44) at (13.3,-4.4) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z44) at (14.1,-4.4) {$R_z$};
+\node[align=center,] at (-0.7,-5.5) {$q_5$};
+\draw[] (0,-5.5)--(18,-5.5);
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x50) at (0.5,-5.5) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y50) at (1.3,-5.5) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z50) at (2.1,-5.5) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x51) at (3.5,-5.5) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y51) at (4.3,-5.5) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z51) at (5.1,-5.5) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x52) at (6.5,-5.5) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y52) at (7.3,-5.5) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z52) at (8.1,-5.5) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x53) at (9.5,-5.5) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y53) at (10.3,-5.5) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z53) at (11.1,-5.5) {$R_z$};
+\node[draw, rectangle,fill=cyan!30,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (x54) at (12.5,-5.5) {X};
+\node[draw, rectangle,fill=violet!15,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (y54) at (13.3,-5.5) {$R_y$};
+\node[draw, rectangle,fill=magenta!25,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (z54) at (14.1,-5.5) {$R_z$};
+\draw[blue] (2.7,0.0)--(2.7,-1.1);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c00) at (2.7,0.0) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o00) at (2.7,-1.1) {$\oplus$};
+\draw[blue] (2.7,-1.1)--(2.7,-2.2);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c01) at (2.7,-1.1) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o01) at (2.7,-2.2) {$\oplus$};
+\draw[blue] (2.7,-2.2)--(2.7,-3.3000000000000003);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c02) at (2.7,-2.2) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o02) at (2.7,-3.3000000000000003) {$\oplus$};
+\draw[blue] (2.7,-3.3000000000000003)--(2.7,-4.4);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c03) at (2.7,-3.3000000000000003) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o03) at (2.7,-4.4) {$\oplus$};
+\draw[blue] (2.7,-4.4)--(2.7,-5.5);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c04) at (2.7,-4.4) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o04) at (2.7,-5.5) {$\oplus$};
+\draw[blue] (5.7,0.0)--(5.7,-1.1);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c10) at (5.7,0.0) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o10) at (5.7,-1.1) {$\oplus$};
+\draw[blue] (5.7,-1.1)--(5.7,-2.2);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c11) at (5.7,-1.1) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o11) at (5.7,-2.2) {$\oplus$};
+\draw[blue] (5.7,-2.2)--(5.7,-3.3000000000000003);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c12) at (5.7,-2.2) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o12) at (5.7,-3.3000000000000003) {$\oplus$};
+\draw[blue] (5.7,-3.3000000000000003)--(5.7,-4.4);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c13) at (5.7,-3.3000000000000003) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o13) at (5.7,-4.4) {$\oplus$};
+\draw[blue] (5.7,-4.4)--(5.7,-5.5);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c14) at (5.7,-4.4) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o14) at (5.7,-5.5) {$\oplus$};
+\draw[blue] (8.7,0.0)--(8.7,-1.1);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c20) at (8.7,0.0) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o20) at (8.7,-1.1) {$\oplus$};
+\draw[blue] (8.7,-1.1)--(8.7,-2.2);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c21) at (8.7,-1.1) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o21) at (8.7,-2.2) {$\oplus$};
+\draw[blue] (8.7,-2.2)--(8.7,-3.3000000000000003);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c22) at (8.7,-2.2) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o22) at (8.7,-3.3000000000000003) {$\oplus$};
+\draw[blue] (8.7,-3.3000000000000003)--(8.7,-4.4);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c23) at (8.7,-3.3000000000000003) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o23) at (8.7,-4.4) {$\oplus$};
+\draw[blue] (8.7,-4.4)--(8.7,-5.5);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c24) at (8.7,-4.4) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o24) at (8.7,-5.5) {$\oplus$};
+\draw[blue] (11.7,0.0)--(11.7,-1.1);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c30) at (11.7,0.0) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o30) at (11.7,-1.1) {$\oplus$};
+\draw[blue] (11.7,-1.1)--(11.7,-2.2);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c31) at (11.7,-1.1) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o31) at (11.7,-2.2) {$\oplus$};
+\draw[blue] (11.7,-2.2)--(11.7,-3.3000000000000003);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c32) at (11.7,-2.2) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o32) at (11.7,-3.3000000000000003) {$\oplus$};
+\draw[blue] (11.7,-3.3000000000000003)--(11.7,-4.4);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c33) at (11.7,-3.3000000000000003) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o33) at (11.7,-4.4) {$\oplus$};
+\draw[blue] (11.7,-4.4)--(11.7,-5.5);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c34) at (11.7,-4.4) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o34) at (11.7,-5.5) {$\oplus$};
+\draw[blue] (14.7,0.0)--(14.7,-1.1);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c40) at (14.7,0.0) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o40) at (14.7,-1.1) {$\oplus$};
+\draw[blue] (14.7,-1.1)--(14.7,-2.2);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c41) at (14.7,-1.1) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o41) at (14.7,-2.2) {$\oplus$};
+\draw[blue] (14.7,-2.2)--(14.7,-3.3000000000000003);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c42) at (14.7,-2.2) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o42) at (14.7,-3.3000000000000003) {$\oplus$};
+\draw[blue] (14.7,-3.3000000000000003)--(14.7,-4.4);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c43) at (14.7,-3.3000000000000003) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o43) at (14.7,-4.4) {$\oplus$};
+\draw[blue] (14.7,-4.4)--(14.7,-5.5);
+\node[draw, circle,fill=blue,minimum width=0.13cm,minimum height=0.13cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (c44) at (14.7,-4.4) {};
+\node[draw, circle,fill=white,minimum width=0.35cm,minimum height=0.35cm,text width=0.25cm,align=center,inner sep=3pt,text width=.3cm,inner sep=0pt,font=\scriptsize] (o44) at (14.7,-5.5) {$\oplus$};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas0) at (17,0.0) {M};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas1) at (17,-1.1) {M};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas2) at (17,-2.2) {M};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas3) at (17,-3.3000000000000003) {M};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas4) at (17,-4.4) {M};
+\node[draw, rectangle,fill=gray!20,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (meas5) at (17,-5.5) {M};
+
+\end{tikzpicture}
+\end{document}

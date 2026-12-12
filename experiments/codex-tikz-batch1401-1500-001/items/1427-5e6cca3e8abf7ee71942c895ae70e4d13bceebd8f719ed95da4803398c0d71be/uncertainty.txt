@@ -1,0 +1,1 @@
+Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Camera/BEV image patches and flow tensors are replaced by native labeled blocks; training/inference branch semantics are summarized.

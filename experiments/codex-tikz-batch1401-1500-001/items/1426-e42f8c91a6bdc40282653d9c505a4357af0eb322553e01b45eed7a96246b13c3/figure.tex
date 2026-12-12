@@ -1,0 +1,44 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=white,minimum width=2.4cm,minimum height=1cm,text width=2.25cm,align=center,inner sep=3pt,] (stake) at (0,0) {Stakeholder};
+\node[draw, rectangle,fill=red!8,minimum width=5cm,minimum height=2cm,text width=4.85cm,align=center,inner sep=3pt,] (shrq) at (4,1) {Stakeholder Requirement\\The function Mcu\_Init shall initialize the MCU module};
+\node[draw, rectangle,fill=gray!10,minimum width=5cm,minimum height=4cm,text width=4.85cm,align=center,inner sep=3pt,] (analysis) at (10,0) {Requirement Analysis and Elaboration\\Issues and risks\\Categorization,naming,drafting\\Traceability};
+\node[draw, rectangle,fill=white,minimum width=4cm,minimum height=0.9cm,text width=3.85cm,align=center,inner sep=3pt,] (reject) at (10,3.5) {Rejected SHRQ};
+\node[draw, rectangle,fill=yellow!15,minimum width=4cm,minimum height=1cm,text width=3.85cm,align=center,inner sep=3pt,] (domain) at (4,-3) {Domain Knowledge};
+\node[draw, rectangle,fill=violet!8,minimum width=5.5cm,minimum height=3.5cm,text width=5.35cm,align=center,inner sep=3pt,] (prq) at (16,0) {Product Requirements\\Mcu\_Init SHALL initialize power-management blocks\\Mcu\_Init SHALL initialize reset-functionality blocks};
+\draw[->,] (stake) -- (shrq);
+\draw[->,] (shrq) -- (analysis);
+\draw[->,] (domain) -- (analysis);
+\draw[->,] (analysis) -- (reject);
+\draw[->,] (analysis) -- (prq);
+\end{tikzpicture}
+\end{document}

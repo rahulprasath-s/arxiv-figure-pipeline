@@ -1,0 +1,8 @@
+Reconstruct an editable diagram. Three-phase telemetry root-cause analysis Annotation: Three-phase telemetry root-cause analysis. n0: Raw metrics; positioned at (0,3), rectangle, fill blue!8. n1: Offline per-KPI statistics
+Threshold candidates / drop static KPIs; positioned at (4,3), rectangle, fill green!10. n2: LLM threshold assignment
+P95,P5,Boolean,ROC; positioned at (8,3), rectangle, fill orange!12. n3: Thirty-minute telemetry window; positioned at (0,0), rectangle, fill violet!10. n4: Apply thresholds
+Extract anomalous rows; positioned at (4,0), rectangle, fill blue!8. n5: Anomaly CSV; positioned at (8,0), rectangle, fill green!10. n6: Logs and traces
+Secondary evidence; positioned at (8,-3), rectangle, fill orange!12. n7: System metadata,reason vocabulary,DK rules; positioned at (12,3), rectangle, fill violet!10. n8: Unified RCA
+Enumerate,cluster,analyze,select,reflect; positioned at (12,0), rectangle, fill blue!8. n9: Configuration agent
+Vocabulary enforcement; positioned at (16,0), rectangle, fill green!10. n10: Prediction
+Component,reason,timestamp; positioned at (20,0), rectangle, fill orange!12. n0 to n1. n1 to n2. n2 to n4. n3 to n4. n4 to n5. n5 to n8. n6 to n8. n7 to n8. n8 to n9. n9 to n10. Small icons,thumbnails and fine mathematical annotations are summarized; principal labeled stages and connections are retained.

@@ -1,0 +1,60 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=cyan!6,minimum width=2cm,minimum height=2cm,text width=1.85cm,align=center,inner sep=3pt,] (audio) at (0,0) {Audio x\\Seg1 / Seg2};
+\node[draw, rectangle,fill=blue!25,minimum width=2cm,minimum height=3cm,text width=1.85cm,align=center,inner sep=3pt,] (enc) at (3,0) {Encoder\\Conv blocks};
+\node[draw, rectangle,fill=blue!30,minimum width=1.5cm,minimum height=1cm,text width=1.35cm,align=center,inner sep=3pt,] (q1) at (6,0) {Q1};
+\node[draw, rectangle,fill=gray!8,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (frame) at (9,0) {Frame-level Tokens};
+\node[draw, rectangle,fill=blue!25,minimum width=2cm,minimum height=3cm,text width=1.85cm,align=center,inner sep=3pt,] (dec) at (13,0) {Decoder\\Deconv blocks};
+\node[draw, rectangle,fill=cyan!6,minimum width=2.5cm,minimum height=2cm,text width=2.35cm,align=center,inner sep=3pt,] (recon) at (16,0) {Reconstructed $\hat x$\\Seg1 / Seg2};
+\node[draw, rectangle,fill=violet!45,minimum width=4cm,minimum height=1cm,text width=3.85cm,align=center,inner sep=3pt,] (disc) at (8,3) {Discriminators};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (t1) at (4,-3) {TIRE};
+\node[draw, rectangle,fill=cyan!20,minimum width=1.5cm,minimum height=1cm,text width=1.35cm,align=center,inner sep=3pt,] (q2) at (7,-3) {Q2};
+\node[draw, rectangle,fill=orange!10,minimum width=4cm,minimum height=1.4cm,text width=3.85cm,align=center,inner sep=3pt,] (time) at (10,-3) {Time-invariant tokens\\Consistency loss};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (t2) at (4,-5) {TIRE};
+\node[draw, rectangle,fill=cyan!20,minimum width=1.5cm,minimum height=1cm,text width=1.35cm,align=center,inner sep=3pt,] (q22) at (7,-5) {Q2};
+\node[draw, rectangle,fill=orange!10,minimum width=4cm,minimum height=1.3cm,text width=3.85cm,align=center,inner sep=3pt,] (time2) at (10,-5) {Consistency loss\\Detached branches};
+\draw[->,] (audio) -- (enc);
+\draw[->,] (enc) -- (q1);
+\draw[->,] (q1) -- (frame);
+\draw[->,] (frame) -- (dec);
+\draw[->,] (dec) -- (recon);
+\draw[->,] (audio.north) |- (disc.west);
+\draw[->,] (recon.north) |- (disc.east);
+\draw[->,] (enc) -- (t1);
+\draw[->,] (enc) -- (t2);
+\draw[->,] (t1) -- (q2);
+\draw[->,] (q2) -- (time);
+\draw[->,] (t2) -- (q22);
+\draw[->,] (q22) -- (time2);
+\draw[->,] (time) -- (dec);
+\end{tikzpicture}
+\end{document}

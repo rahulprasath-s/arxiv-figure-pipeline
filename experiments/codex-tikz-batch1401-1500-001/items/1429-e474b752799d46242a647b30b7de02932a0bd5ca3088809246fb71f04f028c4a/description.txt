@@ -1,0 +1,5 @@
+Reconstruct an editable diagram. Human and AI educational assessment study Annotation: Human and AI educational assessment study. n0: Subject materials; positioned at (0,1), rectangle, fill blue!8. n1: Taxonomy levels 1,2,3; positioned at (4,1), rectangle, fill green!10. n2: Question and answer tests; positioned at (8,1), rectangle, fill orange!12. n3: Correction instructions; positioned at (12,1), rectangle, fill violet!10. n4: Students and human experts; positioned at (16,1), rectangle, fill blue!8. n5: Inter-expert study
+Teacher A,B,C; positioned at (8,-2), rectangle, fill green!10. n6: Intra-rater study
+Human versus AI; positioned at (12,-2), rectangle, fill orange!12. n7: LLM correction models
+Claude,Gemini,GPT,GLM; positioned at (16,-2), rectangle, fill violet!10. n8: Statistical analysis
+Association,error/bias,agreement; positioned at (12,-5), rectangle, fill blue!8. n0 to n1. n1 to n2. n2 to n3. n3 to n4. n4 to n5. n4 to n6. n3 to n7. n5 to n8. n6 to n8. n7 to n8. Small icons,thumbnails and fine mathematical annotations are summarized; principal labeled stages and connections are retained.

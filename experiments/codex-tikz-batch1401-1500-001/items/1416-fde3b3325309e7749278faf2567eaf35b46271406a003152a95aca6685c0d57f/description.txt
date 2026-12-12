@@ -1,0 +1,5 @@
+Reconstruct an editable diagram. Contextual memory information calculation Annotation: Contextual memory information calculation. n0: Environment states
+Current-turn context; positioned at (0,3), rectangle, fill blue!8. n1: Memory extraction
+New memory fragment; positioned at (4,3), rectangle, fill green!10. n2: Redundancy evaluation
+Local existing memory; positioned at (8,3), rectangle, fill orange!12. n3: CMI Calculation
+Reduced,shaped,final reward; positioned at (4,0), rectangle, fill violet!10. n4: Low CMI: repeat existing memory; positioned at (1,-3), rectangle, fill blue!8. n5: High CMI: new information; positioned at (7,-3), rectangle, fill green!10. n6: SKIP memory update; positioned at (1,-5), rectangle, fill orange!12. n7: ADD memory update; positioned at (7,-5), rectangle, fill violet!10. n0 to n1. n1 to n2. n2 to n3. n3 to n4. n3 to n5. n4 to n6. n5 to n7. Example travel/coffee dialogue and small formulas are summarized; source decision semantics are retained.

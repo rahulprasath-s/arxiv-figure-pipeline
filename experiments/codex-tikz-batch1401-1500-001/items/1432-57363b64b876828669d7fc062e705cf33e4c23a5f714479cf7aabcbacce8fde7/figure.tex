@@ -1,0 +1,66 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=green!10,minimum width=14cm,minimum height=1.3cm,text width=13.85cm,align=center,inner sep=3pt,] (encoder) at (7,4) {Dual Attention Encoder};
+\node[draw, rectangle,fill=gray!12,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (obs0) at (0.0,-2) {Observation o1};
+\node[draw, rectangle,fill=blue!15,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (proj0) at (0.0,0) {Projection F1\\Patch projection};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (embed0) at (0.0,2) {Content + coordinate\\+ temporal embedding};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=0.8cm,text width=2.85cm,align=center,inner sep=3pt,] (z0) at (0.0,6) {Output z1};
+\node[draw, rectangle,fill=gray!12,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (obs1) at (4.5,-2) {Observation o2};
+\node[draw, rectangle,fill=blue!15,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (proj1) at (4.5,0) {Projection F2\\Patch projection};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (embed1) at (4.5,2) {Content + coordinate\\+ temporal embedding};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=0.8cm,text width=2.85cm,align=center,inner sep=3pt,] (z1) at (4.5,6) {Output z2};
+\node[draw, rectangle,fill=gray!12,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (obs2) at (9.0,-2) {Observation o3};
+\node[draw, rectangle,fill=blue!15,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (proj2) at (9.0,0) {Projection F3\\Patch projection};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (embed2) at (9.0,2) {Content + coordinate\\+ temporal embedding};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=0.8cm,text width=2.85cm,align=center,inner sep=3pt,] (z2) at (9.0,6) {Output z3};
+\node[draw, rectangle,fill=gray!12,minimum width=3cm,minimum height=1.5cm,text width=2.85cm,align=center,inner sep=3pt,] (obs3) at (13.5,-2) {Observation o4};
+\node[draw, rectangle,fill=blue!15,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (proj3) at (13.5,0) {Projection F4\\Patch projection};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (embed3) at (13.5,2) {Content + coordinate\\+ temporal embedding};
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=0.8cm,text width=2.85cm,align=center,inner sep=3pt,] (z3) at (13.5,6) {Output z4};
+\draw[->,] (obs0) -- (proj0);
+\draw[->,] (proj0) -- (embed0);
+\draw[->,] (embed0) -- (encoder);
+\draw[->,] (encoder) -- (z0);
+\draw[->,] (obs1) -- (proj1);
+\draw[->,] (proj1) -- (embed1);
+\draw[->,] (embed1) -- (encoder);
+\draw[->,] (encoder) -- (z1);
+\draw[->,] (obs2) -- (proj2);
+\draw[->,] (proj2) -- (embed2);
+\draw[->,] (embed2) -- (encoder);
+\draw[->,] (encoder) -- (z2);
+\draw[->,] (obs3) -- (proj3);
+\draw[->,] (proj3) -- (embed3);
+\draw[->,] (embed3) -- (encoder);
+\draw[->,] (encoder) -- (z3);
+\end{tikzpicture}
+\end{document}

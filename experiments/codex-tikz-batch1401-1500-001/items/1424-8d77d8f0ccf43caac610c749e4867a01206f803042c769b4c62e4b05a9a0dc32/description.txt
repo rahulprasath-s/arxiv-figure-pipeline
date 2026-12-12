@@ -1,0 +1,4 @@
+Reconstruct an editable diagram. Iterative architectural design. User floor-plan request feeds intention parsing,generation and constraint checking; an initial colored room layout gains openings and a3D attempt,then a balcony/bedroom edit produces a refined layout. input: User input
+Three bedrooms
+Good light and ventilation; positioned at (0,0), rectangle, fill blue!8. core: Agent architectural design core
+Intention parser -> GRF-Diff -> constraint checker; positioned at (7,0), rectangle, fill gray!12. Annotation: Initial generated layout. input to 4,3.2. Annotation: Add openings -> 3D result. Annotation: Iterative edited layout. input to 4,-1.8. Annotation: Add openings -> 3D result. Three-dimensional building thumbnails are summarized as native plan blocks and text; exact room dimensions/opening placements are not recovered.

@@ -1,0 +1,7 @@
+Reconstruct an editable diagram. Medical text-token preparation. Patient table and an instruction to use the AAL116 atlas enter ChatGPT, yielding ROI descriptions,disease descriptions and patient-specific text; a text encoder converts these into ROI,disease and patient tokens. input: AAL116 atlas and medical knowledge
+Patient table: ID,SEX,...; positioned at (0,0), rectangle, fill gray!6. chat: ChatGPT; positioned at (4,0), rectangle, fill violet!8. roi: Frontal_Mid_Orb_L: left middle frontal orbital gyrus
+Decision-making and emotional evaluation; positioned at (8,2), rectangle, fill green!10. disease: Typical control(TC) and ASD cohort
+Cohort descriptions; positioned at (8,0), rectangle, fill blue!10. patient: Patient: 9.44-year-old female
+171study sites,FIQ99,PIQ90; positioned at (8,-2), rectangle, fill yellow!15. enc: Text Encoder; positioned at (13,0), rectangle, fill violet!10. out: ROI-tokens
+Disease-tokens
+Patient-tokens; positioned at (16,0), rectangle, fill blue!10. input to chat. chat to roi. chat to disease. chat to patient. roi to enc. disease to enc. patient to enc. enc to out. Clinical prose and small token cells are summarized; the text is source content rather than advice or an instruction to act.

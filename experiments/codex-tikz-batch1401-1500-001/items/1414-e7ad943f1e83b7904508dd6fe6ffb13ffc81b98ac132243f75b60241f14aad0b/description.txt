@@ -1,0 +1,8 @@
+Reconstruct an editable diagram. PPO portfolio execution and reward loop Annotation: PPO portfolio execution and reward loop. n0: Market data
+yfinance,global indices; positioned at (0,-2), rectangle, fill blue!8. n1: State s(t)
+Weights,returns,risk,volatility,costs; positioned at (0,1), rectangle, fill green!10. n2: Actor Network
+Policy allocation weights; positioned at (4,2), rectangle, fill orange!12. n3: Critic Network
+State value V(s); positioned at (4,-1), rectangle, fill violet!10. n4: Portfolio Execution
+Rebalancing; positioned at (8,2), rectangle, fill blue!8. n5: Market Environment
+Price evolution and costs; positioned at (12,1), rectangle, fill green!10. n6: Reward Computation
+Return,risk and cost terms; positioned at (8,-1), rectangle, fill orange!12. n7: Advantage Estimation; positioned at (4,-4), rectangle, fill violet!10. n8: PPO Clipped Policy Updates; positioned at (0,-4), rectangle, fill blue!8. n9: Next State and Discounted Return; positioned at (12,-3), rectangle, fill green!10. n0 to n1. n1 to n2. n1 to n3. n2 to n4. n4 to n5. n5 to n6. n6 to n7. n3 to n7. n7 to n8. n8 to n2. n6 to n9. n9 to n1. Neural layer icons and detailed loss equations are summarized; actor/critic,action,reward and update connections remain explicit.

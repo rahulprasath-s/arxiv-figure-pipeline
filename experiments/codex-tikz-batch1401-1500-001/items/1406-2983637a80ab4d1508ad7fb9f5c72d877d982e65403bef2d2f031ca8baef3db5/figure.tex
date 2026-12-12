@@ -1,0 +1,56 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=white,minimum width=2.3cm,minimum height=1cm,text width=2.15cm,align=center,inner sep=3pt,] (user) at (0,0) {User requests};
+\node[draw, rectangle,fill=red!10,minimum width=2.3cm,minimum height=1.4cm,text width=2.15cm,align=center,inner sep=3pt,] (llm) at (0,2.5) {LLM Model\\Layers L0...Ln};
+\node[draw, rectangle,fill=green!10,minimum width=2.3cm,minimum height=1.5cm,text width=2.15cm,align=center,inner sep=3pt,] (hw) at (0,-2.5) {Hardware\\GPU,CPU,PCIe,DRAM};
+\node[draw, rectangle,fill=red!10,minimum width=2.5cm,minimum height=1.6cm,text width=2.35cm,align=center,inner sep=3pt,] (profile) at (4,2.5) {Performance\\Profile};
+\node[draw, rectangle,fill=red!10,minimum width=2.7cm,minimum height=1.6cm,text width=2.5500000000000003cm,align=center,inner sep=3pt,] (place) at (7.3,2.5) {Static Tensor\\Placement};
+\node[draw, rectangle,fill=orange!10,minimum width=3.5cm,minimum height=2cm,text width=3.35cm,align=center,inner sep=3pt,] (static) at (11,2.5) {GPU / CPU tensor grid};
+\node[draw, rectangle,fill=red!10,minimum width=2.5cm,minimum height=1.3cm,text width=2.35cm,align=center,inner sep=3pt,] (load) at (15,2.5) {Load Model};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.6cm,text width=2.85cm,align=center,inner sep=3pt,] (dynamic) at (4,-2) {Load-aware\\Dynamic Transfer};
+\node[draw, rectangle,fill=orange!10,minimum width=3cm,minimum height=2cm,text width=2.85cm,align=center,inner sep=3pt,] (grid) at (8,-2) {GPU,CPU and\\transfer tensors};
+\node[draw, rectangle,fill=green!10,minimum width=2.4cm,minimum height=1.5cm,text width=2.25cm,align=center,inner sep=3pt,] (build) at (11.5,-2) {Build Runtime};
+\node[draw, rectangle,fill=green!10,minimum width=3.8cm,minimum height=2cm,text width=3.65cm,align=center,inner sep=3pt,] (coord) at (15,-2) {Asynchronous CPU-GPU\\Coordination\\Performance Recorder};
+\draw[dashed,gray] (-1,.5)--(18,.5);
+\node[align=center,] at (17,1) {Initialization};
+\node[align=center,] at (17,0) {Execution};
+\draw[->,] (llm) -- (profile);
+\draw[->,] (profile) -- (place);
+\draw[->,] (place) -- (static);
+\draw[->,] (static) -- (load);
+\draw[->,] (hw) -- (dynamic);
+\draw[->,] (user) -- (dynamic);
+\draw[->,] (dynamic) -- (grid);
+\draw[->,] (grid) -- (build);
+\draw[->,] (build) -- (coord);
+\end{tikzpicture}
+\end{document}

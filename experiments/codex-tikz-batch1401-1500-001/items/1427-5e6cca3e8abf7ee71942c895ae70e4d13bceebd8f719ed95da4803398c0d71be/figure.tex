@@ -1,0 +1,55 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,font=\bfseries] at (8.0,4.0) {Conditional-flow BEV map fusion};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n0) at (0,1) {Multi-camera images};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n1) at (3,1) {Multi-image fusion\\Cross attention / convolution};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n2) at (6,1) {BEV features X};
+\node[draw, rectangle,fill=violet!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n3) at (9,2) {Prior Network};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n4) at (9,-2) {Posterior Network};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n5) at (5,-2) {Condition C};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n6) at (13,2) {Generated BEV maps};
+\node[draw, rectangle,fill=violet!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n7) at (16,2) {BAF map fusion};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n8) at (16,-1) {BEV prediction};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n9) at (13,-3) {Ground-truth BEV maps};
+\draw[->,] (n0) -- (n1);
+\draw[->,] (n1) -- (n2);
+\draw[->,] (n2) -- (n3);
+\draw[->,] (n5) -- (n3);
+\draw[->,] (n5) -- (n4);
+\draw[->,] (n9) -- (n4);
+\draw[->,] (n3) -- (n6);
+\draw[->,] (n6) -- (n7);
+\draw[->,] (n7) -- (n8);
+\draw[->,] (n4) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {KL loss} (n3);
+\draw[->,] (n6) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Reconstruction loss} (n9);
+\end{tikzpicture}
+\end{document}

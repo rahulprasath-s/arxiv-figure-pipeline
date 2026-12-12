@@ -1,0 +1,46 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\path[draw,fill=teal!12,rounded corners] (-1,-2.5) rectangle ++(17,5.5);
+\node[draw, rectangle,fill=black!85,minimum width=2.3cm,minimum height=2.8cm,text width=2.15cm,align=center,inner sep=3pt,text=white] (m0) at (0.5,0) {Device mask $M_0$};
+\node[draw, rectangle,fill=blue!20,minimum width=3cm,minimum height=2cm,text width=2.85cm,align=center,inner sep=3pt,] (latent) at (4,0) {Latent level-set\\parameterization $\phi(\beta)$};
+\node[draw, rectangle,fill=black!85,minimum width=2.5cm,minimum height=2.8cm,text width=2.35cm,align=center,inner sep=3pt,text=white] (mask) at (7.5,0) {Upsampled mask $M(\beta)$};
+\node[draw, rectangle,fill=gray!15,minimum width=3.4cm,minimum height=1.5cm,text width=3.25cm,align=center,inner sep=3pt,] (loss) at (11,0) {Violation Loss Calculation\\$\mathcal L(M,\lambda,\rho)$};
+\node[draw, rectangle,fill=blue!10,minimum width=2.6cm,minimum height=0.9cm,text width=2.45cm,align=center,inner sep=3pt,] (lambda) at (11,-1.8) {Multiplier $\lambda$ update};
+\node[draw, rectangle,fill=black!85,minimum width=2.3cm,minimum height=2.8cm,text width=2.15cm,align=center,inner sep=3pt,text=white] (out) at (14.5,0) {Legalized mask $M^*$};
+\draw[->,] (m0) -- (latent);
+\draw[->,] (latent) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Upsampling} (mask);
+\draw[->,] (mask) -- (loss);
+\draw[->,] (lambda) -- (loss);
+\draw[->,] (loss) -- (out);
+\draw[->,dashed] (loss.north) |- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Latent mask optimization} (latent.north);
+\end{tikzpicture}
+\end{document}

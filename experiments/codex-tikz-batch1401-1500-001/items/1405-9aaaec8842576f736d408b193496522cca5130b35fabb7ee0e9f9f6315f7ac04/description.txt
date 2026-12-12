@@ -1,0 +1,10 @@
+Reconstruct an editable diagram. Cognitive substrate and identity digest. Three traces show discrete skill-library growth, fast memory turnover and slow weight drift. A semantic boundary admits signed actions or refuses a secret-access request. Lower timeline tracks boot,refresh,consolidate,acquire skill,updates,federate,handoff and rollback. Annotation: skill library (discrete growth). Annotation: memory (fast turnover). Annotation: weights (slow drift). boundary: Boundary contract
+Admits by semantic effect,not by name; positioned at (6,-1), rectangle, fill gray!10. refuse: Refuse write(secrets); positioned at (5,-2), rectangle, fill orange!15. admit: Admit read(shelf_map); positioned at (10,-2), rectangle, fill teal!10. Annotation: 1
+boot. Annotation: 2
+refresh. Annotation: 3
+consolidate. Annotation: 4
+acquire skill. Annotation: 5
+update. Annotation: 6
+federate. Annotation: 7
+handoff. Annotation: 8
+rollback. Annotation: IDENTITY DIGEST - H(commitment). Source text describing secret requests is transcribed as diagram content. Hash strings and small annotations are summarized.

@@ -1,0 +1,45 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\path[draw,fill=blue!8,rounded corners] (-1,-5) rectangle ++(13,9);
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=1.3cm,text width=2.85cm,align=center,inner sep=3pt,] (input) at (-3,1) {Triple Decomposition\\Statistics};
+\node[draw, rectangle,fill=blue!15,minimum width=5cm,minimum height=2.2cm,text width=4.85cm,align=center,inner sep=3pt,] (encode) at (2,1) {Flow-Regime Fingerprint Encoding\\Fingerprint + graph representation};
+\node[draw, rectangle,fill=yellow!25,minimum width=5cm,minimum height=2.4cm,text width=4.85cm,align=center,inner sep=3pt,] (search) at (2,-2.6) {Top-K search and Dynamic anchors\\Jaccard Tree Distance\\Discrete topological branch overlap};
+\node[draw, rectangle,fill=green!15,minimum width=5cm,minimum height=2.8cm,text width=4.85cm,align=center,inner sep=3pt,] (agent) at (8,1) {Analysis agent\\Geometry and flow configuration\\Global statistics\\Spatial distribution\\Turbulence character};
+\node[draw, rectangle,fill=orange!20,minimum width=5cm,minimum height=2.5cm,text width=4.85cm,align=center,inner sep=3pt,] (knowledge) at (8,-2.7) {Evolving knowledge substrate\\Historical instance anchors\\DIT,channel flow,backward-facing step,propeller};
+\draw[->,] (input) -- (encode);
+\draw[->,] (encode) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Current case} (agent);
+\draw[->,] (encode) -- (search);
+\draw[->,] (search) -- (knowledge);
+\draw[->,] (knowledge) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Retrieve top-K similar cases} (agent);
+\draw[->,] (agent.north) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {Cross-case discoveries} (8,4);
+\end{tikzpicture}
+\end{document}

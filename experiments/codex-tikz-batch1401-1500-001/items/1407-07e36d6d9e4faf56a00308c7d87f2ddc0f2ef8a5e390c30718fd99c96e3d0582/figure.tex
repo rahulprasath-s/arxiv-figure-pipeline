@@ -1,0 +1,48 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=gray!6,minimum width=4.2cm,minimum height=3cm,text width=4.05cm,align=center,inner sep=3pt,] (input) at (0,0) {AAL116 atlas and medical knowledge\\Patient table: ID,SEX,...};
+\node[draw, rectangle,fill=violet!8,minimum width=1.3cm,minimum height=3cm,text width=1.1500000000000001cm,align=center,inner sep=3pt,rotate=90] (chat) at (4,0) {ChatGPT};
+\node[draw, rectangle,fill=green!10,minimum width=6cm,minimum height=1.3cm,text width=5.85cm,align=center,inner sep=3pt,] (roi) at (8,2) {Frontal\_Mid\_Orb\_L: left middle frontal orbital gyrus\\Decision-making and emotional evaluation};
+\node[draw, rectangle,fill=blue!10,minimum width=6cm,minimum height=1.3cm,text width=5.85cm,align=center,inner sep=3pt,] (disease) at (8,0) {Typical control(TC) and ASD cohort\\Cohort descriptions};
+\node[draw, rectangle,fill=yellow!15,minimum width=6cm,minimum height=1.3cm,text width=5.85cm,align=center,inner sep=3pt,] (patient) at (8,-2) {Patient: 9.44-year-old female\\171study sites,FIQ99,PIQ90};
+\node[draw, rectangle,fill=violet!10,minimum width=1.5cm,minimum height=4cm,text width=1.35cm,align=center,inner sep=3pt,] (enc) at (13,0) {Text Encoder};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=3cm,text width=2.85cm,align=center,inner sep=3pt,] (out) at (16,0) {ROI-tokens\\Disease-tokens\\Patient-tokens};
+\draw[->,] (input) -- (chat);
+\draw[->,] (chat) -- (roi);
+\draw[->,] (chat) -- (disease);
+\draw[->,] (chat) -- (patient);
+\draw[->,] (roi) -- (enc);
+\draw[->,] (disease) -- (enc);
+\draw[->,] (patient) -- (enc);
+\draw[->,] (enc) -- (out);
+\end{tikzpicture}
+\end{document}

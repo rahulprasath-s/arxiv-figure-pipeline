@@ -1,0 +1,56 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,font=\bfseries] at (6.0,4.0) {PPO portfolio execution and reward loop};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n0) at (0,-2) {Market data\\yfinance,global indices};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n1) at (0,1) {State s(t)\\Weights,returns,risk,volatility,costs};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n2) at (4,2) {Actor Network\\Policy allocation weights};
+\node[draw, rectangle,fill=violet!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n3) at (4,-1) {Critic Network\\State value V(s)};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n4) at (8,2) {Portfolio Execution\\Rebalancing};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n5) at (12,1) {Market Environment\\Price evolution and costs};
+\node[draw, rectangle,fill=orange!12,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n6) at (8,-1) {Reward Computation\\Return,risk and cost terms};
+\node[draw, rectangle,fill=violet!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n7) at (4,-4) {Advantage Estimation};
+\node[draw, rectangle,fill=blue!8,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n8) at (0,-4) {PPO Clipped Policy Updates};
+\node[draw, rectangle,fill=green!10,minimum width=3cm,minimum height=1.4cm,text width=2.85cm,align=center,inner sep=3pt,rounded corners] (n9) at (12,-3) {Next State and Discounted Return};
+\draw[->,] (n0) -- (n1);
+\draw[->,] (n1) -- (n2);
+\draw[->,] (n1) -- (n3);
+\draw[->,] (n2) -- (n4);
+\draw[->,] (n4) -- (n5);
+\draw[->,] (n5) -- (n6);
+\draw[->,] (n6) -- (n7);
+\draw[->,] (n3) -- (n7);
+\draw[->,] (n7) -- (n8);
+\draw[->,] (n8) -- (n2);
+\draw[->,] (n6) -- (n9);
+\draw[->,] (n9) -- (n1);
+\end{tikzpicture}
+\end{document}

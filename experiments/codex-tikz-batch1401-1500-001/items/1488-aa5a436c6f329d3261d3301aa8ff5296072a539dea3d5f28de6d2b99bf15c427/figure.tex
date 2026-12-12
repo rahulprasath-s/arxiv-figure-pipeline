@@ -1,0 +1,59 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[gray!35] (0,0) circle (1.0);
+\draw[gray!35] (0,0) circle (2.0);
+\draw[gray!35] (0,0) circle (3.0);
+\draw[gray!35] (0,0) circle (4);
+\draw[gray!30] (0,0)--(2.4492935982947064e-16,4.0);
+\node[align=center,font=\scriptsize] at (2.9881381899195416e-16,4.88) {KITTI-15 (D1)};
+\draw[gray!30] (0,0)--(3.804226065180614,1.2360679774997896);
+\node[align=center,font=\scriptsize] at (4.641155799520349,1.5080029325497433) {KITTI-12 (D1)};
+\draw[gray!30] (0,0)--(2.3511410091698925,-3.23606797749979);
+\node[align=center,font=\scriptsize] at (2.868392031187269,-3.9480029325497434) {ETH3D (BP-1)};
+\draw[gray!30] (0,0)--(-2.351141009169892,-3.23606797749979);
+\node[align=center,font=\scriptsize] at (-2.8683920311872684,-3.9480029325497434) {Booster (BP-3)};
+\draw[gray!30] (0,0)--(-3.8042260651806146,1.2360679774997891);
+\node[align=center,font=\scriptsize] at (-4.64115579952035,1.5080029325497428) {Middlebury (BP-3)};
+\draw[draw=yellow!65!black,fill=yellow!65!black,fill opacity=.12,thick] (0.00000,0.60000)--(0.45651,0.14833)--(0.23511,-0.32361)--(-0.42321,-0.58249)--(-0.38042,0.12361)--cycle;
+\draw[draw=cOrange,fill=cOrange,fill opacity=.12,thick] (0.00000,3.36000)--(3.23359,1.05066)--(1.57526,-2.16817)--(-1.99847,-2.75066)--(-2.09232,0.67984)--cycle;
+\draw[draw=cBlue,fill=cBlue,fill opacity=.12,thick] (0.00000,3.36000)--(3.30968,1.07538)--(2.21007,-3.04190)--(-1.92794,-2.65358)--(-3.15751,1.02594)--cycle;
+\draw[draw=cGreen,fill=cGreen,fill opacity=.12,thick] (0.00000,3.92000)--(3.65206,1.18663)--(2.35114,-3.23607)--(-2.13954,-2.94482)--(-3.80423,1.23607)--cycle;
+\draw[draw=cRed,fill=cRed,fill opacity=.12,thick] (0.00000,3.96000)--(3.30968,1.07538)--(2.16305,-2.97718)--(-2.35114,-3.23607)--(-3.53793,1.14954)--cycle;
+\node[align=center,font=\bfseries] at (0,6) {Stereo error comparison};
+\node[align=center,text=yellow!65!black,font=\scriptsize] at (-4.0,-5.8) {RT-IGEV};
+\node[align=center,text=cOrange,font=\scriptsize] at (-1.2999999999999998,-5.8) {LiteAnyStereo};
+\node[align=center,text=cBlue,font=\scriptsize] at (1.4000000000000004,-5.8) {MatchStereo-Tiny};
+\node[align=center,text=cGreen,font=\scriptsize] at (4.100000000000001,-5.8) {FastFoundationStereo};
+\node[align=center,text=cRed,font=\scriptsize] at (6.800000000000001,-5.8) {WAVE-Stereo};
+
+\end{tikzpicture}
+\end{document}

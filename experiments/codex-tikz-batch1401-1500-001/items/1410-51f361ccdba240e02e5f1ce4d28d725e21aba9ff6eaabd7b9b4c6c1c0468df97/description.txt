@@ -1,0 +1,10 @@
+Reconstruct an editable diagram. Warm-start QAOA optimization. Binary combinatorial optimization becomes QUBO and Ising Hamiltonian HC. Optional linear-program relaxation supplies optimized starting angles; parameters enter a layered QAOA circuit,measurement and iterative optimization. problem: Binary Combinatorial
+Optimization Problem
+(e.g.MCLP); positioned at (0,3), rectangle, fill orange!15. qubo: QUBO; positioned at (0,1), rectangle, fill white. ising: Ising Hamiltonian $H_C$; positioned at (0,-1), rectangle, fill white. param: Parameters
+Linear ramp:angles beta,gamma; positioned at (0,-3.4), rectangle, fill white. lp: Linear Programming
+relaxation; positioned at (6,3), rectangle, fill white. opt: Warm-start Optimization; positioned at (6,1), rectangle, fill yellow!15. circuit: QAOA
+Initial state |s>
+Alternating mixer and cost unitaries
+Repeated p layers
+Measurements; positioned at (7,-2.5), rectangle, fill blue!15. out: Classical Optimization
+Minimize expectation of HC; positioned at (7,-5.5), rectangle, fill yellow!15. problem to qubo. qubo to ising. ising to param. problem to lp: If warm starting. lp to opt. opt to circuit. param to circuit. circuit to out. out.east to circuit.east: Update angles. Dense Hamiltonian sums and individual circuit gates are summarized; this is a schematic workflow,not a verified quantum circuit.

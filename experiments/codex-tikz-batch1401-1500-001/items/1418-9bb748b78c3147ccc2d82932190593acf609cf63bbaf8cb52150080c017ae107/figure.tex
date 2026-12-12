@@ -1,0 +1,57 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=blue!10,minimum width=2.7cm,minimum height=1.5cm,text width=2.5500000000000003cm,align=center,inner sep=3pt,] (template) at (0,3) {MSI Template};
+\node[draw, rectangle,fill=green!10,minimum width=2.7cm,minimum height=1.5cm,text width=2.5500000000000003cm,align=center,inner sep=3pt,] (search) at (4,3) {MSI Search};
+\node[draw, rectangle,fill=orange!12,minimum width=6cm,minimum height=1.5cm,text width=5.85cm,align=center,inner sep=3pt,] (vit) at (2,0.7) {One-stream ViT backbone\\SAMoE block};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=0.8cm,text width=1.85cm,align=center,inner sep=3pt,] (concat) at (0,-1.2) {Concat};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=0.8cm,text width=1.85cm,align=center,inner sep=3pt,] (prompt) at (4,-1.2) {Prompt};
+\node[draw, rectangle,fill=orange!10,minimum width=5cm,minimum height=0.9cm,text width=4.85cm,align=center,inner sep=3pt,] (router) at (2,-2.5) {Router};
+\node[draw, rectangle,fill=orange!8,minimum width=2.2cm,minimum height=1.1cm,text width=2.0500000000000003cm,align=center,inner sep=3pt,] (e0) at (-1.0,-4) {Expert 1};
+\node[draw, rectangle,fill=orange!8,minimum width=2.2cm,minimum height=1.1cm,text width=2.0500000000000003cm,align=center,inner sep=3pt,] (e1) at (1.7000000000000002,-4) {Expert 2};
+\node[draw, rectangle,fill=orange!8,minimum width=2.2cm,minimum height=1.1cm,text width=2.0500000000000003cm,align=center,inner sep=3pt,] (e2) at (4.4,-4) {Expert 3};
+\node[draw, circle,fill=white,minimum width=1cm,minimum height=0.8cm,text width=0.85cm,align=center,inner sep=3pt,] (sum) at (2,-5.8) {$\otimes$};
+\node[draw, rectangle,fill=gray!10,minimum width=3cm,minimum height=1.2cm,text width=2.85cm,align=center,inner sep=3pt,] (result) at (2,-7.3) {Tracking Result};
+\draw[->,] (template) -- (vit);
+\draw[->,] (search) -- (vit);
+\draw[->,] (vit) -- (concat);
+\draw[->,] (vit) -- (prompt);
+\draw[->,] (concat) -- (router);
+\draw[->,] (prompt) -- (router);
+\draw[->,] (router) -- (e0);
+\draw[->,] (router) -- (e1);
+\draw[->,] (router) -- (e2);
+\draw[->,] (e0) -- (sum);
+\draw[->,] (e1) -- (sum);
+\draw[->,] (e2) -- (sum);
+\draw[->,] (sum) -- (result);
+\end{tikzpicture}
+\end{document}
