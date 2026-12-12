@@ -15,4 +15,4 @@ Coordinates, colors, curves and perspective are visually estimated or sampled fr
 
 See provenance/selection.json and review-candidates.json for selection records, per-item uncertainty.txt and visual-review.json for qualitative notes, and validation.json for artifact integrity checks. Descriptions and code refer to reconstructed visible figures, not verified original research arrays. Backend model identity was not independently verified. No paid external model API was used.
 
-Local Git history groups this batch into five commits: dataset provenance, source originals, description–TikZ targets, rendered figures/comparison sheets, and review/training exports. Compiler logs and duplicate compiler-input files remain local and are ignored by Git. No remote is configured.
+This batch is published under experiments/codex-tikz-batch1401-1500-001 in the arxiv-figure-pipeline repository. Five commits group dataset provenance, source originals, description–TikZ targets, rendered figures/comparison sheets, and review/training exports. Compiler logs and duplicate compiler-input files remain local and are ignored by Git.

@@ -1,0 +1,20 @@
+{
+  "status": "integrity_checks_passed",
+  "sample_range": [
+    1401,
+    1500
+  ],
+  "unique_images": 100,
+  "overlap_with_images_001_1400": 0,
+  "source_file_hashes_verified": 100,
+  "matching_description_code_exports": 100,
+  "matching_compilation_code_hashes": 100,
+  "pdf_png_render_pairs": 100,
+  "individual_comparisons": 100,
+  "five_figure_comparison_sheets": 20,
+  "semantic_cleanup_required": 100,
+  "accepted_training_pairs": 100,
+  "note": "Quality flags retain image-based estimation/simplification notes and do not filter any training examples. Compilation and visual inspection do not establish an accuracy score.",
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training",
+  "training_inclusion_policy": "All reconstructed pairs included by explicit user instruction; quality notes retained and not used as exclusion gates."
+}

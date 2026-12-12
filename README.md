@@ -1,8 +1,12 @@
 # arXiv figure pipeline
 
 Code for collecting scientific figure candidates, reviewing them, and archiving
-verified batches on a private Hugging Face dataset. The data and credentials
-belong outside this repository.
+verified batches on a private Hugging Face dataset. Collection data and credentials
+remain outside this repository. The explicitly requested
+[reconstruction batch 1401–1500](experiments/codex-tikz-batch1401-1500-001/README.md)
+is versioned here with 100 source images, description–TikZ targets, renders and
+comparison sheets. All 100 pairs are included for training, with approximation
+notes retained.
 
 **No TikZ indicators found is not proof that TikZ never existed.** Source figure
 licenses remain unverified, and automatic collection does not imply visual approval.

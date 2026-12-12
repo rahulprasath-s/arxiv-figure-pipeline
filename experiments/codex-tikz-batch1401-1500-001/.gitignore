@@ -4,3 +4,9 @@ __pycache__/
 items/*/compiled/figure.tex
 items/*/compiled/compile.log
 items/*/compiled/figure.log
+
+# Explicitly published batch artifacts override the parent collection-data ignores.
+!*.png
+!*.jpg
+!*.pdf
+!*.jsonl
