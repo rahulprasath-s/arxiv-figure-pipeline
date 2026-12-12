@@ -1,0 +1,9 @@
+{
+  "items": 100,
+  "requested_items": 100,
+  "representation": "structured editable TikZ / PGFPlots, no raster embeds or glyph traces",
+  "selection_bias": "100 visually screened diagrams/charts selected from 200 screened unused candidates in the downloaded pool; not a random benchmark",
+  "backend_model_id_verified": false,
+  "accepted_training_pairs": 100,
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}

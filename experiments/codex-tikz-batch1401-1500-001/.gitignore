@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+items/*/compiled/figure.tex
+items/*/compiled/compile.log
+items/*/compiled/figure.log
