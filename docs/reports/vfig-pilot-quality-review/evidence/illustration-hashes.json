@@ -1,0 +1,32 @@
+{
+  "baseline-047.png": {
+    "sha256": "160144350d2b2c442ed87a6cd91164da6dddb8d39b79af947bf7fc0bc726524e",
+    "source_comparison": "vfig-pilot-500-001/comparisons/047-500a100f5d23d9ff57a6b8afb81ad43964abfea5629510113d22f20b029ce348.png",
+    "changed": false
+  },
+  "baseline-233.png": {
+    "sha256": "323321a232ddb41de85629d6a5d0b2bf818271dc23291d4d3e3a3f8f1bc1c96f",
+    "source_comparison": "vfig-pilot-500-001/comparisons/233-df9f467ec00fb326a2e2ca07d7fcc3646ea16ed7ea99d188054c25db3eb4176c.png",
+    "changed": false
+  },
+  "baseline-314.png": {
+    "sha256": "e354de4a06e6f1ed0eae022309a168b5b810cc172fd0e9fc1255948355cfcd17",
+    "source_comparison": "vfig-pilot-500-001/comparisons/314-68c9555a8d441da41ee0c96adb54b740f1070765f9314cf2b5a915135ae50239.png",
+    "changed": false
+  },
+  "retry-054.png": {
+    "sha256": "62c01c978d8aa61fe5b69ccf8a8d5b4555feb0739c90bd3e1556e3e95a1b9908",
+    "source_comparison": "vfig-retry-six-16k-001/comparisons/054-a91b0ebddd747d6e577b61260b55bef001c2d25bfaf1142be1b5b95810cdb4e0.png",
+    "changed": false
+  },
+  "retry-018.png": {
+    "sha256": "8dd7ebcd784a50e608767e89b9db88f7a313dbfe0e274311537a5ea0c583cb15",
+    "source_comparison": "vfig-retry-six-16k-001/comparisons/018-84b68ffad1e8f059a53c5150c06314701493cdf0db8c7fd487e8a250a8540246.png",
+    "changed": false
+  },
+  "baseline-245.png": {
+    "sha256": "c78df5f6b592b0da752ba1e413ff0f01b1c7ae1919363ee409df58366906dcda",
+    "source_comparison": "vfig-pilot-500-001/comparisons/245-bd2179936dbcb222ce5892eb182373fe90a7f4641510f2fe831faa4e0a943495.png",
+    "changed": false
+  }
+}

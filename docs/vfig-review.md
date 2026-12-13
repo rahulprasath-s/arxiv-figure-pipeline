@@ -67,3 +67,11 @@ pair still needs compilation, a render, scientific review and traceable provenan
 Keep development figures and paper/duplicate-related examples out of held-out
 evaluation data. Revisit licensing before redistribution. No 10k-pair scaling or
 TikZilla fine-tuning is authorized or implemented by this documentation change.
+
+## Completed review: 500-case pilot and six-case retry
+
+The [13 December 2026 quality report](reports/vfig-pilot-quality-review.md)
+audits the later 500-case pilot and targeted 16k retry, including 33 visual
+comparisons, illustrated failures, limitations and the fine-tuning recommendation.
+It is a separate completed review; the five-case protocol above remains the
+original review plan.

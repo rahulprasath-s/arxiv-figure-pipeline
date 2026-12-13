@@ -1,0 +1,138 @@
+{
+  "snapshot_date": "2026-12-13",
+  "runs": {
+    "vfig-pilot-500-001": {
+      "planned": 500,
+      "saved_generations": 371,
+      "missing_generations": 129,
+      "token_budget_reached": 125,
+      "svg_extracted": 246,
+      "xml_valid": 246,
+      "saved_render_success": 197,
+      "render_status_counts": {
+        "success": 197,
+        "not_available": 103,
+        "not_run": 200
+      },
+      "original_pixels_verified": 300,
+      "original_pixel_mismatches": 0,
+      "raw_svg_mismatches": 0,
+      "external_ref_files": 0,
+      "blocked_tag_files": 0,
+      "event_handler_files": 0,
+      "by_shard": {
+        "0": {
+          "saved": 50,
+          "rendered": 32,
+          "truncated": 18
+        },
+        "1": {
+          "saved": 50,
+          "rendered": 32,
+          "truncated": 18
+        },
+        "2": {
+          "saved": 22,
+          "rendered": 0,
+          "truncated": 9
+        },
+        "3": {
+          "saved": 50,
+          "rendered": 34,
+          "truncated": 16
+        },
+        "4": {
+          "saved": 50,
+          "rendered": 27,
+          "truncated": 23
+        },
+        "5": {
+          "saved": 50,
+          "rendered": 34,
+          "truncated": 16
+        },
+        "6": {
+          "saved": 50,
+          "rendered": 38,
+          "truncated": 12
+        },
+        "7": {
+          "saved": 24,
+          "rendered": 0,
+          "truncated": 7
+        },
+        "8": {
+          "saved": 0,
+          "rendered": 0,
+          "truncated": 0
+        },
+        "9": {
+          "saved": 25,
+          "rendered": 0,
+          "truncated": 6
+        }
+      }
+    },
+    "vfig-retry-six-16k-001": {
+      "planned": 6,
+      "saved_generations": 6,
+      "missing_generations": 0,
+      "token_budget_reached": 3,
+      "svg_extracted": 3,
+      "xml_valid": 3,
+      "saved_render_success": 3,
+      "render_status_counts": {
+        "not_available": 3,
+        "success": 3
+      },
+      "original_pixels_verified": 6,
+      "original_pixel_mismatches": 0,
+      "raw_svg_mismatches": 0,
+      "external_ref_files": 0,
+      "blocked_tag_files": 0,
+      "event_handler_files": 0,
+      "by_shard": {
+        "0": {
+          "saved": 6,
+          "rendered": 3,
+          "truncated": 3
+        }
+      }
+    }
+  },
+  "configs": {
+    "vfig-pilot-500-001": {
+      "sample_size": 500,
+      "seed": 20261211,
+      "max_new_tokens": 8192,
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "attention": "sdpa",
+      "model_revision": "e77b35e0b88eaa2a339a49424d282ba6855e4f9f",
+      "manifest_sha256": "23ddf5e110f911dd5851118a26c89d6392df7a5c296c689cec32ae09e4041106",
+      "runner_sha256": "7f9308cb92f21e73f5b5318f062cbbc447a1aca1f06a09db782396fc08b413e5",
+      "source_manifest_sha256": "f7ce5e45769efccbff5126cfac7dd5e7d9145c3984b4039c05f5c01955d84cc9"
+    },
+    "vfig-retry-six-16k-001": {
+      "sample_size": 6,
+      "seed": 20261211,
+      "max_new_tokens": 16384,
+      "do_sample": false,
+      "dtype": "bfloat16",
+      "attention": "sdpa",
+      "model_revision": "e77b35e0b88eaa2a339a49424d282ba6855e4f9f",
+      "manifest_sha256": "3de2b8ba2b2056e24cfabccdfcfc4891a76e86220a05dd27f286df8fe4c93bad",
+      "runner_sha256": "9476d3c3f67e0a7cc1d3f38c54387d1b5929755ae7b079581e471bca3dd5cd52",
+      "source_manifest_sha256": "f7ce5e45769efccbff5126cfac7dd5e7d9145c3984b4039c05f5c01955d84cc9",
+      "retry_sample_numbers": [
+        15,
+        18,
+        20,
+        43,
+        52,
+        54
+      ]
+    }
+  },
+  "scope": "Saved artifacts, static SVG checks, original pixel hashes and existing PNG previews; no independent rerender or semantic approval."
+}

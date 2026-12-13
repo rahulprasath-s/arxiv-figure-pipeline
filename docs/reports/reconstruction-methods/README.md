@@ -28,3 +28,8 @@ reports above remain observations about our EdiTikZ/Qwen configurations, not
 evidence that VFIG or description-first reconstruction generally fails.
 Follow the [separate review protocol](../../vfig-review.md); no VFIG quality
 results or accepted training pairs are claimed in this documentation update.
+
+For the subsequent completed 500-case VFIG pilot review, see the
+[13 December 2026 quality report](../vfig-pilot-quality-review.md). That report
+adds an artifact audit and 33 visual comparisons; it does not retroactively change
+the historical results or authorize training.

@@ -1,0 +1,380 @@
+{
+  "review_method": "Seed 20261213: five uniformly sampled already-rendered baseline cases from each of six fully completed shards (30 total), plus all three rendered 16k retries. This is a conditional visual spot-check, not an unbiased full-pilot acceptance estimate. Plots compared against visible raster content; no underlying numeric-data recovery or TikZ compilation was performed.",
+  "assessment": "Do not use the unfiltered batch as training targets. SVG candidates require semantic review; TikZ training additionally requires correct TikZ targets and compilation/render validation.",
+  "counts": {
+    "vfig-pilot-500-001": {
+      "reject": 23,
+      "needs_correction": 6,
+      "promising_candidate": 1
+    },
+    "vfig-retry-six-16k-001": {
+      "needs_correction": 1,
+      "reject": 2
+    }
+  },
+  "reviews": [
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 29,
+      "image_id": "fd38d62ac675ed23e9a9b7e7bac212437655811b9240fa9698f4d695af1d4351",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Dense curve is replaced by a nearly straight line; intermediate points and the other series do not match the visible original values.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 36,
+      "image_id": "4834ed32ceda5bbe64721c550d02ea2ae8dc68f430dbaf25fe927a7754b2deff",
+      "category": "diagram",
+      "status": "reject",
+      "observation": "Original plus/minus classes and circled support vectors are replaced by many undifferentiated dots. The class separation and support-vector annotations are not preserved.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 49,
+      "image_id": "2fa5d57fabf1e7dfdb407edfd89fc9938ee771d3bb550845c52e1792a2296d52",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The second panel loses its rising orange/yellow series and is effectively copied from the first panel; axis and legend notation is damaged.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 47,
+      "image_id": "500a100f5d23d9ff57a6b8afb81ad43964abfea5629510113d22f20b029ce348",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The blue VMAF=90 curve rises instead of declining. Curved trends become straight segments and line styles are lost.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 11,
+      "image_id": "e11cac7f114a373c2436d03ed0b2e3be8c8c577d68c686b35660384a9ec84bba",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Widespread title, axis, legend and node-label overlap. The original multi-point left curves are simplified and the right-panel presentation is not legible.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 53,
+      "image_id": "af6ed581c7d54d0c1fa55cf1505de61f4ba9a63491053993f2bde8438b487d57",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Repeated sharp peaks are replaced by a different rising oscillation, several series overlap or disappear, and the upper trace is clipped.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 84,
+      "image_id": "e0afa734b915910dac110af33d1cd1656d0262fe4a0a3b3796b52de9339692fc",
+      "category": "diagram",
+      "status": "needs_correction",
+      "observation": "Layer layout and many connections survive, but the input waveform/210-samples annotation and output class labels N/S/V/F/Q are lost or altered. Needs a full edge check.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 71,
+      "image_id": "ad69fb52cc02ec91e505b3179cde21ed9019badff957022f2e9a6d86490fbe2e",
+      "category": "diagram",
+      "status": "reject",
+      "observation": "Flowchart labels and equations collide or become corrupted, decision text is unreadable, and connections cannot be trusted from the render.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 79,
+      "image_id": "c2cbd1339b1d5d68f3442d87a80dce521bd5efc4c66047efcb7e997e197f1dfd",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "Broad bubble layout survives, but labels are clipped/shortened and the size legend and boundary placement need correction. Bubble values have not been independently recovered.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 61,
+      "image_id": "cbd9b57c7fe909732fb11b389e68d7acaef9d206e2b3629ab8c0fcd4b3470130",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Curve tails, shaded region boundary and annotations change. In particular the green solid tail turns upward rather than continuing the original decline.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 154,
+      "image_id": "59a45cb5219275d0e1ba6efd46235fc7418835098002df5eeef17bb44ad68a7c",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The main plot is nearly empty despite multiple original learning curves. Only an inaccurate inset remains.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 151,
+      "image_id": "355e00d0b53fd90b5afb2aa8c4366e4d7ac5c05929c0340f73061367d392c3e7",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Original transient curves and inset are replaced with generic oscillating bands, changing the scientific signal and scale relationships.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 158,
+      "image_id": "49072a6df8237baac6c8a3657084157f705c108171e08f01a859e0cea9eb78af",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "Most bar annotations survive, but bar heights/dual-axis alignment need correction; the negative orange bar and several labels are clipped or misplaced.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 169,
+      "image_id": "61effb59933427c35e652eb0a1d52a8fcaa468d35d51e2ed8d7eb1b36d6f3072",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Detailed first-panel trajectories are smoothed into different plateaus; uncertainty shapes and second-panel points are changed, with additional label overlap.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 187,
+      "image_id": "b8d5de3453e364c936a6a764c73287a83af4075faae9f77a75ba374decf36621",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The blue nonlinear curve becomes a short straight line ending before the origin. Its intersection and relationship to the orange curve are wrong.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 233,
+      "image_id": "df9f467ec00fb326a2e2ca07d7fcc3646ea16ed7ea99d188054c25db3eb4176c",
+      "category": "diagram",
+      "status": "reject",
+      "observation": "Multiplication symbols become addition symbols, branches and operators change, and the output F becomes disconnected. This changes the computation.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 203,
+      "image_id": "f4dc027b7c7e21f9423345f7934b8748c61752ebd5c37ada01b74cd3373339b5",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The embedding map becomes invented blobs; multiple labels overlap and error bars in the effect-size panel are lost or altered.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 215,
+      "image_id": "4866b2a4aafd81aef9c288865efcb7937cc7129be8f6010ecc04872bbf95eccb",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "Several series and their broad trends survive, but notation, labels and point/error-bar positions require correction. No exact data-recovery claim is made.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 245,
+      "image_id": "bd2179936dbcb222ce5892eb182373fe90a7f4641510f2fe831faa4e0a943495",
+      "category": "diagram",
+      "status": "promising_candidate",
+      "observation": "All eight named stages and the main workflow/return loop are visibly retained. Closest inspected baseline example; exact text/edges still need final acceptance checking and this is SVG, not TikZ.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 240,
+      "image_id": "2462186a60ac7aa58646aec6fd055942c70fb9cbb0b2379d1c435a8eb4efa9c6",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Uncertainty bars are much larger than the original and appear in inappropriate places; titles and axes collide. Broad means alone are insufficient.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 259,
+      "image_id": "4d0c68dded91a0d677645c7c1b8982b3e56fa328b1f3e4fc9b4c65158fc7bcb2",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "Counts and percentages are largely transcribed, but several bar lengths do not match their numerical labels and left/category/legend text is clipped.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 264,
+      "image_id": "fc7916c374e0c08bcde8011efd99a9d2848295647699b79bfc7794aef97c99af",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Six polar lobes are absent; only a short near-horizontal trace remains despite a populated legend.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 252,
+      "image_id": "ece49e06e44a733e937e3955a81314ec17cfc71d86d73ab9a29ceae9e009ac15",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "The P/Q trend is recognizable, but endpoint/curve shapes, tick formatting and clipping need correction. Not accepted as a faithful scientific plot.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 292,
+      "image_id": "a26e046769231eabe32741a87f26e9921a1ec67857c652c17f53b2b5188de367",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Boxplot medians and connected whiskers are lost, leaving rectangles and floating caps. The statistical representation is incomplete.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 284,
+      "image_id": "80bbc3c02932df7631a64c175ace06932d21f0c7838d009d12fd3aed63ce875f",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Uncertainty bands are omitted, light-curve shapes and magnitude scales change, and lower-panel peaks become generic rectangular pulses.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 308,
+      "image_id": "0fc225d03e8372d4df465f1ded1ffdec108b3db6d0915d75e0ff1fc0063aed61",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Both confidence bands are missing and the decay trajectories differ substantially, especially in the early iterations.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 317,
+      "image_id": "4267532d85985707170277a9e20e47155f5132fb7485be9ac25c2bce860fa539",
+      "category": "plot",
+      "status": "reject",
+      "observation": "The two optimization trajectories are not recovered: one becomes a vertical line and spurious diagonal strokes appear near the axes.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 301,
+      "image_id": "a2dd75c1e79b4e71666059baf3cf1abd1919fa97093552b013cc025f6e973781",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Large peaks and oscillations disappear; the data are flattened near zero. Reproducing the legend does not preserve the result.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 314,
+      "image_id": "68c9555a8d441da41ee0c96adb54b740f1070765f9314cf2b5a915135ae50239",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Both decay curves are entirely absent. The render contains axes and horizontal/dashed lines only.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-pilot-500-001",
+      "sample_number": 334,
+      "image_id": "168360b48085e4bb90527ed513a65dfe974797a239ce1e954fc9cb4a0f3d5567",
+      "category": "diagram",
+      "status": "reject",
+      "observation": "Radial/perspective geometry is replaced by a rectangular grid and different surface/axis relationships.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-retry-six-16k-001",
+      "sample_number": 18,
+      "image_id": "84b68ffad1e8f059a53c5150c06314701493cdf0db8c7fd487e8a250a8540246",
+      "category": "plot",
+      "status": "needs_correction",
+      "observation": "Many heatmap values appear transcribed, but row/column labels are omitted and the rightmost case is clipped. Requires cell-by-cell numerical verification.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-retry-six-16k-001",
+      "sample_number": 52,
+      "image_id": "3861c2a576580d93f026383a532741d06fb4f835e364e0920bed4a5cf7d39c93",
+      "category": "diagram",
+      "status": "reject",
+      "observation": "The pipeline is recognizable but titles, stage labels and inner elements are clipped or overlap extensively; typography and connectors require substantial reconstruction.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    },
+    {
+      "run": "vfig-retry-six-16k-001",
+      "sample_number": 54,
+      "image_id": "a91b0ebddd747d6e577b61260b55bef001c2d25bfaf1142be1b5b95810cdb4e0",
+      "category": "plot",
+      "status": "reject",
+      "observation": "Only left-column panels contain bars; the original upper-right and lower-right chart data are missing.",
+      "reviewer": "assistant visual spot-check",
+      "reviewed_on": "2026-12-13",
+      "training_pair_accepted": false
+    }
+  ]
+}

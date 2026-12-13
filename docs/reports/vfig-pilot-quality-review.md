@@ -270,3 +270,35 @@ fine-tuning an existing model on it would help.
   training labels. No training pairs were accepted in this review.
 - The counts describe the copied artifact snapshot on 13 December 2026; later
   generation or review runs may change the live cluster folders.
+
+
+## 8. Evidence and traceability
+
+The original runs live outside this repository under the cluster workspace's
+`tikz-reconstruction/` directory. The local review snapshot is
+`output/vfig-review-2026-12-13/` under the shared AI Researcher workspace. Its
+`index.html` includes all 33 annotated visual comparisons, and `audit.py` plus
+`make_report.py` record the local audit and gallery construction.
+
+Small, portable evidence files committed with this report are:
+
+- [Audit summary and generation configuration hashes](vfig-pilot-quality-review/evidence/audit-summary.json).
+- [All 33 visual review observations](vfig-pilot-quality-review/evidence/visual-review.json),
+  with sample IDs, image IDs, classifications and reviewer identity.
+- [Hashes of the six unchanged comparison PNGs](vfig-pilot-quality-review/evidence/illustration-hashes.json).
+
+The baseline sample manifest hash is
+`23ddf5e110f911dd5851118a26c89d6392df7a5c296c689cec32ae09e4041106`.
+Its source-manifest hash is
+`f7ce5e45769efccbff5126cfac7dd5e7d9145c3984b4039c05f5c01955d84cc9`.
+The targeted retry manifest hash is
+`3de2b8ba2b2056e24cfabccdfcfc4891a76e86220a05dd27f286df8fe4c93bad`.
+These identify input/configuration snapshots, not proof of semantic correctness.
+
+Reviewer: assistant visual spot-check, 13 December 2026. Artifact counts were
+derived from per-image records and render reports, not from job exit codes alone.
+No numerical image-similarity metric was used as a substitute for inspection.
+
+**Conclusion:** retain selected examples for further review, but do not use the
+raw VFIG pilot batch for a full fine-tune. Establish correct training targets in
+the intended language and demonstrate held-out improvement before scaling.
