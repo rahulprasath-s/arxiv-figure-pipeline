@@ -153,3 +153,58 @@ representative estimate for all 500 inputs. Equal sampling per completed shard
 also differs from weighting by each shard's render count. The one promising
 example must not be reported as a measured 1/30 whole-pilot accuracy or used to
 extrapolate how many accepted examples a larger run will produce.
+
+
+## 5. Illustrated findings
+
+Each comparison shows the **original on the left** and the **saved SVG render on
+the right**. These are unchanged copies of existing comparison PNGs, not repaired
+model outputs.
+
+### Case 47: a scientific trend is reversed
+
+The original blue `VMAF=90` curve declines as screen diagonal increases. The SVG
+instead shows a rising blue line, while several curved series become straight
+segments. A plausible legend and axes conceal a wrong relationship.
+
+![Case 47: the generated blue curve rises instead of declining.](vfig-pilot-quality-review/assets/baseline-047.png)
+
+### Case 233: mathematical meaning and connectivity change
+
+Multiplication operators become addition operators, branches and operator
+placement change, and the output `F` is disconnected. This is a different
+computation, not a cosmetic mismatch.
+
+![Case 233: operators and connections differ from the original.](vfig-pilot-quality-review/assets/baseline-233.png)
+
+### Case 314: valid SVG with no reconstructed signal
+
+The original contains a sharp rise followed by two decaying curves. The generated
+image contains axes and horizontal/dashed lines, with both data curves absent.
+XML validity and successful rendering therefore cannot serve as acceptance checks.
+
+![Case 314: the generated image omits both decay curves.](vfig-pilot-quality-review/assets/baseline-314.png)
+
+### Retry case 54: longer generation still omits panels
+
+The original has four populated panels. The 16k retry draws bars in the left
+column, but the upper-right and lower-right chart data are missing. Completing a
+longer SVG did not complete the figure's scientific content.
+
+![Retry case 54: both right-column panels lose their data.](vfig-pilot-quality-review/assets/retry-054.png)
+
+### Retry case 18: useful detail, but correction is still needed
+
+Many heatmap values appear transcribed, but row/column labels are omitted and
+the rightmost case is clipped. It needs a cell-by-cell value check and layout
+correction before acceptance; apparent numeric density is not proof of fidelity.
+
+![Retry case 18: heatmap values survive, but labels and the last panel are clipped or missing.](vfig-pilot-quality-review/assets/retry-018.png)
+
+### Case 245: a promising flowchart candidate
+
+The eight named stages and main workflow/return loop are visibly retained. This
+was the closest baseline example in the inspected sample. It remains a candidate
+pending exact text and edge verification, and its target language is still SVG.
+
+![Case 245: the generated flowchart retains the principal stages and workflow.](vfig-pilot-quality-review/assets/baseline-245.png)

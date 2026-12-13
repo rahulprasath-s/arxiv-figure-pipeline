@@ -20,6 +20,12 @@ htmlcov/
 # Only the explicitly selected report illustrations belong in Git.
 !docs/reports/reconstruction-methods/assets/*.png
 !docs/reports/reconstruction-methods/assets/*.jpg
+!docs/reports/vfig-pilot-quality-review/assets/baseline-047.png
+!docs/reports/vfig-pilot-quality-review/assets/baseline-233.png
+!docs/reports/vfig-pilot-quality-review/assets/baseline-314.png
+!docs/reports/vfig-pilot-quality-review/assets/baseline-245.png
+!docs/reports/vfig-pilot-quality-review/assets/retry-018.png
+!docs/reports/vfig-pilot-quality-review/assets/retry-054.png
 *.source
 *.part
 *.tmp
