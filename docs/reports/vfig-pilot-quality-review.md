@@ -208,3 +208,65 @@ was the closest baseline example in the inspected sample. It remains a candidate
 pending exact text and edge verification, and its target language is still SVG.
 
 ![Case 245: the generated flowchart retains the principal stages and workflow.](vfig-pilot-quality-review/assets/baseline-245.png)
+
+
+## 6. Fine-tuning decision
+
+### Using these outputs to train an SVG model
+
+Do not treat every renderable SVG as a positive target. The reviewed examples
+include wrong curves, missing data, changed operators and broken diagram
+connections. Training on them as correct targets would provide incorrect
+supervision; whether a particular model would improve or deteriorate has not
+been tested here.
+
+There is a limited reason to continue investigating: some simple diagrams retain
+useful structure, and a few outputs may be repairable. That supports **curation
+and a small pilot after validation**, not immediate full-scale fine-tuning.
+
+### Using these outputs for DaTikZ/TikZilla
+
+These are image–SVG candidates, not validated image–TikZ pairs. No evaluated
+SVG-to-TikZ conversion was performed. A TikZ training example would need correct
+TikZ source, successful compilation, a render, and a semantic comparison with its
+original. For description-conditioned training, it would also need a verified
+description; the short screening summaries are not established training prompts.
+
+The separate `Uruva/datikz-v4` dataset is not the output of this VFIG experiment.
+This review does not determine the quality of that full dataset or whether
+fine-tuning an existing model on it would help.
+
+### Recommended next steps
+
+1. Retain the current raw responses and source images. Resume missing work only
+   if completing the pilot is useful; do not overwrite existing attempts.
+2. Audit the 49 complete SVGs from partial shards, then render them separately
+   under the existing review controls. They have not yet been visually reviewed.
+3. Separate diagrams from plots. Prioritize simple, readable diagrams for the
+   next curation pass; do not infer a diagram-wide success rate from case 245.
+4. Accept examples only after labels, topology, panel coverage and visible values
+   pass review. Keep corrections as separately versioned outputs with provenance.
+   Prefer source plotting data where available for quantitative figures.
+5. Assemble a small, clean training set in the required output language, plus a
+   paper-separated and duplicate-separated held-out set. Exclude reviewed
+   development examples from any claimed independent evaluation.
+6. Compare a small fine-tune against the unchanged base model using valid-output
+   rate, render success, semantic correctness and visual fidelity. Scale only if
+   the held-out results improve. Increasing the token budget alone is not a
+   demonstrated solution to the fidelity failures observed here.
+
+## 7. What this review cannot establish
+
+- It is not a benchmark of all VFIG capabilities or a comparison with another
+  checkpoint. The mixed sample is dominated by plots, whereas the existing VFIG
+  runbook notes the model's diagram focus and excludes dense plots from the
+  paper's target distribution.
+- It does not supply an unbiased full-pilot semantic acceptance rate, exact
+  recovered numeric data, expert approval of every scientific claim, or an
+  independent rerender of the saved SVGs.
+- It does not demonstrate that fine-tuning improves a model. No model was trained
+  or evaluated after training in this experiment.
+- “Promising” and “needs correction” are review classifications, not accepted
+  training labels. No training pairs were accepted in this review.
+- The counts describe the copied artifact snapshot on 13 December 2026; later
+  generation or review runs may change the live cluster folders.
