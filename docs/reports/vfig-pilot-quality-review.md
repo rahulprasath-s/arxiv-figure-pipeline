@@ -108,3 +108,48 @@ SVGs, establish numeric ground truth from the original papers, or reconstruct
 historical hashes absent from the generation records. The saved SVG snapshot
 hashes identify the files inspected here; they do not independently certify the
 original GPU execution or scientific correctness.
+
+
+## 4. Visual review method and results
+
+### Selection and rubric
+
+Five already-rendered examples were sampled from each completed baseline shard
+(0, 1, 3, 4, 5 and 6), using random seed `20261213`: **30 baseline comparisons**.
+The selection contained 24 plots and six diagrams. All three rendered 16k retry
+outputs were also inspected, giving **33 visual comparisons** in total.
+
+Original and generated PNGs were compared side by side for visible series,
+curve trends, panels, labels, operators, diagram connections, uncertainty marks,
+and clipping. These are qualitative visual judgments, not automated similarity
+scores or exact recovery of underlying data.
+
+| Classification | Meaning |
+| --- | --- |
+| Promising candidate | Broad content is visibly retained; exact text/edge checks and final acceptance remain necessary. |
+| Needs correction | Some useful structure survives, but identified errors prevent use as-is. Repair effort is not estimated. |
+| Reject | Missing or altered scientific content, topology, or extensive layout damage makes the current output unsuitable as a faithful target. |
+
+### Results
+
+| Reviewed group | Promising candidate | Needs correction | Reject | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Baseline, already-rendered sample | 1 | 6 | 23 | 30 |
+| All rendered 16k retries | 0 | 1 | 2 | 3 |
+
+The baseline classifications are:
+
+- **Promising candidate:** 245.
+- **Needs correction:** 79, 84, 158, 215, 252, 259.
+- **Reject:** 11, 29, 36, 47, 49, 53, 61, 71, 151, 154, 169, 187, 203,
+  233, 240, 264, 284, 292, 301, 308, 314, 317, 334.
+
+For the retry, case 18 needs correction; cases 52 and 54 were rejected. A larger
+token budget rescued complete documents in three selected cases, but none of
+those three was accepted as-is after inspection.
+
+This is a **conditional, stratified spot-check of already-rendered cases**, not a
+representative estimate for all 500 inputs. Equal sampling per completed shard
+also differs from weighting by each shard's render count. The one promising
+example must not be reported as a measured 1/30 whole-pilot accuracy or used to
+extrapolate how many accepted examples a larger run will produce.
