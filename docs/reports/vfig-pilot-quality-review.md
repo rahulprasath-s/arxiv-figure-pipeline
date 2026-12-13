@@ -43,3 +43,68 @@ and PNG previews copied from the cluster. It did not modify the source experimen
 repair generated code, rerun GPU inference or launch training. The original
 [pilot runbook](../vfig-pilot.md) and [review protocol](../vfig-review.md) describe
 the experiment boundaries.
+
+
+## 3. Completion and artifact audit
+
+### Overall counts
+
+| Check | 500-case baseline | Six-case 16k retry |
+| --- | ---: | ---: |
+| Planned inputs | 500 | 6 |
+| Saved generation records | 371 | 6 |
+| Inputs without a saved generation | 129 | 0 |
+| Generations reaching the token limit | 125 | 3 |
+| Complete extracted SVG documents | 246 | 3 |
+| Extracted SVGs with valid XML | 246 | 3 |
+| Existing successful PNG previews | 197 | 3 |
+| Original-image pixel hashes checked | 300 | 6 |
+| Original-image pixel-hash mismatches | 0 | 0 |
+
+For the baseline, **125/371 saved generations (33.7%)** hit the token limit and
+had no complete extracted SVG. This is separate from the 129 inputs without a
+saved generation. Generation records marked `success` mean inference returned
+and saved a response; they do not mean the response was complete or correct.
+
+### Per-shard accounting
+
+The Slurm states below are from `sacct` for array job `5170792`. Counts describe
+the saved artifact snapshot, including partial work in unfinished shards.
+
+| Shard | Job state | Saved / 50 | Token limit reached | Complete SVGs | Saved PNG previews |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 0 | COMPLETED | 50 | 18 | 32 | 32 |
+| 1 | COMPLETED | 50 | 18 | 32 | 32 |
+| 2 | TIMEOUT | 22 | 9 | 13 | 0 |
+| 3 | COMPLETED | 50 | 16 | 34 | 34 |
+| 4 | COMPLETED | 50 | 23 | 27 | 27 |
+| 5 | COMPLETED | 50 | 16 | 34 | 34 |
+| 6 | COMPLETED | 50 | 12 | 38 | 38 |
+| 7 | TIMEOUT | 24 | 7 | 17 | 0 |
+| 8 | NODE_FAIL | 0 | 0 | 0 | 0 |
+| 9 | TIMEOUT | 25 | 6 | 19 | 0 |
+| **Total** | | **371** | **125** | **246** | **197** |
+
+The six completed shards cover 300 inputs: **197/300 rendered (65.7%)**, while
+103 stopped at the token limit. Partial shards add 71 saved generations,
+including **49 complete SVGs without saved render reviews**. These 49 are
+unrendered candidates, not demonstrated render failures. No acceptance rate
+should use them as failures merely because their preview is missing.
+
+The separate retry job `5174701` completed in 25m 57s. Three of its six cases
+rendered; the other three again exhausted the output budget. These six inputs
+overlap the baseline, so their outputs must not be added as six new independent
+examples or used to estimate a general 16k success rate.
+
+### Integrity checks and their limits
+
+All 249 extracted SVGs across both runs matched the SVG document in their saved
+raw response and parsed as XML. Static inspection found no scripts, embedded
+raster images, external references or event-handler attributes in these SVGs.
+All 306 available original-image copies matched their recorded RGB pixel IDs.
+
+The review used the existing PNG renders. It did not independently rerender the
+SVGs, establish numeric ground truth from the original papers, or reconstruct
+historical hashes absent from the generation records. The saved SVG snapshot
+hashes identify the files inspected here; they do not independently certify the
+original GPU execution or scientific correctness.
