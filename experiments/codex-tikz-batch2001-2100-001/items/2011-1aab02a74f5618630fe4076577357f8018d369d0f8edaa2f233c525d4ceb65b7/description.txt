@@ -1,0 +1,1 @@
+Draw a finite-state directed graph with upper states C, A, B and D, lower complemented states Cbar, Abar, Bbar and Dbar, and two filled sink states on the left. Retain the rectangular/diagonal transition structure and representative input/output labels.

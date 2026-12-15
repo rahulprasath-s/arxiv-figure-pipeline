@@ -1,0 +1,1 @@
+Draw a rooted tree T with root P, children M and N; M branches to G and H, N to I, G to B and C, I to D and E, and B to A. Add dashed horizontal level guides and small tuple annotations beside selected nodes.

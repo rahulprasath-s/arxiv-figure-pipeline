@@ -1,0 +1,41 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=16,xmax=50,ymin=-0.68,ymax=0.08,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={L matrix range(a0)},ylabel={Stress discrepancy(GPa)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(16,-0.68)(50,0.08)};
+\addplot[cBlue,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(16,-0.57) (18,-0.45) (20,-0.07) (22,-0.075) (24,-0.02) (26,0) (28,0.025) (30,0.023) (32,0.025) (34,0.02) (36,0.017) (38,0.013) (40,0.01) (44,0.006) (48,0.003) (50,0.001)};
+\addlegendentry{Si}
+\addplot[teal,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(16,-0.52) (18,-0.65) (20,-0.14) (22,-0.08) (24,-0.025) (26,0.015) (28,0.033) (30,0.031) (32,0.04) (34,0.043) (36,0.039) (38,0.034) (40,0.032) (44,0.024) (48,0.021) (50,0.019)};
+\addlegendentry{Ge}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

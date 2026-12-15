@@ -1,0 +1,1 @@
+Draw two horizontal upper energy levels labeled ket T-up and ket T-down. Below draw two separated lower levels with double-up and double-down labels, linked by opposing curved Bx transition arrows.

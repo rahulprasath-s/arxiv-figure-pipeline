@@ -1,0 +1,38 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=-0.65,xmax=0.75,ymin=-0.9,ymax=0.7,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={[Fe/H]},ylabel={[Y/Mg]},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(-0.65,-0.9)(0.75,0.7)};
+\addplot[violet,thick,forget plot,only marks,mark=*,mark size=1.6pt,error bars/.cd,x dir=both,x explicit,y dir=both,y explicit] coordinates {(-0.4,-0.18) +- (0.12,0.18) (-0.2,-0.08) +- (0.12,0.18) (-0.16,0) +- (0.12,0.18) (-0.13,-0.1) +- (0.12,0.18) (-0.09,-0.06) +- (0.12,0.18) (-0.08,0.15) +- (0.12,0.18) (-0.05,-0.08) +- (0.12,0.18) (-0.02,0.1) +- (0.12,0.18) (0,0.12) +- (0.12,0.18) (0.03,0.04) +- (0.12,0.18) (0.05,0.04) +- (0.12,0.18) (0.09,0.13) +- (0.12,0.18) (0.12,-0.1) +- (0.12,0.18) (0.13,0.01) +- (0.12,0.18) (0.16,-0.05) +- (0.12,0.18) (0.17,0.14) +- (0.12,0.18) (0.2,-0.16) +- (0.12,0.18) (0.24,-0.01) +- (0.12,0.18) (0.25,0.12) +- (0.12,0.18) (0.32,0.08) +- (0.12,0.18)};
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

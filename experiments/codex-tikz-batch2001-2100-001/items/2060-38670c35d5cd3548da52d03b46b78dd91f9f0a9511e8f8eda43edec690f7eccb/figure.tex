@@ -1,0 +1,59 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.4,xmax=10.6,ymin=0,ymax=175,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Final iteration number},ylabel={Trials},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},xtick={1,2,3,4,5,6,7,8,9,10},xticklabels={{1},{2},{3},{4},{5},{6},{7},{8},{9},{10}},x tick label style={font=\scriptsize,rotate=0,anchor=north}]
+\addplot[draw=none,forget plot] coordinates {(0.4,0)(10.6,175)};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:0.655,0) rectangle (axis cs:1.345,161);
+\node[font=\tiny,anchor=south] at (axis cs:1,161){161};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:1.655,0) rectangle (axis cs:2.345,60);
+\node[font=\tiny,anchor=south] at (axis cs:2,60){60};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:2.655,0) rectangle (axis cs:3.345,24);
+\node[font=\tiny,anchor=south] at (axis cs:3,24){24};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:3.655,0) rectangle (axis cs:4.345,12);
+\node[font=\tiny,anchor=south] at (axis cs:4,12){12};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:4.655,0) rectangle (axis cs:5.345,4);
+\node[font=\tiny,anchor=south] at (axis cs:5,4){4};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:5.655,0) rectangle (axis cs:6.345,5);
+\node[font=\tiny,anchor=south] at (axis cs:6,5){5};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:6.655,0) rectangle (axis cs:7.345,2);
+\node[font=\tiny,anchor=south] at (axis cs:7,2){2};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:7.655,0) rectangle (axis cs:8.345,3);
+\node[font=\tiny,anchor=south] at (axis cs:8,3){3};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:8.655,0) rectangle (axis cs:9.345,2);
+\node[font=\tiny,anchor=south] at (axis cs:9,2){2};
+\path[fill=gray!30,draw=black!60,line width=.25pt] (axis cs:9.655,0) rectangle (axis cs:10.345,47);
+\node[font=\tiny,anchor=south] at (axis cs:10,47){47};
+\addlegendimage{area legend,fill=gray!30,draw=black!40}
+\addlegendentry{Total trials}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

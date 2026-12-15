@@ -1,0 +1,1 @@
+Draw three stacked zigzag atomic chains with alternating red A and blue B sites. Mark intra-chain hopping H_AB(k), inter-chain hopping H_AA/BB and lattice distance a. Include x and z axes and an Nz bracket.

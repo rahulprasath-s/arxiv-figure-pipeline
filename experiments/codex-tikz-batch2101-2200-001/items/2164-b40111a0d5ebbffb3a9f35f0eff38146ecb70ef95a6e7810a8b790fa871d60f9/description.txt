@@ -1,0 +1,1 @@
+Draw three horizontal temporal-segmentation strips labeled ASOT, Ours and GT. Use matching red, pink, brown, yellow, gray, blue and cyan action segments with differing boundaries. Title the figure50S(Eval):rgb-06-2.

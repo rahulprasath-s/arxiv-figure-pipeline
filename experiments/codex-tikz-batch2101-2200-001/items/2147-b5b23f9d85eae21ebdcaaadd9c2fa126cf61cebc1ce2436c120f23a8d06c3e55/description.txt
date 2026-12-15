@@ -1,0 +1,1 @@
+Draw a projected effective-potential landscape on RePhi/ImPhi/Veff axes. Stack tilted red elliptical contours descending toward a purple elliptical base, and show green points traveling down the slope. Label f,-f and M^4.

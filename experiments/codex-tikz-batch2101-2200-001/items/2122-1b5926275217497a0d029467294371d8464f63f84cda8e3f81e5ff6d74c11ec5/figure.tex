@@ -1,0 +1,46 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=3e-06,xmax=0.03,ymin=0.005,ymax=0.016,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={SER},ylabel={RMSE(deg)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},xmode=log]
+\addplot[draw=none,forget plot] coordinates {(3e-06,0.005)(0.03,0.016)};
+\addplot[cBlue,thick,mark=*,mark size=1.6pt] coordinates {(3e-06,0.0088) (1e-05,0.0083) (3e-05,0.0079) (0.0001,0.008) (0.0003,0.0077) (0.001,0.00765) (0.003,0.00725) (0.01,0.007) (0.03,0.0066)};
+\addlegendentry{K=2}
+\addplot[orange,thick,mark=*,mark size=1.6pt] coordinates {(3e-06,0.01265) (1e-05,0.0125) (3e-05,0.0118) (0.0001,0.01165) (0.0003,0.0117) (0.001,0.0111) (0.003,0.01015) (0.01,0.00955) (0.03,0.009)};
+\addlegendentry{K=4}
+\addplot[red,thick,mark=*,mark size=1.6pt] coordinates {(3e-06,0.015) (1e-05,0.01465) (3e-05,0.0142) (0.0001,0.0137) (0.0003,0.01255) (0.001,0.0123) (0.003,0.01245) (0.01,0.01165) (0.03,0.0113)};
+\addlegendentry{K=6}
+\draw[gray,dashed] (axis cs:3e-06,0.00625)--(axis cs:0.03,0.00625);
+\addlegendimage{gray,dashed}
+\addlegendentry{radar-only}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,53 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=65,ymin=34,ymax=61,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Number of shots},ylabel={ANLS(\%)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={Finetuned on SP-DocVQA},xtick={0,5,20,50,65},xticklabels={{0},{5},{20},{50},{Full FT}}]
+\addplot[draw=none,forget plot] coordinates {(0,34)(65,61)};
+\addplot[blue!55,thick,mark=*,mark size=1.6pt] coordinates {(0,44.5) (5,44.1) (20,45.4) (50,46.9) (65,48.5)};
+\addlegendentry{Qwen3-VL2B}
+\addplot[blue!65!black,thick,mark=*,mark size=1.6pt] coordinates {(0,50.1) (5,49.9) (20,50.4) (50,51.7) (65,51)};
+\addlegendentry{Qwen3-VL4B}
+\addplot[blue!80!black,thick,mark=*,mark size=1.6pt] coordinates {(0,51.7) (5,52.5) (20,53.7) (50,54.1) (65,57.9)};
+\addlegendentry{Qwen3-VL8B}
+\addplot[red!35,thick,mark=*,mark size=1.6pt] coordinates {(0,35.5) (5,36.6) (20,37.8) (50,38.8) (65,40)};
+\addlegendentry{Qwen3.5 .8B}
+\addplot[red!60,thick,mark=*,mark size=1.6pt] coordinates {(0,46.5) (5,47.9) (20,49.5) (50,49.7) (65,50.8)};
+\addlegendentry{Qwen3.5 2B}
+\addplot[red!80,thick,mark=*,mark size=1.6pt] coordinates {(0,50.7) (5,52.5) (20,52.5) (50,53.7) (65,54)};
+\addlegendentry{Qwen3.5 4B}
+\addplot[red,thick,mark=*,mark size=1.6pt] coordinates {(0,54.5) (5,53.9) (20,56.1) (50,57.4) (65,59.6)};
+\addlegendentry{Qwen3.5 9B}
+\addplot[green!65,thick,mark=*,mark size=1.6pt] coordinates {(0,50.2) (5,50.2) (20,53.3) (50,55.9) (65,59)};
+\addlegendentry{Gemma3 4B}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

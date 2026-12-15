@@ -1,0 +1,68 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[gray,thick] (0,0)--(7,0);
+\node[align=center,] at (-0.8,0) {RT};
+\draw[gray,thick] (0,-2)--(7,-2);
+\node[align=center,] at (-0.8,-2) {50K};
+\draw[gray,thick] (0,-4)--(7,-4);
+\node[align=center,] at (-0.8,-4) {4K};
+\draw[gray,thick] (0,-6)--(7,-6);
+\node[align=center,] at (-0.8,-6) {Still};
+\draw[gray,thick] (0,-8)--(7,-8);
+\node[align=center,] at (-0.8,-8) {MXC};
+\draw[] (1,1.5)--(1,-10);
+\node[align=center,] at (1,2) {Z / XY};
+\path[draw,fill=yellow!20,] (0.8,-0.5) rectangle ++(0.4,0.7);
+\path[draw,fill=yellow!20,] (0.8,-2.5) rectangle ++(0.4,0.7);
+\path[draw,fill=blue!20,] (0.8,-4.5) rectangle ++(0.4,0.7);
+\path[draw,fill=violet!30,] (0.8,-6.5) rectangle ++(0.4,0.7);
+\path[draw,fill=teal!50,] (0.8,-8.5) rectangle ++(0.4,0.7);
+\draw[] (3,1.5)--(3,-10);
+\node[align=center,] at (3,2) {In};
+\path[draw,fill=yellow!20,] (2.8,-0.5) rectangle ++(0.4,0.7);
+\path[draw,fill=yellow!20,] (2.8,-2.5) rectangle ++(0.4,0.7);
+\path[draw,fill=blue!20,] (2.8,-4.5) rectangle ++(0.4,0.7);
+\path[draw,fill=violet!30,] (2.8,-6.5) rectangle ++(0.4,0.7);
+\path[draw,fill=teal!50,] (2.8,-8.5) rectangle ++(0.4,0.7);
+\draw[] (5,1.5)--(5,-10);
+\node[align=center,] at (5,2) {Out};
+\path[draw,fill=yellow!20,] (4.8,-0.5) rectangle ++(0.4,0.7);
+\path[draw,fill=yellow!20,] (4.8,-2.5) rectangle ++(0.4,0.7);
+\path[draw,fill=blue!20,] (4.8,-4.5) rectangle ++(0.4,0.7);
+\path[draw,fill=violet!30,] (4.8,-6.5) rectangle ++(0.4,0.7);
+\path[draw,fill=teal!50,] (4.8,-8.5) rectangle ++(0.4,0.7);
+\node[draw, rectangle,fill=white,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (proc) at (3,-11) {Processor};
+\draw[] (1,-10)--(1,-11)--(1.5,-11);
+\draw[] (5,-10)--(5,-11)--(4.5,-11);
+
+\end{tikzpicture}
+\end{document}

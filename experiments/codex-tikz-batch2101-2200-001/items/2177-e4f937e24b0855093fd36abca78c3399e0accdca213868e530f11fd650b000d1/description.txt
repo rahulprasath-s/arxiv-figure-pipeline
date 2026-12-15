@@ -1,0 +1,1 @@
+Draw a contour-landscape optimization cartoon inside a rounded square. At a green current point show a black gradient step, a red perturbed step, a dashed cyan approximate gradient and a gray projection error leading to an orange correction arrow. Label the vectors using eta, nabla L and epsilon.

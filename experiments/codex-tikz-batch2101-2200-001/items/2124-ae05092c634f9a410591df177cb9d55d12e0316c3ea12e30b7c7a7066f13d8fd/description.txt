@@ -1,0 +1,1 @@
+Draw a schematic top view of the annotated RFSoC development board. Show a green PCB with RFSoC, DDR4 memory, M.2 slot, top power/clock and network connectors, bottom DAC/ADC connectors and expansion I/O. Label the major components visible in the source.

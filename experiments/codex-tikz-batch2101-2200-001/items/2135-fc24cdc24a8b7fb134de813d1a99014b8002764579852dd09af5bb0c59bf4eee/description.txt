@@ -1,0 +1,1 @@
+Draw five colored boundary-return trajectories in a cyan strip between r=0 and r=infinity. Each curve starts at a common point on the right boundary and returns at a different vertical height. Label time separations delta-tau, delta-tau+beta, delta-tau+2beta, beta-delta-tau and2beta-delta-tau.

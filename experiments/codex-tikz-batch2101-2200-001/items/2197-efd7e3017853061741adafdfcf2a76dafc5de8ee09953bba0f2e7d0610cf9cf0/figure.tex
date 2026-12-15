@@ -1,0 +1,52 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=white,minimum width=6cm,minimum height=1.3cm,text width=5.85cm,align=center,inner sep=3pt,rounded corners] (tray) at (2,3) {};
+\path[draw,fill=green!25,] (0.3,2.7) rectangle ++(0.6,0.5);
+\path[draw,fill=blue!20,] (1.1,2.7) rectangle ++(0.6,0.5);
+\path[draw,fill=violet!25,] (1.9000000000000001,2.7) rectangle ++(0.6,0.5);
+\path[draw,fill=gray!20,] (2.7,2.7) rectangle ++(0.6,0.5);
+\path[draw,fill=gray!30,] (3.5,2.7) rectangle ++(0.6,0.5);
+\node[draw, rectangle,fill=blue!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p0) at (0,1.0) {1};
+\node[draw, rectangle,fill=green!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p1) at (1,1.0) {2};
+\node[draw, rectangle,fill=pink!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p2) at (2,1.0) {3};
+\node[draw, rectangle,fill=blue!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p3) at (3,1.0) {4};
+\node[draw, rectangle,fill=green!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p4) at (0,0.19999999999999996) {5};
+\node[draw, rectangle,fill=pink!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p5) at (1,0.19999999999999996) {6};
+\node[draw, rectangle,fill=blue!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p6) at (2,0.19999999999999996) {7};
+\node[draw, rectangle,fill=green!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p7) at (3,0.19999999999999996) {8};
+\node[draw, rectangle,fill=pink!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p8) at (0,-0.6000000000000001) {9};
+\node[draw, rectangle,fill=blue!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p9) at (1,-0.6000000000000001) {10};
+\node[draw, rectangle,fill=green!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p10) at (2,-0.6000000000000001) {11};
+\node[draw, rectangle,fill=pink!20,minimum width=0.7cm,minimum height=0.6cm,text width=0.5499999999999999cm,align=center,inner sep=3pt,] (p11) at (3,-0.6000000000000001) {12};
+\node[font=\bfseries]at(2,4.2){Assortment};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,67 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=370,ymin=0.4,ymax=4.6,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Failed co-evolved pytest outcomes},ylabel={},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},ytick={1,2,3,4},yticklabels={{GPT-5.5},{Claude Opus4.7},{Gemini3.5 Flash},{DeepSeekV4 Pro}},y dir=reverse,y tick label style={font=\scriptsize,align=right}]
+\addplot[draw=none,forget plot] coordinates {(0,0.4)(370,4.6)};
+\path[fill=teal!55,draw=black!60,line width=.25pt] (axis cs:0,0.655) rectangle (axis cs:17,1.345);
+\path[fill=teal!55,draw=black!60,line width=.25pt] (axis cs:0,1.655) rectangle (axis cs:33,2.345);
+\path[fill=teal!55,draw=black!60,line width=.25pt] (axis cs:0,2.655) rectangle (axis cs:49,3.345);
+\path[fill=teal!55,draw=black!60,line width=.25pt] (axis cs:0,3.655) rectangle (axis cs:79,4.345);
+\addlegendimage{area legend,fill=teal!55,draw=black!40}
+\addlegendentry{Authorization}
+\path[fill=blue!40,draw=black!60,line width=.25pt] (axis cs:17,0.655) rectangle (axis cs:40,1.345);
+\path[fill=blue!40,draw=black!60,line width=.25pt] (axis cs:33,1.655) rectangle (axis cs:71,2.345);
+\path[fill=blue!40,draw=black!60,line width=.25pt] (axis cs:49,2.655) rectangle (axis cs:114,3.345);
+\path[fill=blue!40,draw=black!60,line width=.25pt] (axis cs:79,3.655) rectangle (axis cs:170,4.345);
+\addlegendimage{area legend,fill=blue!40,draw=black!40}
+\addlegendentry{Validation}
+\path[fill=teal!35,draw=black!60,line width=.25pt] (axis cs:40,0.655) rectangle (axis cs:60,1.345);
+\path[fill=teal!35,draw=black!60,line width=.25pt] (axis cs:71,1.655) rectangle (axis cs:103,2.345);
+\path[fill=teal!35,draw=black!60,line width=.25pt] (axis cs:114,2.655) rectangle (axis cs:158,3.345);
+\path[fill=teal!35,draw=black!60,line width=.25pt] (axis cs:170,3.655) rectangle (axis cs:244,4.345);
+\addlegendimage{area legend,fill=teal!35,draw=black!40}
+\addlegendentry{State}
+\path[fill=blue!50,draw=black!60,line width=.25pt] (axis cs:60,0.655) rectangle (axis cs:78,1.345);
+\path[fill=blue!50,draw=black!60,line width=.25pt] (axis cs:103,1.655) rectangle (axis cs:128,2.345);
+\path[fill=blue!50,draw=black!60,line width=.25pt] (axis cs:158,2.655) rectangle (axis cs:199,3.345);
+\path[fill=blue!50,draw=black!60,line width=.25pt] (axis cs:244,3.655) rectangle (axis cs:301,4.345);
+\addlegendimage{area legend,fill=blue!50,draw=black!40}
+\addlegendentry{Side effects}
+\path[fill=yellow!65,draw=black!60,line width=.25pt] (axis cs:78,0.655) rectangle (axis cs:84,1.345);
+\path[fill=yellow!65,draw=black!60,line width=.25pt] (axis cs:128,1.655) rectangle (axis cs:148,2.345);
+\path[fill=yellow!65,draw=black!60,line width=.25pt] (axis cs:199,2.655) rectangle (axis cs:225,3.345);
+\path[fill=yellow!65,draw=black!60,line width=.25pt] (axis cs:301,3.655) rectangle (axis cs:332,4.345);
+\addlegendimage{area legend,fill=yellow!65,draw=black!40}
+\addlegendentry{Workflow}
+\node[font=\tiny]at(axis cs:8.5,1){17};\node[font=\tiny]at(axis cs:16.5,2){33};\node[font=\tiny]at(axis cs:24.5,3){49};\node[font=\tiny]at(axis cs:39.5,4){79};\node[font=\tiny]at(axis cs:28.5,1){23};\node[font=\tiny]at(axis cs:52.0,2){38};\node[font=\tiny]at(axis cs:81.5,3){65};\node[font=\tiny]at(axis cs:124.5,4){91};\node[font=\tiny]at(axis cs:50.0,1){20};\node[font=\tiny]at(axis cs:87.0,2){32};\node[font=\tiny]at(axis cs:136.0,3){44};\node[font=\tiny]at(axis cs:207.0,4){74};\node[font=\tiny]at(axis cs:69.0,1){18};\node[font=\tiny]at(axis cs:115.5,2){25};\node[font=\tiny]at(axis cs:178.5,3){41};\node[font=\tiny]at(axis cs:272.5,4){57};\node[font=\tiny]at(axis cs:81.0,1){6};\node[font=\tiny]at(axis cs:138.0,2){20};\node[font=\tiny]at(axis cs:212.0,3){26};\node[font=\tiny]at(axis cs:316.5,4){31};
+\end{axis}
+\end{tikzpicture}
+\end{document}

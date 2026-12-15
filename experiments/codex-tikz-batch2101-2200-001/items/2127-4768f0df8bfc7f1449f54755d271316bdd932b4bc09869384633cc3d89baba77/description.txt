@@ -1,0 +1,1 @@
+Draw a5-by-5 bidding table. The upper-right triangular region is gray and crossed out. Retain V_-i(a,b) labels in the feasible lower-left cells and some shaded boundary cells. Label peers bidding exactly p vertically and more than p horizontally, with S(5)>S(4)=S(3)>S(2)>S(1) above.

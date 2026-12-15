@@ -1,0 +1,52 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\path[draw,fill=white,] (0,0) rectangle ++(9,6);
+\draw[<->] (0,6.6)--(9,6.6);
+\node[align=center,] at (4.5,7) {0.6m};
+\draw[<->] (9.6,0)--(9.6,6);
+\node[align=center,] at (10.2,3) {0.4m};
+\node[align=center,] at (4.5,5.5) {Far field};
+\node[align=center,] at (7.5,3) {Far field};
+\node[align=center,] at (0.5,4.5) {wall};
+\path[draw,fill=white,] (-1,2.7) rectangle ++(1.8,0.6);
+\draw[->] (-.8,3)--(.7,3);
+\node[align=center,] at (-1.1,3.8) {$\rho_l,p_l,u_l$};
+\node[align=center,] at (-1.8,2.5) {0.04m};
+\node[align=center,] at (-0.7,1.9) {0.1m};
+\node[align=center,] at (7,0.6) {$\rho_v,p_v$};
+\draw[->] (0,0)--(2,0);
+\node[align=center,] at (2.2,0) {x};
+\draw[->] (0,0)--(0,1.5);
+\node[align=center,] at (-0.3,1.6) {y};
+
+\end{tikzpicture}
+\end{document}

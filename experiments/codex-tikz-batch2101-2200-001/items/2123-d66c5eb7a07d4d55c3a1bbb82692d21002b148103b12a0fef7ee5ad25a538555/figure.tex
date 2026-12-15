@@ -1,0 +1,55 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,font=\bfseries] at (9.0,8) {Multimodal diffusion policy};
+\node[draw, rectangle,fill=blue!8,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n0) at (0,6) {Wrist RGB(D405)};
+\node[draw, rectangle,fill=green!10,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n1) at (0,3) {Scene RGB(D435i)};
+\node[draw, rectangle,fill=orange!12,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n2) at (0,0) {Scene point cloud};
+\node[draw, rectangle,fill=violet!10,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n3) at (0,-3) {Joint position + wrist wrench};
+\node[draw, rectangle,fill=blue!8,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n4) at (4,6) {R3M ResNet18(wrist)};
+\node[draw, rectangle,fill=green!10,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n5) at (4,3) {R3M ResNet18(scene)};
+\node[draw, rectangle,fill=orange!12,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n6) at (4,0) {Multi-stage PointNet};
+\node[draw, rectangle,fill=violet!10,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n7) at (4,-3) {State};
+\node[draw, rectangle,fill=blue!8,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n8) at (9,2) {Diffusion policy U-Net83M};
+\node[draw, rectangle,fill=green!10,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n9) at (14,2) {Action chunk15steps};
+\node[draw, rectangle,fill=orange!12,minimum width=3.2cm,minimum height=1.4cm,text width=3.0500000000000003cm,align=center,inner sep=3pt,rounded corners] (n10) at (18,2) {Joint actions to controller};
+\draw[->,] (n0) -- (n4);
+\draw[->,] (n1) -- (n5);
+\draw[->,] (n2) -- (n6);
+\draw[->,] (n3) -- (n7);
+\draw[->,] (n4) -- (n8);
+\draw[->,] (n5) -- (n8);
+\draw[->,] (n6) -- (n8);
+\draw[->,] (n7) -- (n8);
+\draw[->,] (n8) -- (n9);
+\draw[->,] (n9) -- (n10);
+\end{tikzpicture}
+\end{document}

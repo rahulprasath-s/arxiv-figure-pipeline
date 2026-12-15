@@ -1,0 +1,1 @@
+Violin chart. Relative error is plotted for categories IRS-UQ, PI-IRS-UQ lambda=.1, PI-IRS-UQ lambda=.001, ECLIRS-UQ. Approximate centers [0.069, 0.033, 0.028, 0.044], ranges [(0.062, 0.086), (0.029, 0.052), (0.023, 0.051), (0.039, 0.065)]. Violin density contours are smooth visual surrogates, not fitted original samples. Centers and extents are visually estimated.

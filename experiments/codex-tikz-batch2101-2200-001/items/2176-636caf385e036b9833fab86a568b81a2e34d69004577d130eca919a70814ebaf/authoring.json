@@ -1,0 +1,13 @@
+{
+  "sample_number": 2176,
+  "image_id": "636caf385e036b9833fab86a568b81a2e34d69004577d130eca919a70814ebaf",
+  "source_image_sha256": "d298b810ca2086912454931394a07c700124f9963786a851f29bd827b448dbb4",
+  "authoring_method": "structured_tikz",
+  "construction_method": "authored_native_tikz_diagram",
+  "semantic_cleanup_required": true,
+  "data_provenance": "visible_labels_connectivity_and_visual_geometry",
+  "training_pair_accepted": true,
+  "review_candidate_number": 76,
+  "chart_type": "diagram",
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}

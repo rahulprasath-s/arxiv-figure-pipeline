@@ -1,0 +1,49 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=gray!10,minimum width=13cm,minimum height=1.3cm,text width=12.85cm,align=center,inner sep=3pt,] (q) at (5,9) {Aircraft question: first2007 Singapore to Olympic host-city flight?};
+\node[draw, rectangle,fill=blue!10,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (sy) at (3,6) {Sydney};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (og) at (7,6) {2000 Olympic Games};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (air) at (2,3) {Airbus A380};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (bo) at (7,3) {Boeing747};
+\node[draw, rectangle,fill=blue!10,minimum width=3cm,minimum height=1cm,text width=2.85cm,align=center,inner sep=3pt,] (sg) at (5,1) {Singapore};
+\draw[fill=blue!10,draw=blue!50] (2,-3)ellipse(4 and 2);
+\draw[fill=green!10,draw=green!50!black] (7,-3)ellipse(4 and 2);
+\node[align=center,] at (0,-3) {2000 Olympic Games};
+\node[align=center,] at (4.5,-3) {Sydney};
+\node[align=center,] at (8,-3) {Airbus A380 /2007 /Singapore};
+\draw[->,] (sy) -- (og);
+\draw[->,] (air) -- (sy);
+\draw[->,] (bo) -- (sy);
+\draw[->,] (air) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {2007} (sg);
+\draw[->,] (bo) -- (sg);
+\end{tikzpicture}
+\end{document}

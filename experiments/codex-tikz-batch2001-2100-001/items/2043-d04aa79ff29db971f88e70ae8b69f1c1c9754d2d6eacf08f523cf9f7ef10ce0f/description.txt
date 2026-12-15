@@ -1,0 +1,1 @@
+Draw four localized blue wavepacket sites at the corners of a plane, purple upward spin arrows and green circulating current arrows. At the right list proportionality relations for I, Jx, Jy and Jz in terms of beta, with beta marked free in a degenerate manifold.

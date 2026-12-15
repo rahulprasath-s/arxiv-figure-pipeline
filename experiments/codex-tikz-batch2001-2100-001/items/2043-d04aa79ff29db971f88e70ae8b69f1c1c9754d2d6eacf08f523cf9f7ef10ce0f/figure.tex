@@ -1,0 +1,52 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[fill=blue!25] (0,3)ellipse(.8 and .45);
+\draw[violet,->,very thick] (0,3)--(0,5);
+\node[align=center,] at (0,5.5) {1};
+\draw[fill=blue!25] (4,3)ellipse(.8 and .45);
+\draw[violet,->,very thick] (4,3)--(4,5);
+\node[align=center,] at (4,5.5) {2};
+\draw[fill=blue!25] (4,-1)ellipse(.8 and .45);
+\draw[violet,->,very thick] (4,-1)--(4,1);
+\node[align=center,] at (4,1.5) {3};
+\draw[fill=blue!25] (0,-1)ellipse(.8 and .45);
+\draw[violet,->,very thick] (0,-1)--(0,1);
+\node[align=center,] at (0,1.5) {4};
+\draw[gray] (0,3)--(4,3)--(4,-1)--(0,-1)--cycle;
+\node[align=center,] at (8,2) {$I\propto JS_z\sin\beta$};
+\node[align=center,] at (8,1) {$J^x\propto\eta\delta JS_z\sin\beta$};
+\node[align=center,] at (8,0) {$J^y\propto-\delta JS_z\cos\beta$};
+\node[align=center,] at (8,-1) {$J^z\propto J\sin\beta$};
+\node[align=center,] at (8,-2) {$\beta$: free (degenerate manifold)};
+
+\end{tikzpicture}
+\end{document}

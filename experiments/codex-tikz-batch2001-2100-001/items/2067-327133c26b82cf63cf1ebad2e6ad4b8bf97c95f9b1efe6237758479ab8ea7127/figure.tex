@@ -1,0 +1,47 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[align=center,font=\bfseries] at (2,5) {Classical};
+\node[align=center,font=\bfseries] at (9,5) {Quantum};
+\node[align=center,] at (-2,3) {Basis};
+\node[align=center,] at (2,3) {$(\mathbb R^n)^k=\mathrm{Span}\{|\vec i\rangle\}$};
+\node[align=center,] at (9,3) {$\mathcal B=\mathrm{Span}\{P_{\vec\sigma}\}$};
+\node[align=center,] at (-2,1) {Action};
+\node[align=center,] at (2,1) {$[\sigma\cdot T]_{i_1,\ldots,i_k}=T_{\sigma^{-1}(i_1),\ldots}$};
+\node[align=center,] at (9,1) {$\sigma:|P_{\vec\sigma}\rangle\mapsto\bigotimes_jP_{\sigma^{-1}(j)}$};
+\node[align=center,] at (-2,-1) {Example};
+\node[align=center,] at (2,-1) {n=4; swap1 and3};
+\node[align=center,] at (2,-3) {k=1 scalar; k=2 vector; k=3 matrix};
+\node[align=center,] at (9,-2) {XYYZ};
+\draw[red,->] (8.4,-2.5)to[bend right](9.8,-2.5);
+
+\end{tikzpicture}
+\end{document}

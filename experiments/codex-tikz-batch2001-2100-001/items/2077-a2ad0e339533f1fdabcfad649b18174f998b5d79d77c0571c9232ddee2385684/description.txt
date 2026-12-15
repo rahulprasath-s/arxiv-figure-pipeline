@@ -1,0 +1,1 @@
+Draw inverse-square spreading from a light source. Three curved orange wavefront patches at radii r,2r,3r increase in area and are labeled strengths n,n/4,n/9. Draw diverging orange rays and strength/distance labels.

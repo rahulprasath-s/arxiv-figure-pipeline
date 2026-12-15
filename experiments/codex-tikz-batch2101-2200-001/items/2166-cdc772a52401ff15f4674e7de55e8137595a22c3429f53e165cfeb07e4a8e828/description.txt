@@ -1,0 +1,1 @@
+Draw a galactic jet/environment schematic. A black-hole dot at left launches a blue jet through a widening gray cone. Divide the cone by dotted vertical scale boundaries from parsecs to megaparsecs and CNR, ISM and ICM regions. Add red warm clouds, blue cold clouds and labels for gas phases.

@@ -1,0 +1,1 @@
+Draw two symmetric robotic fixtures attached to a horizontal green pipe. Each fixture has a tan bracket and magenta roller below. Add outward maroon b arrows labeled Proximal and Distal and a central upward blue n arrow.

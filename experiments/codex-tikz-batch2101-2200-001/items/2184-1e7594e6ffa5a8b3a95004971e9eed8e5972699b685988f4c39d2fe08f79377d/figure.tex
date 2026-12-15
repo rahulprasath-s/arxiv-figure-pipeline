@@ -1,0 +1,62 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=1,xmax=5,ymin=0.72,ymax=0.94,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Training time(hours)},ylabel={Fault detection accuracy},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(1,0.72)(5,0.94)};
+\addplot[draw=none,forget plot,name path=up84x0] coordinates {(1,0.865) (2,0.875) (3,0.885) (4,0.895) (5,0.885)};
+\addplot[draw=none,forget plot,name path=dn84x0] coordinates {(1,0.835) (2,0.845) (3,0.855) (4,0.865) (5,0.855)};
+\addplot[fill=cBlue,fill opacity=0.12,draw=none,forget plot] fill between[of=up84x0 and dn84x0];
+\addplot[cBlue,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.85) (2,0.86) (3,0.87) (4,0.88) (5,0.87)};
+\addlegendentry{Deformable DETR-FD}
+\addplot[draw=none,forget plot,name path=up84x1] coordinates {(1,0.815) (2,0.825) (3,0.835) (4,0.845) (5,0.835)};
+\addplot[draw=none,forget plot,name path=dn84x1] coordinates {(1,0.785) (2,0.795) (3,0.805) (4,0.815) (5,0.805)};
+\addplot[fill=cOrange,fill opacity=0.12,draw=none,forget plot] fill between[of=up84x1 and dn84x1];
+\addplot[cOrange,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.8) (2,0.81) (3,0.82) (4,0.83) (5,0.82)};
+\addlegendentry{GCN-FR}
+\addplot[draw=none,forget plot,name path=up84x2] coordinates {(1,0.825) (2,0.845) (3,0.855) (4,0.865) (5,0.855)};
+\addplot[draw=none,forget plot,name path=dn84x2] coordinates {(1,0.795) (2,0.815) (3,0.825) (4,0.835) (5,0.825)};
+\addplot[fill=cGreen,fill opacity=0.12,draw=none,forget plot] fill between[of=up84x2 and dn84x2];
+\addplot[cGreen,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.81) (2,0.83) (3,0.84) (4,0.85) (5,0.84)};
+\addlegendentry{TL-FD/FR}
+\addplot[draw=none,forget plot,name path=up84x3] coordinates {(1,0.765) (2,0.785) (3,0.795) (4,0.805) (5,0.805)};
+\addplot[draw=none,forget plot,name path=dn84x3] coordinates {(1,0.735) (2,0.755) (3,0.765) (4,0.775) (5,0.775)};
+\addplot[fill=cRed,fill opacity=0.12,draw=none,forget plot] fill between[of=up84x3 and dn84x3];
+\addplot[cRed,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.75) (2,0.77) (3,0.78) (4,0.79) (5,0.79)};
+\addlegendentry{SSL-AD}
+\addplot[draw=none,forget plot,name path=up84x4] coordinates {(1,0.905) (2,0.915) (3,0.925) (4,0.935) (5,0.925)};
+\addplot[draw=none,forget plot,name path=dn84x4] coordinates {(1,0.875) (2,0.885) (3,0.895) (4,0.905) (5,0.895)};
+\addplot[fill=cPurple,fill opacity=0.12,draw=none,forget plot] fill between[of=up84x4 and dn84x4];
+\addplot[cPurple,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.89) (2,0.9) (3,0.91) (4,0.92) (5,0.91)};
+\addlegendentry{Ours-IFSHM}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

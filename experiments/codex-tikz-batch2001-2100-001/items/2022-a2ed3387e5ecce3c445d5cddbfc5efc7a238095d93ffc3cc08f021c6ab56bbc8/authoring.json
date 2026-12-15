@@ -1,0 +1,13 @@
+{
+  "sample_number": 2022,
+  "image_id": "a2ed3387e5ecce3c445d5cddbfc5efc7a238095d93ffc3cc08f021c6ab56bbc8",
+  "source_image_sha256": "0c8dbf68d399d7bba02b9f645df8b378dc2a0d2eb4274d98d6b0dacce137f963",
+  "authoring_method": "structured_tikz",
+  "construction_method": "authored_pgfplots_chart",
+  "semantic_cleanup_required": true,
+  "data_provenance": "analytic_visual_surrogate_and_visual_estimates",
+  "training_pair_accepted": true,
+  "review_candidate_number": 22,
+  "chart_type": "line",
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}

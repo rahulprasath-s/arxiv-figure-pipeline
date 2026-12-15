@@ -1,0 +1,74 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[fill=gray!25] (0,0)--(12,5)--(12,-5)--cycle;
+\draw[->] (-1,0)--(12.5,0);
+\node[align=center,] at (-0.5,-0.7) {BH};
+\node[draw, circle,fill=black,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (bh) at (0,0) {};
+\draw[fill=blue!35,draw=none] (0,0)--(5,1.3)--(5,-1.3)--cycle;
+\draw[dotted] (2.0,-5)--(2.0,5);
+\node[align=center,] at (2.0,-5.5) {1pc};
+\draw[fill=red!70] (2.0,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (2.0,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (2.0,0.0)ellipse(.35 and .15);
+\draw[dotted] (3.7,-5)--(3.7,5);
+\node[align=center,] at (3.7,-5.5) {10pc};
+\draw[fill=red!70] (3.7,-0.5)ellipse(.35 and .15);
+\draw[fill=blue!65] (3.7,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (3.7,0.5)ellipse(.35 and .15);
+\draw[dotted] (5.4,-5)--(5.4,5);
+\node[align=center,] at (5.4,-5.5) {100pc};
+\draw[fill=red!70] (5.4,-1.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (5.4,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (5.4,1.0)ellipse(.35 and .15);
+\draw[dotted] (7.1,-5)--(7.1,5);
+\node[align=center,] at (7.1,-5.5) {1kpc};
+\draw[fill=red!70] (7.1,-1.5)ellipse(.35 and .15);
+\draw[fill=blue!65] (7.1,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (7.1,1.5)ellipse(.35 and .15);
+\draw[dotted] (8.8,-5)--(8.8,5);
+\node[align=center,] at (8.8,-5.5) {10kpc};
+\draw[fill=red!70] (8.8,-2.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (8.8,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (8.8,2.0)ellipse(.35 and .15);
+\draw[dotted] (10.5,-5)--(10.5,5);
+\node[align=center,] at (10.5,-5.5) {100kpc};
+\draw[fill=red!70] (10.5,-2.5)ellipse(.35 and .15);
+\draw[fill=blue!65] (10.5,0.0)ellipse(.35 and .15);
+\draw[fill=blue!65] (10.5,2.5)ellipse(.35 and .15);
+\node[align=center,] at (2,5.5) {CNR};
+\node[align=center,] at (6,5.5) {ISM};
+\node[align=center,] at (10,5.5) {ICM};
+\node[align=center,rotate=90] at (-1,3) {Dense environment};
+\node[align=center,] at (6,-6.5) {Warm clouds / cold clouds / dust / stars};
+
+\end{tikzpicture}
+\end{document}

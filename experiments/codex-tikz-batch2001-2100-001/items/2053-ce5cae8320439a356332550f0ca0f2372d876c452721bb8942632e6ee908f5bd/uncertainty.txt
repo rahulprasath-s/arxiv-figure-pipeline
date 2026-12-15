@@ -1,0 +1,1 @@
+Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. The 21 risk leaves are grouped and summarized; text describes categories from the source rather than instructions or demonstrated attacks.

@@ -1,0 +1,36 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\begin{axis}[width=13cm,height=8cm,xmin=0.03,xmax=1,ymin=1e-05,ymax=0.1,xlabel={$\theta_{sa}$},ylabel={$\Delta m^2_{54}$ (eV$^2$)},tick label style={font=\scriptsize},xmode=log,ymode=log]
+\path[fill=green!25](axis cs:.074,1e-5)rectangle(axis cs:.095,.1);\path[fill=yellow!20](axis cs:.095,1e-5)rectangle(axis cs:.115,.1);\path[fill=red!30](axis cs:.115,1e-5)rectangle(axis cs:1,.1);\node at(axis cs:.083,.001){$1\sigma$};\node at(axis cs:.105,.001){$2\sigma$};\node at(axis cs:.14,.001){$3\sigma$};\node at(axis cs:.055,2e-5){NOvA--T2K};
+\end{axis}
+\end{tikzpicture}
+\end{document}

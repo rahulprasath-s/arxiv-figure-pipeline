@@ -1,0 +1,54 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=orange!12,minimum width=12cm,minimum height=8cm,text width=11.85cm,align=center,inner sep=3pt,rounded corners=25pt] (card) at (5,4) {Explanation\\LogP: solubility in fats versus water\\Input molecular structure\\1. Analyze original structure\\2. Identify polar groups\\3. Identify lipophilic groups\\4. Optimization strategy\\5. Verify optimization\\Output structure};
+\draw[thick] (1.8660254037844388,-1.5)--(1.0,-1.0)--(0.1339745962155613,-1.5)--(0.1339745962155614,-2.5)--(0.9999999999999998,-3.0)--(1.8660254037844384,-2.5000000000000004)--cycle;
+\draw[thin] (1.7101408311032398,-1.59)--(1.0,-1.1800000000000002);
+\draw[thin] (0.28985916889676033,-1.59)--(0.28985916889676044,-2.41);
+\draw[thin] (0.9999999999999998,-2.82)--(1.7101408311032396,-2.41);
+\draw[thick] (4.866025403784438,-1.5)--(4.0,-1.0)--(3.133974596215561,-1.5)--(3.1339745962155616,-2.5)--(4.0,-3.0)--(4.866025403784438,-2.5000000000000004)--cycle;
+\draw[thin] (4.71014083110324,-1.59)--(4.0,-1.1800000000000002);
+\draw[thin] (3.2898591688967604,-1.59)--(3.2898591688967604,-2.41);
+\draw[thin] (4.0,-2.82)--(4.71014083110324,-2.41);
+\draw[thick] (8.86602540378444,-1.5)--(8.0,-1.0)--(7.133974596215562,-1.5)--(7.133974596215562,-2.5)--(8.0,-3.0)--(8.866025403784437,-2.5000000000000004)--cycle;
+\draw[thin] (8.71014083110324,-1.59)--(8.0,-1.1800000000000002);
+\draw[thin] (7.28985916889676,-1.59)--(7.28985916889676,-2.41);
+\draw[thin] (8.0,-2.82)--(8.710140831103239,-2.41);
+\draw[thick] (11.86602540378444,-1.5)--(11.0,-1.0)--(10.13397459621556,-1.5)--(10.13397459621556,-2.5)--(11.0,-3.0)--(11.866025403784437,-2.5000000000000004)--cycle;
+\draw[thin] (11.71014083110324,-1.59)--(11.0,-1.1800000000000002);
+\draw[thin] (10.28985916889676,-1.59)--(10.28985916889676,-2.41);
+\draw[thin] (11.0,-2.82)--(11.710140831103239,-2.41);
+\draw[] (2,-2)--(3,-2);
+\draw[] (9,-2)--(10,-2);
+\draw[orange,->,line width=5pt] (5,-2)--(7,-2);
+
+\end{tikzpicture}
+\end{document}

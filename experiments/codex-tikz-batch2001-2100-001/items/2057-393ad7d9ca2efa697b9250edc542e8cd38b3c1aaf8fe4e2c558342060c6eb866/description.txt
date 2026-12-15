@@ -1,0 +1,1 @@
+Draw a dotted Bloch-circle cross section with vertical and horizontal axes. Label ket0 at the top, ket1 at the bottom and ket+ at the right. Place paired blue, green and orange small markers near the north, east and south portions of the circle.

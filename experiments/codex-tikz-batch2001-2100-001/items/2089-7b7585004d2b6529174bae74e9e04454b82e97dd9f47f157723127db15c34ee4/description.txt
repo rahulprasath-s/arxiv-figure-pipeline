@@ -1,0 +1,1 @@
+Draw two CPU/offload timing rows. Top: synchronous recv, pre, long hatched accelerator-busy CPU-idle region, post and send. Bottom: A recv/pre, long hatched parked offload, A post; below the parked region show CPU work B,C,B. Add a rightward time arrow.

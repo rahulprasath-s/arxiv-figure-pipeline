@@ -1,0 +1,57 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.2,xmax=1,ymin=0,ymax=180,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={q},ylabel={Number of galaxies},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0.2,0)(1,180)};
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.202,0) rectangle (axis cs:0.248,1);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.252,0) rectangle (axis cs:0.298,4);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.302,0) rectangle (axis cs:0.348,13);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.352,0) rectangle (axis cs:0.398,7);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.402,0) rectangle (axis cs:0.448,22);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.452,0) rectangle (axis cs:0.498,32);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.502,0) rectangle (axis cs:0.548,74);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.552,0) rectangle (axis cs:0.598,94);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.602,0) rectangle (axis cs:0.648,117);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.652,0) rectangle (axis cs:0.698,134);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.702,0) rectangle (axis cs:0.748,121);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.752,0) rectangle (axis cs:0.798,138);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.802,0) rectangle (axis cs:0.848,101);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.852,0) rectangle (axis cs:0.898,100);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.902,0) rectangle (axis cs:0.948,96);
+\path[fill=cBlue,draw=black!60,line width=.25pt] (axis cs:0.952,0) rectangle (axis cs:0.998,63);
+\draw[black,dashed] (axis cs:0.73,0)--(axis cs:0.73,180);
+\addlegendimage{black,dashed}
+\addlegendentry{Flat | Round}
+\draw[black,dashed] (axis cs:0.78,0)--(axis cs:0.78,180);
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

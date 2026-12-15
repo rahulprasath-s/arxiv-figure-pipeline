@@ -1,0 +1,1 @@
+Draw an autoregressive draft-model training diagram. Arrange seven green CE-loss cells above target tokens T0–T6 and output tokens. Mark two mismatches red. Below, show an AR draft model and teacher-forced input row starting with an anchor followed by T0–T5.

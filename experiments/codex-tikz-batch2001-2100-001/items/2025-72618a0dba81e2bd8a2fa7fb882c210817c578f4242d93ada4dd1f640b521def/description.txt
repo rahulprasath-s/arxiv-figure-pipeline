@@ -1,0 +1,1 @@
+Draw logarithmic exclusion-region bands for NOvA–T2K. Plot theta_sa from about 0.03 to 1 against delta m54 squared from 1e-5 to 1e-1 eV squared. Use green, pale yellow and red vertical regions beginning near 0.074, 0.095 and 0.115, labeled 1sigma, 2sigma and 3sigma. Region boundaries are approximate visual values; oscillation fits are not recomputed.

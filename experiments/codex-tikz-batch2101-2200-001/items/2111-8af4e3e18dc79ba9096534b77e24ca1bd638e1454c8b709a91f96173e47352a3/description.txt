@@ -1,0 +1,1 @@
+Draw included LL-pair time windows on a square plot with both axes in days from7to10.6. Use fine hatched rectangles spanning first/second SFT windows around(7.05to8,8to9),(8to9,9.05to9.7),(9.05to9.7,10to10.35). Window endpoints visually estimated; no signal-pair selection is recomputed.

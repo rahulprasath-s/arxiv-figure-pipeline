@@ -1,0 +1,44 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.1,xmax=2,ymin=-3.6,ymax=-1.5,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={1/T},ylabel={$\ln\kappa$},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={theta=46deg}]
+\addplot[draw=none,forget plot] coordinates {(0.1,-3.6)(2,-1.5)};
+\addplot[cBlue,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.56672831) (0.3,-2.282181) (0.4,-2.15432565) (0.5,-2.09687653) (0.75,-2.01384405) (1,-1.96585857) (1.3,-1.91407789) (1.6,-1.86300707) (2,-1.79500029)};
+\addplot[cOrange,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.63280883) (0.3,-2.37795341) (0.4,-2.26343949) (0.5,-2.21198507) (0.75,-2.14818206) (1,-2.11576898) (1.3,-2.08206976) (1.6,-2.04900633) (2,-2.00500026)};
+\addplot[cGreen,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.69888936) (0.3,-2.47372583) (0.4,-2.37255334) (0.5,-2.32709361) (0.75,-2.28252007) (1,-2.26567939) (1.3,-2.25006163) (1.6,-2.23500559) (2,-2.21500023)};
+\addplot[cRed,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.76496988) (0.3,-2.56949825) (0.4,-2.48166718) (0.5,-2.44220214) (0.75,-2.41685809) (1,-2.4155898) (1.3,-2.41805351) (1.6,-2.42100485) (2,-2.4250002)};
+\addplot[cPurple,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.83105041) (0.3,-2.66527067) (0.4,-2.59078103) (0.5,-2.55731068) (0.75,-2.5511961) (1,-2.56550021) (1.3,-2.58604538) (1.6,-2.60700412) (2,-2.63500017)};
+\addplot[cBrown,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.89713093) (0.3,-2.76104308) (0.4,-2.69989487) (0.5,-2.67241921) (0.75,-2.68553411) (1,-2.71541062) (1.3,-2.75403725) (1.6,-2.79300338) (2,-2.84500014)};
+\addplot[cPink,thick,forget plot,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0.1,-3.2) (0.2,-2.96321145) (0.3,-2.8568155) (0.4,-2.80900872) (0.5,-2.78752775) (0.75,-2.81987212) (1,-2.86532103) (1.3,-2.92202912) (1.6,-2.97900264) (2,-3.05500011)};
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1 @@
+Draw an elastic-domain circle in H1/H2 space. Place Hn just inside the upper-right boundary, a trial state Hn+1 above-right and the corrected state Hn+1 on the circle. Draw a teal elastic-predictor curve to the trial point and a red plastic-corrector arrow back to the boundary. Mark k<0 inside and k=0 on the boundary.

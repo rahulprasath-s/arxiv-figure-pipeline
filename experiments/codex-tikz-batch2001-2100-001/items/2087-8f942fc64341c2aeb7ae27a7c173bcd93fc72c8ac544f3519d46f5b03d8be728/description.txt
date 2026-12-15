@@ -1,0 +1,1 @@
+Draw a schematic space-age-time plot. Let t run horizontally, x vertically and age a diagonally. Add vertical blue initial singularity segments transported along dashed diagonals, and a smooth red spatial evolution curve above. Label parabolic regularization and hyperbolic transport.

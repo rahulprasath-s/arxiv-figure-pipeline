@@ -1,0 +1,74 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t0) at (0.0,3) {T0};
+\node[draw, rectangle,fill=green!40,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d0) at (0.0,1) {d0};
+\path[draw,fill=green!80,] (-0.5,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (0.0,2) {check};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t1) at (1.4,3) {T1};
+\node[draw, rectangle,fill=green!40,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d1) at (1.4,1) {d1};
+\path[draw,fill=green!72,] (0.8999999999999999,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (1.4,2) {check};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t2) at (2.8,3) {T2};
+\node[draw, rectangle,fill=green!40,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d2) at (2.8,1) {d2};
+\path[draw,fill=green!64,] (2.3,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (2.8,2) {check};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t3) at (4.199999999999999,3) {T3};
+\node[draw, rectangle,fill=red!55,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d3) at (4.199999999999999,1) {d3};
+\path[draw,fill=green!56,] (3.6999999999999993,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (4.199999999999999,2) {x};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t4) at (5.6,3) {T4};
+\node[draw, rectangle,fill=green!40,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d4) at (5.6,1) {d4};
+\path[draw,fill=green!48,] (5.1,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (5.6,2) {check};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t5) at (7.0,3) {T5};
+\node[draw, rectangle,fill=red!55,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d5) at (7.0,1) {d5};
+\path[draw,fill=green!40,] (6.5,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (7.0,2) {x};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (t6) at (8.399999999999999,3) {T6};
+\node[draw, rectangle,fill=green!40,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (d6) at (8.399999999999999,1) {d6};
+\path[draw,fill=green!32,] (7.899999999999999,4.5) rectangle ++(1,1);
+\node[align=center,font=\tiny] at (8.399999999999999,2) {check};
+\node[draw, rectangle,fill=blue!8,minimum width=8cm,minimum height=1cm,text width=7.85cm,align=center,inner sep=3pt,] (model) at (4.2,-1) {AR draft model};
+\node[draw, rectangle,fill=orange!25,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,] (anchor) at (0,-3) {Anchor};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i1) at (1.4,-3) {T0};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i2) at (2.8,-3) {T1};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i3) at (4.199999999999999,-3) {T2};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i4) at (5.6,-3) {T3};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i5) at (7.0,-3) {T4};
+\node[draw, rectangle,fill=white,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,rounded corners] (i6) at (8.399999999999999,-3) {T5};
+\node[align=center,] at (-2,3) {Target};
+\node[align=center,] at (-2,1) {Output};
+\node[align=center,] at (-2,5) {CE loss};
+\node[align=center,] at (4.2,-4) {Teacher forced input};
+
+\end{tikzpicture}
+\end{document}

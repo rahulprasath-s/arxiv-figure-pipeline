@@ -1,0 +1,1 @@
+Draw a wireless channel representation diagram. A base station transmits toward a UE through line-of-sight, reflection, blockage and scattering paths. Connect the UE to a projected CSI cube whose axes are spatial, time and frequency. Label RSS, CSI, CIR and high/low power.

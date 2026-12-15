@@ -1,0 +1,1 @@
+Draw a comparison table with Classical and Quantum columns and Basis, Action and Example rows. Include classical tensor coordinates and permutation action, quantum Pauli-string span and tensor-product permutation, and small scalar/vector/matrix examples for n=4 with a 1↔3 exchange.

@@ -1,0 +1,50 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\path[draw,fill=yellow!80!olive,] (0,5) rectangle ++(7,2);
+\node[draw, cylinder,fill=violet!35,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,] (b) at (5,4.5) {B};
+\node[draw, cylinder,fill=violet!85,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,] (bp) at (2,4.5) {B'};
+\draw[->] (4,4.5)--(2.7,4.5);
+\node[align=center,] at (3.5,6) {A};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (c0) at (-2,2) {Cam L\_t};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (c1) at (-4,-1) {Cam L\_t-1};
+\node[draw, rectangle,fill=white,minimum width=2cm,minimum height=1cm,text width=1.85cm,align=center,inner sep=3pt,] (c2) at (2,-1) {Cam R\_t};
+\draw[gray,dashed] (-2,2)--(0,5);
+\draw[gray,dashed] (-2,2)--(7,5);
+\draw[gray,dashed] (-4,-1)--(0,5);
+\draw[gray,dashed] (-4,-1)--(7,5);
+\draw[gray,dashed] (2,-1)--(0,5);
+\draw[gray,dashed] (2,-1)--(7,5);
+\node[align=center,] at (-1,-2) {Stereo baseline};
+\node[align=center,] at (-5,2) {Temporal transform};
+
+\end{tikzpicture}
+\end{document}

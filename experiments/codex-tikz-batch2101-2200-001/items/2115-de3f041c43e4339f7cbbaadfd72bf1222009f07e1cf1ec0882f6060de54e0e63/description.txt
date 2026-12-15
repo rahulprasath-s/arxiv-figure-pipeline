@@ -1,0 +1,1 @@
+Draw two side-by-side binary hash trees for pseudonym blocks before and after a time-period update. Each tree has eight leaves m1–m8, intermediate hashes and a root. Use pale green nodes on the left and cyan on the right, with a central Update arrow and a time axis.

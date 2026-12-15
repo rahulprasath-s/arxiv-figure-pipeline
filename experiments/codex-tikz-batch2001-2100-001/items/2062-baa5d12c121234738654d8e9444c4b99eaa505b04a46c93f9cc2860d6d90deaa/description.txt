@@ -1,0 +1,1 @@
+Draw cryogenic wiring with three vertical lines Z/XY, In and Out crossing RT, 50K, 4K, Still and MXC temperature plates. Add colored attenuator rectangles, simplified filter/amplifier elements and a processor at the bottom.

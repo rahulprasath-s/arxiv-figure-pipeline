@@ -1,0 +1,1 @@
+Draw a 0.6m by0.4m rectangular far-field computational domain with wall on the upper-left boundary, a0.04m inlet at the left, a0.1m wall offset and x/y axes at the lower-left origin. Label inlet density/pressure/velocity and the internal vapor density/pressure.

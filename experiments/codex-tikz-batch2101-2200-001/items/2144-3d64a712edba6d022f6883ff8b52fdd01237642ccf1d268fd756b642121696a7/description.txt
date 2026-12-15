@@ -1,0 +1,1 @@
+Draw a full-adjoint feedback block diagram. A harvest-value input passes through an unperturbed inverse to an unperturbed-adjoint signal, then a summing node and output lambda. Feed the output downward through a boundary-corrected environmental co-load and left through a resolvent operator back into the sum. Add an adjoint-loop-gain annotation.

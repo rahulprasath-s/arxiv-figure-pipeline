@@ -1,0 +1,56 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\draw[->] (-5,0)--(5,0);
+\draw[->] (0,0)--(0,6);
+\draw[->] (2,3)--(-3,-3);
+\node[align=center,] at (5,-0.5) {$\mathrm{Re}\Phi$};
+\node[align=center,] at (-3,-3.5) {$\mathrm{Im}\Phi$};
+\node[align=center,] at (0,6.5) {$V_{eff}$};
+\draw[fill=red!80,draw=red!50,fill opacity=.2,rotate=-20] (-1.0,0.0)ellipse(3.0 and .4);
+\draw[fill=red!70,draw=red!50,fill opacity=.2,rotate=-20] (-1.35,0.55)ellipse(2.83 and .4);
+\draw[fill=red!60,draw=red!50,fill opacity=.2,rotate=-20] (-1.7,1.1)ellipse(2.66 and .4);
+\draw[fill=red!50,draw=red!50,fill opacity=.2,rotate=-20] (-2.05,1.6500000000000001)ellipse(2.49 and .4);
+\draw[fill=red!40,draw=red!50,fill opacity=.2,rotate=-20] (-2.4,2.2)ellipse(2.32 and .4);
+\draw[fill=red!30,draw=red!50,fill opacity=.2,rotate=-20] (-2.75,2.75)ellipse(2.15 and .4);
+\draw[fill=violet!40,draw=violet] (0,0)ellipse(3 and .4);
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p0) at (-2.8,4.5) {};
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p1) at (-2.3,3.75) {};
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p2) at (-1.7999999999999998,3.0) {};
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p3) at (-1.2999999999999998,2.25) {};
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p4) at (-0.7999999999999998,1.5) {};
+\node[draw, circle,fill=green!55,minimum width=0.25cm,minimum height=0.25cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (p5) at (-0.2999999999999998,0.75) {};
+\node[align=center,] at (-2,0.7) {$M^4$};
+\node[align=center,] at (-4,-0.5) {-f};
+\node[align=center,] at (3,-0.5) {f};
+
+\end{tikzpicture}
+\end{document}

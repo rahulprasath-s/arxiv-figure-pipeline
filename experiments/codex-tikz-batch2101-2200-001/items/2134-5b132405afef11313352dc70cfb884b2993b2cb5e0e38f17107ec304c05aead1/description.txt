@@ -1,0 +1,1 @@
+Violin chart. Total operational cost at period5 is plotted for categories 0, 1e-6, 1e-5, 1e-4. Approximate centers [630000, 635000, 625000, 615000], ranges [(440000, 820000), (435000, 815000), (430000, 800000), (425000, 780000)]. Violin density contours are smooth visual surrogates, not fitted original samples. Centers and extents are visually estimated.

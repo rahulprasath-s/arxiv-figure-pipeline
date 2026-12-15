@@ -1,0 +1,1 @@
+Draw a quantum environment channel circuit. An input rho_rA enters an environment block A_env and a horizontal A-to-B connection goes to correlator C_rA,rB. Couple an environment E below the channel, with an outgoing environment leg. The correlator produces outputs a and b.

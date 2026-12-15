@@ -1,0 +1,1 @@
+Draw a directed five-node graph with b at upper left, v3 upper center, v1 lower left, v2 lower center and e at right. Edges are b to v3, v3 to v2, v1 to v2, v2 to e and e to v3.

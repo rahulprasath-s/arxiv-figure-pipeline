@@ -1,0 +1,48 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\path[draw,fill=cyan!25,] (-4,-5) rectangle ++(4,10);
+\draw[very thick] (0,-5)--(0,5);
+\draw[red,thick] (0,0)..controls(-1.48,0.4)and(-1.48,0.4)..(0,0.8);
+\draw[cBlue,thick] (0,0)..controls(-2.5,1.25)and(-2.5,1.25)..(0,2.5);
+\draw[orange,thick] (0,0)..controls(-3.52,2.1)and(-3.52,2.1)..(0,4.2);
+\draw[green,thick] (0,0)..controls(-1.6,-0.5)and(-1.6,-0.5)..(0,-1);
+\draw[violet,thick] (0,0)..controls(-3.52,-2.1)and(-3.52,-2.1)..(0,-4.2);
+\node[align=center,] at (-4,5.5) {r=0};
+\node[align=center,] at (0,5.5) {$r=\infty$};
+\node[align=center,] at (1,0.5) {$\Delta\tau$};
+\node[align=center,] at (2,2) {$\Delta\tau+\beta$};
+\node[align=center,] at (3,4) {$\Delta\tau+2\beta$};
+\node[align=center,] at (2,-1) {$\beta-\Delta\tau$};
+\node[align=center,] at (3,-4) {$2\beta-\Delta\tau$};
+
+\end{tikzpicture}
+\end{document}

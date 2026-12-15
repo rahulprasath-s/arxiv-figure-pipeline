@@ -1,0 +1,1 @@
+Draw a schematic exploded grounded-bolt assembly: orange top and bottom alignment plates, green middle nut holder and circuit board, a vertical gray M2 bolt and two grounded nuts. Label2mm alignment holes, M2 grounded bolt, grounded nuts and nut holder.

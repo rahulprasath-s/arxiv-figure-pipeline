@@ -1,0 +1,1 @@
+Draw a breakeven balance scale. Put Up-front cost of fine-tuning on the left and Number of new images times Per-image inference cost on the right. Use a slightly tilted dark beam and a triangular fulcrum below, with Breakeven Point as the title.

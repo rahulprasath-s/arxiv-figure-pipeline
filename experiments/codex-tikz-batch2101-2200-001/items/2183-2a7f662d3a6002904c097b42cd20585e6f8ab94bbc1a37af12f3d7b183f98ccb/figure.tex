@@ -1,0 +1,49 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=1,xmax=7,ymin=0.7,ymax=0.86,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Ablation stage},ylabel={F1 score},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={Classifier performance across ablation stages},xtick={1,2,3,4,5,6,7},xticklabels={{Pure radiomics},{+Volume},{+Preproc},{+Preproc+Volume},{+Feature selection},{+FeatSel+Volume},{+Synthetic bestsize}},x tick label style={font=\scriptsize,rotate=10,anchor=east}]
+\addplot[draw=none,forget plot] coordinates {(1,0.7)(7,0.86)};
+\addplot[cBlue,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.784) (2,0.78) (3,0.792) (4,0.784) (5,0.789) (6,0.801) (7,0.81)};
+\addlegendentry{TabPFN}
+\addplot[cOrange,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.74) (2,0.756) (3,0.798) (4,0.754) (5,0.78) (6,0.826) (7,0.756)};
+\addlegendentry{CatBoost}
+\addplot[cGreen,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.716) (2,0.74) (3,0.79) (4,0.754) (5,0.792) (6,0.812) (7,0.763)};
+\addlegendentry{Random forest}
+\addplot[cRed,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.768) (2,0.763) (3,0.789) (4,0.73) (5,0.769) (6,0.794) (7,0.753)};
+\addlegendentry{XGBoost}
+\addplot[cPurple,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.767) (2,0.767) (3,0.785) (4,0.747) (5,0.759) (6,0.784) (7,0.769)};
+\addlegendentry{LightGBM}
+\addplot[cBrown,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(1,0.738) (2,0.744) (3,0.77) (4,0.733) (5,0.769) (6,0.794) (7,0.774)};
+\addlegendentry{AdaBoost}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

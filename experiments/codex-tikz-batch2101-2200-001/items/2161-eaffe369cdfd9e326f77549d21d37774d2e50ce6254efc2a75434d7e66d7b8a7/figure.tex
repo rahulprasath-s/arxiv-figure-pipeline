@@ -1,0 +1,53 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=4500,ymin=0.34,ymax=0.61,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Training step},ylabel={Average accuracy},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0,0.34)(4500,0.61)};
+\addplot[cBlue,thick,mark=none,mark size=1.6pt] coordinates {(0,0.35) (100,0.442849947) (200,0.476886952) (300,0.497988854) (400,0.505823978) (500,0.504539384) (600,0.511003783) (700,0.509986927) (800,0.50716222) (900,0.552650342) (1000,0.549274473) (1100,0.548077618) (1200,0.552990697) (1300,0.548267058) (1400,0.549098277) (1500,0.552820992) (1600,0.547478516) (1700,0.550235642) (1800,0.567235291) (1900,0.562053558) (2000,0.566337604) (2100,0.566324371) (2200,0.562056393) (2300,0.567245164) (2400,0.565221025) (2500,0.562486811) (2600,0.567826573) (2700,0.581085568) (2800,0.580282305) (2900,0.58499738) (3000,0.580082946) (3100,0.58132732) (3200,0.584732774) (3300,0.579358804) (3400,0.582470051) (3500,0.584071193) (3600,0.587018334) (3700,0.5915445) (3800,0.591108741) (3900,0.587110995) (4000,0.592394588) (4100,0.589985228) (4200,0.587623326) (4300,0.592896827) (4400,0.58886386) (4500,0.588480903)};
+\addlegendentry{Average accuracy}
+\addlegendimage{orange,thick,mark=*}
+\addlegendentry{Average length}
+\draw[gray,dashed] (axis cs:900,0.34)--(axis cs:900,0.61);
+\addlegendimage{gray,dashed}
+\addlegendentry{lambda step}
+\draw[gray,dashed] (axis cs:1800,0.34)--(axis cs:1800,0.61);
+\draw[gray,dashed] (axis cs:2700,0.34)--(axis cs:2700,0.61);
+\draw[gray,dashed] (axis cs:3600,0.34)--(axis cs:3600,0.61);
+\draw[cBlue,dotted] (axis cs:0,0.564)--(axis cs:4500,0.564);
+\addlegendimage{cBlue,dotted}
+\addlegendentry{Baseline accuracy(.564)}
+
+\end{axis}
+\begin{axis}[width=14cm,height=8cm,axis y line*=right,axis x line=none,xmin=0,xmax=4500,ymin=1600,ymax=3200,xtick=\empty,ylabel={Average length},tick label style={font=\scriptsize}]
+\addplot[orange,thick,mark=*] coordinates {(0,1650) (100,1871.68096) (200,1813.19) (300,1867.99415) (400,1964.67617) (500,1860.23404) (600,1861.82021) (700,1969.11454) (800,1879.7629) (900,2227.40004) (1000,2343.89482) (1100,2279.37623) (1200,2216.60798) (1300,2333.37853) (1400,2298.9632) (1500,2210.83771) (1600,2318.59984) (1700,2317.03578) (1800,2430.57548) (1900,2520.7458) (2000,2552.15792) (2100,2435.84349) (2200,2501.23913) (2300,2563.12518) (2400,2446.22217) (2500,2481.63376) (2600,2569.06393) (2700,2840.88477) (2800,2843.49143) (2900,2949.50109) (3000,2858.66326) (3100,2828.25735) (3200,2944.40182) (3300,2878.14142) (3400,2817.14506) (3500,2934.17235) (3600,3027.76764) (3700,2941.03976) (3800,3049.62753) (3900,3045.97849) (4000,2940.42779) (4100,3031.92601) (4200,3061.32332) (4300,2945.35791) (4400,3012.47788) (4500,3072.57977)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

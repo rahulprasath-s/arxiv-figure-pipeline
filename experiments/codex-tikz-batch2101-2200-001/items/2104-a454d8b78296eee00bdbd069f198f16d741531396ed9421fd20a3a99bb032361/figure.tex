@@ -1,0 +1,50 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=20,ymin=-0.12,ymax=1.05,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={$t(\Delta t)$},ylabel={Autocorrelation $C_v(t)$},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0,-0.12)(20,1.05)};
+\addplot[blue!65!black,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.06) (3,-0.055) (4,-0.05) (6,-0.044) (8,-0.038) (10,-0.034) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=0deg}
+\addplot[violet!85,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.056) (3,-0.052) (4,-0.048) (6,-0.0425) (8,-0.037) (10,-0.0332) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=18deg}
+\addplot[violet!65,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.052) (3,-0.049) (4,-0.046) (6,-0.041) (8,-0.036) (10,-0.0324) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=36deg}
+\addplot[red!60,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.048) (3,-0.046) (4,-0.044) (6,-0.0395) (8,-0.035) (10,-0.0316) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=54deg}
+\addplot[orange,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.044) (3,-0.043) (4,-0.042) (6,-0.038) (8,-0.034) (10,-0.0308) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=72deg}
+\addplot[yellow!80!orange,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,1) (2,-0.04) (3,-0.04) (4,-0.04) (6,-0.0365) (8,-0.033) (10,-0.03) (12,-0.028) (16,-0.022) (20,-0.018)};
+\addlegendentry{theta=90deg}
+\draw[black,dotted] (axis cs:0,0)--(axis cs:20,0);
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

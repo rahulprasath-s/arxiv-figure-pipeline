@@ -1,0 +1,41 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=21.5,ymin=550,ymax=1010,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Time(h)},ylabel={rho jld lower plenum},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={Trajectory number1019}]
+\addplot[draw=none,forget plot] coordinates {(0,550)(21.5,1010)};
+\addplot[orange!65,thick,,line width=1.1pt,mark=none,mark size=1.6pt] coordinates {(0,720) (1,610) (2,585) (3,630) (3.5,850) (4,860) (4.5,870) (5,840) (5.5,840) (6,960) (7,980) (10,975) (14,978) (17,976) (18.5,990) (19,860) (19.5,940) (20,920) (21,900) (21.5,740)};
+\addlegendentry{Ground truth}
+\addplot[cBlue,thick,,line width=1.1pt,dashed,mark=none,mark size=1.6pt] coordinates {(0,720) (1,616.731768) (2,592.274379) (3,631.12896) (3.5,843.94558) (4,852.328606) (4.5,867.764676) (5,845.255893) (5.5,847.914866) (6,963.296948) (7,975.647831) (10,967.000078) (14,973.707417) (17,979.361336) (18.5,997.924859) (19,865.202303) (19.5,937.696773) (20,912.30882) (21,893.992102) (21.5,741.199018)};
+\addlegendentry{AE-NODE prediction}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

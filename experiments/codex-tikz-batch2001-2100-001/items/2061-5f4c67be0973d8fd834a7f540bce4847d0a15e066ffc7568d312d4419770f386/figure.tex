@@ -1,0 +1,43 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=1.74,xmax=3.34,ymin=0,ymax=0.72,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Adsorption height(Angstrom)},ylabel={Charge transfer(e)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(1.74,0)(3.34,0.72)};
+\addplot[violet!60,thick,forget plot,only marks,mark=*,mark size=8pt] coordinates {(1.74,0.66) (1.9,0.52) (1.92,0.3) (2.28,0.11) (2.36,0.015) (2.52,0.01) (2.68,0.01) (2.8,0.08) (2.9,0.17) (3.07,0.01) (3.34,0.02)};
+\addlegendimage{yellow!65!black,thick,mark=*}
+\addlegendentry{Residence time}
+\node[font=\tiny,text=white]at(axis cs:1.74,0.66){O2};\node[font=\tiny,text=white]at(axis cs:1.9,0.52){NO2};\node[font=\tiny,text=white]at(axis cs:1.92,0.3){NO};\node[font=\tiny,text=white]at(axis cs:2.28,0.11){NH3};\node[font=\tiny,text=white]at(axis cs:2.36,0.015){HF};\node[font=\tiny,text=white]at(axis cs:2.52,0.01){CO};\node[font=\tiny,text=white]at(axis cs:2.68,0.01){H2O};\node[font=\tiny,text=white]at(axis cs:2.8,0.08){H2S};\node[font=\tiny,text=white]at(axis cs:2.9,0.17){SO2};\node[font=\tiny,text=white]at(axis cs:3.07,0.01){CS2};\node[font=\tiny,text=white]at(axis cs:3.34,0.02){SO3};
+\end{axis}
+\begin{axis}[width=14cm,height=8cm,axis y line*=right,axis x line=none,xmin=1.74,xmax=3.34,ymin=78,ymax=127,xtick=\empty,ylabel={log10(sigma)(s)},tick label style={font=\scriptsize}]
+\addplot[yellow!65!black,thick,mark=*] coordinates {(1.78,125) (1.93,115) (1.95,100) (2.3,99) (2.38,86) (2.54,84) (2.71,86) (2.82,88) (2.94,81) (3.1,85) (3.35,80)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

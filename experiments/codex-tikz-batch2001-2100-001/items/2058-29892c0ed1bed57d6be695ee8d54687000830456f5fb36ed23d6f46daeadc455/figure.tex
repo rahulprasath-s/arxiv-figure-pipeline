@@ -1,0 +1,45 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=15000,ymin=0,ymax=280000,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Number of queries},ylabel={Number of unlabelled pairs},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0,0)(15000,280000)};
+\addplot[cBlue,thick,mark=none,mark size=1.6pt] coordinates {(0,265000) (500,258000) (1000,240000) (2000,190000) (3000,120000) (4000,65000) (5000,22000) (6000,1000) (9500,0) (11000,0) (15000,0)};
+\addlegendentry{Spotted MI+ConfSPAL}
+\addplot[cBlue,thick,dashed,mark=none,mark size=1.6pt] coordinates {(0,265000) (500,260000) (1000,245000) (2000,205000) (3000,145000) (4000,85000) (5000,37000) (6000,5000) (9500,0) (11000,0) (15000,0)};
+\addlegendentry{Spotted MI+Greedy}
+\addplot[green!45!black,thick,mark=none,mark size=1.6pt] coordinates {(0,265000) (500,260000) (1000,245000) (2000,215000) (3000,185000) (4000,153000) (5000,120000) (6000,100000) (9500,5000) (11000,0) (15000,0)};
+\addlegendentry{MiewID+ConfSPAL}
+\addplot[green!45!black,thick,dashed,mark=none,mark size=1.6pt] coordinates {(0,265000) (500,260000) (1000,248000) (2000,225000) (3000,195000) (4000,165000) (5000,135000) (6000,110000) (9500,30000) (11000,2000) (15000,0)};
+\addlegendentry{MiewID+Greedy}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

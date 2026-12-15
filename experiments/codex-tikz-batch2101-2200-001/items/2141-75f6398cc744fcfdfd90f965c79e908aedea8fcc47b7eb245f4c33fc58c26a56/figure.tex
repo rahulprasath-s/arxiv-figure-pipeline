@@ -1,0 +1,58 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.4,xmax=6.6,ymin=0,ymax=26,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={},ylabel={Memory usage(GB)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={Runtime overhead},xtick={1,2,3,4,5,6},xticklabels={{Qwen3-.6B},{TF-Engram GPU10M},{TF-Engram SSD100M},{Prefetch top16},{Prefetch top64},{Prefetch top128}},x tick label style={font=\scriptsize,rotate=0,anchor=north}]
+\addplot[draw=none,forget plot] coordinates {(0.4,0)(6.6,26)};
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:0.64,0) rectangle (axis cs:0.985,2.1);
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:1.64,0) rectangle (axis cs:1.985,24);
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:2.64,0) rectangle (axis cs:2.985,3.1);
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:3.64,0) rectangle (axis cs:3.985,3.3);
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:4.64,0) rectangle (axis cs:4.985,3.5);
+\path[fill=blue!65!black,draw=black!60,line width=.25pt] (axis cs:5.64,0) rectangle (axis cs:5.985,3.8);
+\addlegendimage{area legend,fill=blue!65!black,draw=black!40}
+\addlegendentry{GPU memory}
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:1.015,0) rectangle (axis cs:1.36,3.8);
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:2.015,0) rectangle (axis cs:2.36,4.5);
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:3.015,0) rectangle (axis cs:3.36,9.5);
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:4.015,0) rectangle (axis cs:4.36,9.8);
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:5.015,0) rectangle (axis cs:5.36,10.2);
+\path[fill=orange!85,draw=black!60,line width=.25pt] (axis cs:6.015,0) rectangle (axis cs:6.36,10.8);
+\addlegendimage{area legend,fill=orange!85,draw=black!40}
+\addlegendentry{CPU memory}
+\addlegendimage{teal!55,thick,mark=*}
+\addlegendentry{Throughput}
+
+\end{axis}
+\begin{axis}[width=14cm,height=8cm,axis y line*=right,axis x line=none,xmin=0.4,xmax=6.6,ymin=430,ymax=490,xtick=\empty,ylabel={Throughput(tok/s)},tick label style={font=\scriptsize}]
+\addplot[teal!55,thick,mark=*] coordinates {(1,481) (2,463) (3,439) (4,447) (5,460) (6,462)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

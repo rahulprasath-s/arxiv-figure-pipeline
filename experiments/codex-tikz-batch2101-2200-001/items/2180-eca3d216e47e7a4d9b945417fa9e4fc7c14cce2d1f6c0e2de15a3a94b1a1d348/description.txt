@@ -1,0 +1,1 @@
+Compare binary graph and hypergraph representations for an aircraft question. The binary graph links Sydney,2000 Olympic Games, Singapore,2007, Airbus A380 and Boeing747. Below, show two overlapping hyperedges: Sydney hosted the2000 Games; the first2007 Airbus A380 commercial flight connected Singapore and Sydney. Place Sydney in the overlap.

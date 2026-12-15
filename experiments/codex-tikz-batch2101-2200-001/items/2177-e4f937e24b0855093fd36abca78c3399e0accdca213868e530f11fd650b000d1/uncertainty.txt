@@ -1,0 +1,1 @@
+Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Contours and optimization vectors are schematic; no gradient computation is performed.

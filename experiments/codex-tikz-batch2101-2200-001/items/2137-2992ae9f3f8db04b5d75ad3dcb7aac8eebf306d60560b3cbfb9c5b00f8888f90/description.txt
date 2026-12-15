@@ -1,0 +1,1 @@
+Draw a coverage region on channel-SNR versus compression-rate axes. A black upper horizontal rate limit joins a descending convex boundary to a lower plateau. Hatch the perceived-coverage region, mark SNR/rate/conventional limits and add a green extension arrow toward a dashed red conventional boundary.

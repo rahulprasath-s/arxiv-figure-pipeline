@@ -1,0 +1,1 @@
+Draw a peach rounded explanation card for a molecular LogP optimization example. Include input, analysis of polar and lipophilic groups, an optimization strategy, verification and an output row. Place simplified aromatic molecular sketches on the bottom with an orange arrow from the original to the proposed molecule.

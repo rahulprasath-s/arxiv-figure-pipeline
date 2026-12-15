@@ -1,0 +1,1 @@
+Draw a V-polarized left element and H-polarized right element with yellow vertical stems. The left has a cyan capsule at a lower reference height; the right reaches an upper platform. Draw dashed reference rays, horizontal separation dx, vertical separation dz and angle theta0.

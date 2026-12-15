@@ -1,0 +1,53 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=150000,ymin=0.2,ymax=1.02,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Timesteps},ylabel={Score},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0,0.2)(150000,1.02)};
+\addplot[draw=none,forget plot,name path=up56x0] coordinates {(0,0.65) (10000,0.79) (20000,0.93) (30000,1.02) (40000,0.97) (50000,0.94) (60000,1.02) (70000,1) (80000,1) (90000,1) (100000,1) (110000,0.86) (120000,1.01) (130000,1.02) (140000,1) (150000,0.87)};
+\addplot[draw=none,forget plot,name path=dn56x0] coordinates {(0,0.29) (10000,0.43) (20000,0.57) (30000,0.7) (40000,0.61) (50000,0.58) (60000,0.67) (70000,0.64) (80000,0.64) (90000,0.64) (100000,0.64) (110000,0.5) (120000,0.65) (130000,0.67) (140000,0.64) (150000,0.51)};
+\addplot[fill=blue!50,fill opacity=0.12,draw=none,forget plot] fill between[of=up56x0 and dn56x0];
+\addplot[blue!50,thick,forget plot,mark=*,mark size=1.6pt] coordinates {(0,0.47) (10000,0.61) (20000,0.75) (30000,0.88) (40000,0.79) (50000,0.76) (60000,0.85) (70000,0.82) (80000,0.82) (90000,0.82) (100000,0.82) (110000,0.68) (120000,0.83) (130000,0.85) (140000,0.82) (150000,0.69)};
+\addplot[draw=none,forget plot,name path=up56x1] coordinates {(0,0.87) (10000,0.88) (20000,0.89) (30000,0.91) (40000,0.92) (50000,0.93) (60000,0.94) (70000,0.95) (80000,0.96) (90000,0.95) (100000,0.96) (110000,0.98) (120000,1) (130000,1.01) (140000,1.01) (150000,1)};
+\addplot[draw=none,forget plot,name path=dn56x1] coordinates {(0,0.75) (10000,0.76) (20000,0.77) (30000,0.79) (40000,0.8) (50000,0.81) (60000,0.82) (70000,0.83) (80000,0.84) (90000,0.83) (100000,0.84) (110000,0.86) (120000,0.88) (130000,0.89) (140000,0.89) (150000,0.88)};
+\addplot[fill=orange!65,fill opacity=0.12,draw=none,forget plot] fill between[of=up56x1 and dn56x1];
+\addplot[orange!65,thick,forget plot,mark=*,mark size=1.6pt] coordinates {(0,0.81) (10000,0.82) (20000,0.83) (30000,0.85) (40000,0.86) (50000,0.87) (60000,0.88) (70000,0.89) (80000,0.9) (90000,0.89) (100000,0.9) (110000,0.92) (120000,0.94) (130000,0.95) (140000,0.95) (150000,0.94)};
+\addplot[draw=none,forget plot,name path=up56x2] coordinates {(0,0.95) (10000,0.97) (20000,0.99) (30000,1.01) (40000,1.02) (50000,1.02) (60000,1.02) (70000,0.97) (80000,0.89) (90000,0.95) (100000,1.01) (110000,1.01) (120000,1.02) (130000,1.02) (140000,1.02) (150000,1.02)};
+\addplot[draw=none,forget plot,name path=dn56x2] coordinates {(0,0.69) (10000,0.71) (20000,0.73) (30000,0.75) (40000,0.78) (50000,0.8) (60000,0.78) (70000,0.71) (80000,0.63) (90000,0.69) (100000,0.75) (110000,0.75) (120000,0.77) (130000,0.79) (140000,0.78) (150000,0.77)};
+\addplot[fill=teal!55,fill opacity=0.12,draw=none,forget plot] fill between[of=up56x2 and dn56x2];
+\addplot[teal!55,thick,forget plot,mark=*,mark size=1.6pt] coordinates {(0,0.82) (10000,0.84) (20000,0.86) (30000,0.88) (40000,0.91) (50000,0.93) (60000,0.91) (70000,0.84) (80000,0.76) (90000,0.82) (100000,0.88) (110000,0.88) (120000,0.9) (130000,0.92) (140000,0.91) (150000,0.9)};
+\addplot[draw=none,forget plot,name path=up56x3] coordinates {(0,0.93) (10000,0.96) (20000,0.98) (30000,1) (40000,1.02) (50000,1.02) (60000,1.02) (70000,1.02) (80000,1.02) (90000,1.02) (100000,1.02) (110000,1.02) (120000,1.02) (130000,1.02) (140000,1.02) (150000,1.02)};
+\addplot[draw=none,forget plot,name path=dn56x3] coordinates {(0,0.81) (10000,0.84) (20000,0.86) (30000,0.88) (40000,0.9) (50000,0.92) (60000,0.935) (70000,0.94) (80000,0.92) (90000,0.915) (100000,0.91) (110000,0.905) (120000,0.905) (130000,0.915) (140000,0.93) (150000,0.93)};
+\addplot[fill=red!55,fill opacity=0.12,draw=none,forget plot] fill between[of=up56x3 and dn56x3];
+\addplot[red!55,thick,forget plot,mark=*,mark size=1.6pt] coordinates {(0,0.87) (10000,0.9) (20000,0.92) (30000,0.94) (40000,0.96) (50000,0.98) (60000,0.995) (70000,1) (80000,0.98) (90000,0.975) (100000,0.97) (110000,0.965) (120000,0.965) (130000,0.975) (140000,0.99) (150000,0.99)};
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1 @@
+Draw stereo-camera geometry for a moving object. Show a large yellow A block above with original and shifted purple cylinders B/B-prime, three small camera rectangles below and dashed colored projection rays. Mark the stereo baseline and temporal transformation.

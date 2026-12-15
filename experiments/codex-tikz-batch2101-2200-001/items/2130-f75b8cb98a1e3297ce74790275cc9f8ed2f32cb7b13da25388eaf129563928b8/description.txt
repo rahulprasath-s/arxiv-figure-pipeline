@@ -1,0 +1,1 @@
+Draw a teacher–student adaptation diagram. Real-world target data feeds T and S nodes. A dashed EMA arrow points from S to T, and a curved solid arrow from T to S is labeled noisy pseudo labels. Include a small teacher/student legend.

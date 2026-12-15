@@ -1,0 +1,1 @@
+Draw a small assortment tray containing five pastel item cards. Below it place twelve numbered pastel product tiles in a four-column grid. Label the tray Assortment.

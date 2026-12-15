@@ -1,0 +1,43 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=360,ymin=0,ymax=360,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Arterial contact angle(deg)},ylabel={Venous contact angle(deg)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},title={NCCN geometry analysis}]
+\addplot[draw=none,forget plot] coordinates {(0,0)(360,360)};
+\addplot[green!50!black,thick,only marks,mark=*,mark size=1.6pt] coordinates {(5,80) (15,50) (20,5) (25,35) (30,10) (40,20) (45,5)};
+\addlegendentry{Upfront resectable}
+\addplot[orange,thick,only marks,mark=square*,mark size=1.6pt] coordinates {(80,185) (100,160) (110,73) (125,109) (135,102) (160,40) (175,220) (185,158)};
+\addlegendentry{Borderline resectable}
+\addplot[red,thick,only marks,mark=triangle*,mark size=1.6pt] coordinates {(190,240) (220,218) (240,170) (255,240) (270,266) (290,214) (320,119) (330,310)};
+\addlegendentry{Locally advanced}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,51 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0,xmax=360,ymin=-1.5,ymax=0.5,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={CrCl$_3$ dimer rotation angle(deg)},ylabel={Energy relative to0deg frame(eV)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0,-1.5)(360,0.5)};
+\addplot[cBlue,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0) (30,0.05) (60,-0.46) (90,-0.22) (120,-0.52) (150,-0.1) (180,-0.26) (210,-0.61) (240,-0.24) (270,-0.34) (300,-0.2) (330,-0.46) (360,0)};
+\addlegendentry{DFT}
+\addplot[cOrange,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,-0.02) (30,0.06) (60,-0.756) (90,-0.372) (120,-0.852) (150,-0.18) (180,-0.436) (210,-0.996) (240,-0.404) (270,-0.564) (300,-0.34) (330,-0.756) (360,-0.02)};
+\addlegendentry{MACE OMAT Med}
+\addplot[cGreen,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0) (30,0.175976518) (60,-0.580884309) (90,-0.313065599) (120,-0.870816299) (150,-0.265070913) (180,-0.42352986) (210,-0.836161608) (240,-0.24127701) (270,-0.460545782) (300,-0.365282533) (330,-0.809998825) (360,-0.0643887502)};
+\addlegendentry{MACE MPA Med}
+\addplot[cRed,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0) (30,0.075) (60,-0.69) (90,-0.33) (120,-0.78) (150,-0.15) (180,-0.39) (210,-0.915) (240,-0.36) (270,-0.51) (300,-0.3) (330,-0.69) (360,0)};
+\addlegendentry{ORBv3 OMAT Conv20}
+\addplot[cPurple,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0) (30,0.1175) (60,-1.081) (90,-0.517) (120,-1.222) (150,-0.235) (180,-0.611) (210,-1.4335) (240,-0.564) (270,-0.799) (300,-0.47) (330,-1.081) (360,0)};
+\addlegendentry{MatterSim V1S}
+\addplot[cBrown,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0.06) (30,0.14) (60,-0.676) (90,-0.292) (120,-0.772) (150,-0.1) (180,-0.356) (210,-0.916) (240,-0.324) (270,-0.484) (300,-0.26) (330,-0.676) (360,0.06)};
+\addlegendentry{MACE MatPES Med}
+\addplot[cPink,thick,,line width=1.1pt,mark=*,mark size=1.6pt] coordinates {(0,0.05) (30,0.135) (60,-0.732) (90,-0.324) (120,-0.834) (150,-0.12) (180,-0.392) (210,-0.987) (240,-0.358) (270,-0.528) (300,-0.29) (330,-0.732) (360,0.05)};
+\addlegendentry{PET OMAT v1M}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

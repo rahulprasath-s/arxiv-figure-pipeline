@@ -1,0 +1,1 @@
+Draw a circular Earth cross-section geometry with radius R_earth. From an interior point draw vertical and oblique rays to the surface; mark theta at the origin and beta at the impact point X. Label the oblique path r, the remaining chord Lstop and R_earth-r.

@@ -1,0 +1,1 @@
+Draw red rectangular boundary dP_rect from(-1,-1)to(2,1), surrounded by a magenta rounded rectangle and a lower-offset green rounded rectangle. Add an R+r brace above the red rectangle, a small normal-direction arrow and X/Y axes.

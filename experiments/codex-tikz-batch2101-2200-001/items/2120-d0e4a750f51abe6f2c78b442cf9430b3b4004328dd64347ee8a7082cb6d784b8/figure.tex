@@ -1,0 +1,48 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=-1,xmax=1.5,ymin=-1,ymax=1.5,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={g factor(theory)},ylabel={g factor(experiment)},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},axis equal image]
+\addplot[draw=none,forget plot] coordinates {(-1,-1)(1.5,1.5)};
+\addplot[gray,thick,forget plot,dashed,mark=none,mark size=1.6pt] coordinates {(-1,-1) (1.5,1.5)};
+\addplot[magenta,thick,only marks,mark=*,mark size=1.6pt] coordinates {(-0.62,0.05) (-0.48,0.12) (-0.43,0.18) (-0.36,-0.25)};
+\addlegendentry{Ca}
+\addplot[blue,thick,only marks,mark=square*,mark size=1.6pt] coordinates {(0.35,0.4) (0.35,0.58) (0.4,0.82) (0.45,0.5) (1.23,1.45)};
+\addlegendentry{Ti}
+\addplot[green!60,thick,only marks,mark=triangle*,mark size=1.6pt] coordinates {(0.55,0.6) (0.62,0.65) (0.7,0.85) (1.15,1.2)};
+\addlegendentry{Cr}
+\addplot[orange,thick,only marks,mark=triangle*,mark size=1.6pt] coordinates {(0.6,0.5) (0.65,0.48) (1.1,0.95)};
+\addlegendentry{Fe}
+\addplot[red,thick,only marks,mark=diamond*,mark size=1.6pt] coordinates {(0,0.04) (0.04,0.18) (0.22,0.16) (0.35,0.17)};
+\addlegendentry{Ni}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

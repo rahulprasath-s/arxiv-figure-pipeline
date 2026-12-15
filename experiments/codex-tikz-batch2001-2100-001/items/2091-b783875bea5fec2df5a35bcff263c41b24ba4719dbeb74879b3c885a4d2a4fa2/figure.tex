@@ -1,0 +1,47 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.5,xmax=5,ymin=0,ymax=400,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={$\tau$},ylabel={Tardiness index},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(0.5,0)(5,400)};
+\addplot[cBlue,thick,mark=*,mark size=1.6pt] coordinates {(0.5,220) (1,97.7777778) (1.5,57.037037) (2,36.6666667) (2.5,24.4444444) (3,16.2962963) (3.5,10.4761905) (4,6.11111111) (4.5,2.71604938) (5,0)};
+\addlegendentry{m=30}
+\addplot[cOrange,thick,mark=*,mark size=1.6pt] coordinates {(0.5,258) (1,114.666667) (1.5,66.8888889) (2,43) (2.5,28.6666667) (3,19.1111111) (3.5,12.2857143) (4,7.16666667) (4.5,3.18518519) (5,0)};
+\addlegendentry{m=40}
+\addplot[cGreen,thick,mark=*,mark size=1.6pt] coordinates {(0.5,280) (1,124.444444) (1.5,72.5925926) (2,46.6666667) (2.5,31.1111111) (3,20.7407407) (3.5,13.3333333) (4,7.77777778) (4.5,3.45679012) (5,0)};
+\addlegendentry{m=50}
+\addplot[cRed,thick,mark=*,mark size=1.6pt] coordinates {(0.5,303) (1,134.666667) (1.5,78.5555556) (2,50.5) (2.5,33.6666667) (3,22.4444444) (3.5,14.4285714) (4,8.41666667) (4.5,3.74074074) (5,0)};
+\addlegendentry{m=60}
+\addplot[cPurple,thick,mark=*,mark size=1.6pt] coordinates {(0.5,332) (1,147.555556) (1.5,86.0740741) (2,55.3333333) (2.5,36.8888889) (3,24.5925926) (3.5,15.8095238) (4,9.22222222) (4.5,4.09876543) (5,0)};
+\addlegendentry{m=70}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1 @@
+Draw a blue triangular light-cone wedge with a vertical right edge and a curved green interior trajectory joining its upper and lower tips. Add a black leftward arrow labeled TB and an annotation TB approximately J below.

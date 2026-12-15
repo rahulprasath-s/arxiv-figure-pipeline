@@ -1,0 +1,56 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=blue!12,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (g0) at (0,3) {X};
+\node[draw, rectangle,fill=blue!12,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (g1) at (3,3) {Y};
+\node[draw, rectangle,fill=blue!12,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (g2) at (6,3) {Z};
+\node[draw, rectangle,fill=blue!12,minimum width=0.75cm,minimum height=0.65cm,text width=0.6cm,align=center,inner sep=3pt,inner sep=1pt,font=\scriptsize] (g3) at (9,3) {H};
+\draw[] (-1,3)--(-0.4,3);
+\draw[] (2,3)--(2.6,3);
+\draw[] (5,3)--(5.6,3);
+\draw[] (8,3)--(8.6,3);
+\draw[] (0.4,3)--(1,3);
+\draw[] (3.4,3)--(4,3);
+\draw[] (6.4,3)--(7,3);
+\draw[] (9.4,3)--(10,3);
+\node[align=center,] at (0,0) {$\begin{bmatrix}0&1\\1&0\end{bmatrix}$};
+\node[align=center,] at (3,0) {$\begin{bmatrix}0&-i\\i&0\end{bmatrix}$};
+\node[align=center,] at (6,0) {$\begin{bmatrix}1&0\\0&-1\end{bmatrix}$};
+\node[align=center,] at (9,0) {$\frac1{\sqrt2}\begin{bmatrix}1&1\\1&-1\end{bmatrix}$};
+\draw[] (12,4)--(14,4);
+\draw[] (12,3)--(14,3);
+\draw[] (13,3)--(13,4);
+\node[draw, circle,fill=black,minimum width=0.15cm,minimum height=0.15cm,text width=0.25cm,align=center,inner sep=3pt,inner sep=0pt,text width=0pt] (ct) at (13,4) {};
+\draw[] (13,3)circle(.25);
+\node[align=center,] at (13,0) {$\begin{bmatrix}1&0&0&0\\0&1&0&0\\0&0&0&1\\0&0&1&0\end{bmatrix}$};
+
+\end{tikzpicture}
+\end{document}

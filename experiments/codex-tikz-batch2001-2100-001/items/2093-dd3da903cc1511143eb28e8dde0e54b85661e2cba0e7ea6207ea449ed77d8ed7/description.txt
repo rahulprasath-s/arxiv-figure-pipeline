@@ -1,0 +1,1 @@
+Draw Earth-centered vector geometry. Place origin O at the center of a lower circular Earth cross section, mass m at upper left and an observation point at upper right. Draw vectors r-prime from O to m, r from O to the observation point and r-r-prime from m to the observation point. Add a dashed vertical reference and theta/theta-prime angles.

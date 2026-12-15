@@ -1,0 +1,1 @@
+Draw the spin-component-number versus spatial-dimension parameter space. Mark exact Onsager at(D2,n1), Ising3D at(D3,n1), XY at(D3,n2), Heisenberg at(D3,n3), Mermin-Wagner along the D2 upper limit and the spherical/mean-field limits at large n/D.

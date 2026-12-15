@@ -1,0 +1,1 @@
+Draw three circular loop diagrams on white. The small top loop has a counterclockwise arrow at the top and a cross at the bottom. The two larger lower loops have clockwise bottom arrows and a filled vertex at the outer left/right sides.

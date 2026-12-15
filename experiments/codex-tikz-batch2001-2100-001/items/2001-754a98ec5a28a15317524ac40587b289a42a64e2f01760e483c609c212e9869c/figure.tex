@@ -1,0 +1,55 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\sffamily\small, line width=.65pt]
+\node[draw, rectangle,fill=blue!8,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,] (bs) at (0,2) {BS};
+\node[draw, rectangle,fill=blue!12,minimum width=1cm,minimum height=1cm,text width=0.85cm,align=center,inner sep=3pt,] (ue) at (6,2) {UE};
+\node[draw, rectangle,fill=orange!30,minimum width=2cm,minimum height=0.8cm,text width=1.85cm,align=center,inner sep=3pt,] (block) at (3,4) {Blockage};
+\node[draw, rectangle,fill=gray!12,minimum width=2cm,minimum height=0.8cm,text width=1.85cm,align=center,inner sep=3pt,] (ref) at (3,0) {Reflection};
+\node[draw, rectangle,fill=green!15,minimum width=2cm,minimum height=0.8cm,text width=1.85cm,align=center,inner sep=3pt,] (scat) at (1,-2) {Scattering};
+\path[draw,fill=blue!12,] (9,0) rectangle ++(5,4);
+\draw[fill=cyan!30] (9,4)--(11,5.5)--(16,5.5)--(14,4);
+\draw[fill=blue!25] (14,0)--(16,1.5)--(16,5.5)--(14,4);
+\node[align=center,] at (13,3) {CSI};
+\node[align=center,] at (13,5.5) {RSS};
+\node[align=center,] at (11.5,1) {CIR};
+\node[align=center,] at (11.5,-0.5) {Time};
+\node[align=center,rotate=90] at (8.5,2) {Spatial};
+\node[align=center,rotate=40] at (15.8,0.4) {Frequency};
+\draw[->,] (bs) -- node[font=\scriptsize,fill=white,inner sep=1pt,above] {LoS} (ue);
+\draw[->,] (bs) -- (block);
+\draw[->,] (block) -- (ue);
+\draw[->,] (bs) -- (ref);
+\draw[->,] (ref) -- (ue);
+\draw[->,] (bs) -- (scat);
+\draw[->,] (scat) -- (ue);
+\draw[->,bend left] (ue) to node[font=\scriptsize,fill=white,inner sep=1pt,above] {UO signal} (bs);
+\end{tikzpicture}
+\end{document}

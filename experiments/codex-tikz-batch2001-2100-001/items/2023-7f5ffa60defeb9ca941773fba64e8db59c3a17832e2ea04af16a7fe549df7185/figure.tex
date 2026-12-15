@@ -1,0 +1,41 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=0.4,xmax=3,ymin=0.001,ymax=0.06,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={Time, $\gamma t$},ylabel={Probability, $p_{+3}$},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt},ymode=log]
+\addplot[draw=none,forget plot] coordinates {(0.4,0.001)(3,0.06)};
+\addplot[red,thick,mark=*,mark size=1.6pt] coordinates {(0.4,0.00201806681) (0.45,0.00309089562) (0.5,0.00439808269) (0.55,0.00586101096) (0.6,0.00741811691) (0.65,0.009021627) (0.7,0.0106348871) (0.75,0.01223018) (0.8,0.0137869435) (0.85,0.0152903189) (0.9,0.0167299695) (0.95,0.0180991214) (1,0.0193937858) (1.05,0.0206121314) (1.1,0.0217539779) (1.15,0.0228203894) (1.2,0.0238133489) (1.25,0.0247354997) (1.3,0.0255899401) (1.35,0.0263800618) (1.4,0.027109424) (1.45,0.0277816563) (1.5,0.0284003839) (1.55,0.0289691724) (1.6,0.0294914859) (1.65,0.0299706587) (1.7,0.0304098745) (1.75,0.0308121543) (1.8,0.031180349) (1.85,0.0315171371) (1.9,0.0318250255) (1.95,0.0321063525) (2,0.0323632931) (2.05,0.0325978655) (2.1,0.0328119379) (2.15,0.0330072371) (2.2,0.0331853557) (2.25,0.033347761) (2.3,0.0334958029) (2.35,0.0336307215) (2.4,0.0337536556) (2.45,0.0338656491) (2.5,0.033967659) (2.55,0.0340605612) (2.6,0.0341451575) (2.65,0.0342221809) (2.7,0.0342923015) (2.75,0.0343561314) (2.8,0.0344142297) (2.85,0.0344671066) (2.9,0.0345152277) (2.95,0.0345590178) (3,0.0345988641)};
+\addlegendentry{m=6}
+\addplot[olive,thick,mark=*,mark size=1.6pt] coordinates {(0.4,0.00243727078) (0.45,0.00395185264) (0.5,0.00579729321) (0.55,0.00786260371) (0.6,0.0100608709) (0.65,0.0123246499) (0.7,0.0146021936) (0.75,0.0168543717) (0.8,0.0190521555) (0.85,0.0211745679) (0.9,0.0232070158) (0.95,0.025139936) (1,0.0269676976) (1.05,0.0286877149) (1.1,0.0302997335) (1.15,0.0318052556) (1.2,0.0332070808) (1.25,0.0345089408) (1.3,0.0357152096) (1.35,0.0368306755) (1.4,0.0378603633) (1.45,0.0388093971) (1.5,0.039682895) (1.55,0.0404858904) (1.6,0.0412232743) (1.65,0.0418997535) (1.7,0.0425198229) (1.75,0.0430877473) (1.8,0.0436075515) (1.85,0.0440830171) (1.9,0.0445176831) (1.95,0.0449148506) (2,0.0452775903) (2.05,0.0456087513) (2.1,0.0459109712) (2.15,0.0461866876) (2.2,0.0464381492) (2.25,0.0466674273) (2.3,0.0468764276) (2.35,0.047066901) (2.4,0.0472404549) (2.45,0.0473985635) (2.5,0.0475425774) (2.55,0.0476737335) (2.6,0.0477931635) (2.65,0.0479019024) (2.7,0.0480008962) (2.75,0.048091009) (2.8,0.0481730301) (2.85,0.0482476799) (2.9,0.0483156156) (2.95,0.0483774369) (3,0.0484336905)};
+\addlegendentry{m=7}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

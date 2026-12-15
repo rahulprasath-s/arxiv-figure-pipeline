@@ -1,0 +1,1 @@
+Draw a rotating turquoise sphere with a vertical spin axis and arrow. Show a small injection block at its right and an expanded curved volume cell farther right, labeled delta z, delta r and delta phi.

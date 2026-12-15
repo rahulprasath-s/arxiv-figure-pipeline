@@ -1,0 +1,73 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,positioning,calc,shapes.geometric}
+\definecolor{maskTree}{HTML}{5AAC93}
+\definecolor{maskSky}{HTML}{7E8EB4}
+\definecolor{maskOther}{HTML}{BD71A0}
+\definecolor{maskMountain}{HTML}{E3C32B}
+\definecolor{legendPink}{HTML}{EBC1C1}
+\definecolor{legendOlive}{HTML}{C8D1A8}
+\definecolor{legendBlue}{HTML}{B7C7DA}
+\definecolor{legendTan}{HTML}{CDB29E}
+\definecolor{legendMint}{HTML}{B7D6CB}
+\definecolor{legendYellow}{HTML}{E9DBB6}
+\definecolor{stripBlue}{HTML}{3076B4}
+\definecolor{stripGreen}{HTML}{67B52C}
+\definecolor{stripYellow}{HTML}{FAED44}
+\definecolor{stripOrange}{HTML}{F37014}
+\definecolor{stripRed}{HTML}{EB1B1A}
+\definecolor{lavenderSM}{HTML}{AEA9EF}
+\definecolor{cBlue}{HTML}{1F77B4}
+\definecolor{cOrange}{HTML}{FF7F0E}
+\definecolor{cGreen}{HTML}{2CA02C}
+\definecolor{cRed}{HTML}{D62728}
+\definecolor{cPurple}{HTML}{9467BD}
+\definecolor{cBrown}{HTML}{8C564B}
+\definecolor{cPink}{HTML}{E377C2}
+\definecolor{cTeal}{HTML}{17BECF}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=8cm,xmin=75,xmax=525,ymin=0,ymax=0.32,axis on top,unbounded coords=jump,tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!12},xlabel={FWHM rest(km/s)},ylabel={Normalized count},legend style={font=\scriptsize,at={(.5,1.04)},anchor=south,legend columns=3,draw=none},title style={font=\small,yshift=48pt}]
+\addplot[draw=none,forget plot] coordinates {(75,0)(525,0.32)};
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:52,0) rectangle (axis cs:98,0.22);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:102,0) rectangle (axis cs:148,0.28);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:152,0) rectangle (axis cs:198,0.165);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:202,0) rectangle (axis cs:248,0.015);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:252,0) rectangle (axis cs:298,0);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:302,0) rectangle (axis cs:348,0);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:352,0) rectangle (axis cs:398,0);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:402,0) rectangle (axis cs:448,0);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:452,0) rectangle (axis cs:498,0);
+\path[fill=red!65!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:502,0) rectangle (axis cs:548,0);
+\addlegendimage{area legend,fill=red!65!black,draw=black!40}
+\addlegendentry{z$\geq$6}
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:52,0) rectangle (axis cs:98,0.08);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:102,0) rectangle (axis cs:148,0.06);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:152,0) rectangle (axis cs:198,0.18);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:202,0) rectangle (axis cs:248,0.16);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:252,0) rectangle (axis cs:298,0.21);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:302,0) rectangle (axis cs:348,0.13);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:352,0) rectangle (axis cs:398,0.08);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:402,0) rectangle (axis cs:448,0.08);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:452,0) rectangle (axis cs:498,0.035);
+\path[fill=blue!60!black,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:502,0) rectangle (axis cs:548,0.01);
+\addlegendimage{area legend,fill=blue!60!black,draw=black!40}
+\addlegendentry{z~3}
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:52,0) rectangle (axis cs:98,0.01);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:102,0) rectangle (axis cs:148,0.058);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:152,0) rectangle (axis cs:198,0.112);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:202,0) rectangle (axis cs:248,0.058);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:252,0) rectangle (axis cs:298,0.115);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:302,0) rectangle (axis cs:348,0.08);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:352,0) rectangle (axis cs:398,0.036);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:402,0) rectangle (axis cs:448,0.014);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:452,0) rectangle (axis cs:498,0.014);
+\path[fill=blue!40,draw=black!60,line width=.25pt,fill opacity=.5] (axis cs:502,0) rectangle (axis cs:548,0.014);
+\addlegendimage{area legend,fill=blue!40,draw=black!40}
+\addlegendentry{z~3haloes}
+
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1 @@
+Draw a central string circle bordered by domain walls extending left and right from its upper and lower sides. Label the four phase regions phi1=beta+pi, phi1=6pi≈0, phi1=3pi and phi1=4pi+beta. Add opposite curved arrows above and below, each labeled delta phi1=beta+pi.

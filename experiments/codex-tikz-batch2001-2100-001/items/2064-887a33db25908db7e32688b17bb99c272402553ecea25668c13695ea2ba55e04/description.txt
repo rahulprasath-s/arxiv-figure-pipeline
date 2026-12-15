@@ -1,0 +1,1 @@
+Draw a row of quantum gates X, Y, Z, H and CNOT with their matrices beneath. Use short circuit wires around each gate, a control dot and target circle for CNOT.

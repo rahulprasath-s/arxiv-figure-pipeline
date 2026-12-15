@@ -1,0 +1,1 @@
+Recreate the reference as an editable bar chart. Bar chart showing CLIP Cosine Similarity values for different categories. Horizontal axis: ; vertical axis: CLIP cosine similarity. Categories: Clean, Base, LAA, GAA, HHAA. Series 1 (violet!40): Clean=0.99, Base=0.55, LAA=0.43, GAA=0.4, HHAA=0.38. All unprinted arrays and coarse curves are visual estimates. 
