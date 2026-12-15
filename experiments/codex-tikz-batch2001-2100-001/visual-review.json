@@ -1,0 +1,1009 @@
+{
+  "method": "Qualitative inspection of all100 original/render comparisons in ten montages, followed by targeted reinspection after repairing tick-label rotation, marker fills, category colors, matrix orientation, stacked labels and selected curve shapes. Technical diagrams may be substantially summarized. No numerical fidelity or scientific-accuracy score is asserted.",
+  "reviewed_images": 100,
+  "accepted_training_pairs": 100,
+  "quality_flags_are_exclusion_filters": false,
+  "items": [
+    {
+      "sample_number": 2001,
+      "image_id": "754a98ec5a28a15317524ac40587b289a42a64e2f01760e483c609c212e9869c",
+      "review_candidate_number": 1,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Native schematic cube and channel paths summarize the source; heat fields, device icons and CIR peaks are simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2002,
+      "image_id": "8f9294af1a002323a8be6097f9a11a29283389fd72ff717505d1612307e55c92",
+      "review_candidate_number": 2,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2003,
+      "image_id": "bd78064cab3ab336d457a2dca3d6ad88b55dd68aef92b5699704271a971f76ec",
+      "review_candidate_number": 3,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Source-pixel curve digitization in horizontal bins. Median colored stroke positions approximate visible trends; overlaps, uncertainty whiskers and fine fluctuations are simplified. HD120539 spectra; source pixel binning approximates narrow lines.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2004,
+      "image_id": "347dca230c81d95ef761a0773825eee0c1cfda0db3e9d2db508f5b274bb5ae4f",
+      "review_candidate_number": 4,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2005,
+      "image_id": "992a20206b78af0a71c3aefc21858412657c18c43738556a8157330883ac97a8",
+      "review_candidate_number": 5,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2006,
+      "image_id": "529a58d3d3dcd1e894eb00e8505921955de4e47f817104e7ae2ae110d17056fd",
+      "review_candidate_number": 6,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Source-pixel curve digitization in horizontal bins. Median colored stroke positions approximate visible trends; overlaps, uncertainty whiskers and fine fluctuations are simplified. ZZTau Spitzer silica-rich PPD; gray feature windows are summarized.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2007,
+      "image_id": "887cc60c229bc879e7bbc1ca19af2a571b2af06c105bc44da765081368c2dcfd",
+      "review_candidate_number": 7,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2008,
+      "image_id": "6b74fa9c21b17de01da51607397fceaed645437c7371cd90fafad081088c6aea",
+      "review_candidate_number": 8,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2009,
+      "image_id": "889a573aae38250de5a795ae4ff89dd8b02636fd61315e680ee9ff77d4a6e4f2",
+      "review_candidate_number": 9,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2010,
+      "image_id": "d8f30a11b37cbec11e614e014a6ad047ba7864b5707260c7fa39314854a17ba9",
+      "review_candidate_number": 10,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2011,
+      "image_id": "1aab02a74f5618630fe4076577357f8018d369d0f8edaa2f233c525d4ceb65b7",
+      "review_candidate_number": 11,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Dense transition labels and sink loops are partially summarized; exact automaton semantics are not verified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2012,
+      "image_id": "7c9b74cbead631dd487d5961b1703d7e24187d9ac175539a430586a24f9b942f",
+      "review_candidate_number": 12,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. The dense wiring drawing is summarized as temperature stages and principal filter/readout blocks; exact microwave wiring and component values are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2013,
+      "image_id": "0a92d5e27c2265fb92a8bb582f18f6c1ad9d85cd44cc94f536bc62e65cf57313",
+      "review_candidate_number": 13,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Source circuit glyphs, hypergraph and schedules are summarized by labeled stages; no circuit execution is performed.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2014,
+      "image_id": "41a75407203eef84df862183754153faf48aae9067da792dbf504c191cd32e54",
+      "review_candidate_number": 14,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2015,
+      "image_id": "920e7ebe1aa9b3d344ccde2cb435b670ace2a293d41182b4244b6d066446e29d",
+      "review_candidate_number": 15,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2016,
+      "image_id": "3067fbd682cc9e0b6c944d9228f7001bd18fe26e537afe38988897b9739ba25a",
+      "review_candidate_number": 16,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2017,
+      "image_id": "402a89a3e9c6d0529f05b2557122176b958871234e127b9c8ffb5cecdb3ab0df",
+      "review_candidate_number": 17,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2018,
+      "image_id": "8a16324959cc6a49aad6d7951540d4889639e643b4760b92d6ce040f2c010a3e",
+      "review_candidate_number": 18,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2019,
+      "image_id": "3364592596f315bd65dca7bde6953beccfde9b1af656db9d5a2a524055184904",
+      "review_candidate_number": 19,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. The molecular structures and explanatory text are summarized rather than exact SMILES/netlists; this is a source illustration, not a validated chemical optimization.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2020,
+      "image_id": "8c4ccdc589dc711844c9c60264e875cc96f6c694a5c324c2c219334988f8123f",
+      "review_candidate_number": 20,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2021,
+      "image_id": "46623752ce78c2d6597cfa1a27f07249ed9458f2be6bc7e919f8f3ba16b9eee3",
+      "review_candidate_number": 21,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2022,
+      "image_id": "a2ed3387e5ecce3c445d5cddbfc5efc7a238095d93ffc3cc08f021c6ab56bbc8",
+      "review_candidate_number": 22,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Analytic visual surrogate of the loss decay; original optimization trajectories are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2023,
+      "image_id": "7f5ffa60defeb9ca941773fba64e8db59c3a17832e2ea04af16a7fe549df7185",
+      "review_candidate_number": 23,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2024,
+      "image_id": "045598845a115c5d6db46bce7abac0299737470b3ba5cbf4ac03ced99ee6b0c9",
+      "review_candidate_number": 24,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2025,
+      "image_id": "72618a0dba81e2bd8a2fa7fb882c210817c578f4242d93ada4dd1f640b521def",
+      "review_candidate_number": 25,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Region boundaries are approximate visual values; oscillation fits are not recomputed.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2026,
+      "image_id": "9ab1b8b4e6d17499f5733ba317eeb5c23c810daa33c14b442ae08ff290b3aad9",
+      "review_candidate_number": 26,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2027,
+      "image_id": "2b76725b39c5c3c46444c9d83f4c010bcdbda624d9482d787bd6cdc9ceda908a",
+      "review_candidate_number": 27,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2028,
+      "image_id": "aab59dba524544bdd37054ff549371504d6cf6675ec6908656ea5a9066d67688",
+      "review_candidate_number": 28,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Sensitivity trends are visual analytic surrogates, not recomputed instrument reach.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2029,
+      "image_id": "0650746879e654385cea399deb7b33b9682052558c845cfa83e2902c88952ba5",
+      "review_candidate_number": 29,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Source pixel coordinate bins preserve visible distribution geometry. Plotted points represent occupied pixel bins, not individual observations; marker types, overlap multiplicity and uncertainties are not recovered. Dense red uncertainty strokes and blue central values are approximated as occupied source-pixel bins.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2030,
+      "image_id": "84d3855a4116abdd5653339f88364f34c1ce5fc748d8630b2aee4146281738e0",
+      "review_candidate_number": 30,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2031,
+      "image_id": "67ce2bf661e0f25fab0bef91cf48c60aba13c1e0413fb4c395e25670fc96eba4",
+      "review_candidate_number": 31,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2032,
+      "image_id": "0c1981f80fe158b6e43bd3616f302e26edf726d4d96a5ffdedf1803ef58574ed",
+      "review_candidate_number": 32,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Native elliptical contours and central rotation trend summarize the source position\u2013velocity diagram; mass fit not recomputed.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2033,
+      "image_id": "4f0ae2be1fbc1d404b9f7009cb3ef6741406bfb8a71914e0d67da8a8332b8c76",
+      "review_candidate_number": 33,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2034,
+      "image_id": "e379cec457c5751f0b6ccaf6e1b1699f54556f61b340fc19682c4e550ab16dc1",
+      "review_candidate_number": 34,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Analytic stepped oscillations approximate the source; original latent time series is not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2035,
+      "image_id": "e41a9322048c499c7fca1b80127d4dc7422c610c18c74bc9f4e2fb3ebfff1926",
+      "review_candidate_number": 35,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2036,
+      "image_id": "f4c390a369ed98e044a0f24f30586122a05c8e56a81a70c6e47a6974d4a0369a",
+      "review_candidate_number": 36,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2037,
+      "image_id": "d3382dfa755668eb8da96bbeb313905c4147fe5bf4d751f2be6f22fc46bdee53",
+      "review_candidate_number": 37,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2038,
+      "image_id": "f675cd6bebf6f51a5f41d5272d53f76efc11a5a725ba253d02a799a18ce0d47d",
+      "review_candidate_number": 38,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2039,
+      "image_id": "f4c2a2224c762127b5c655a168937c95b28e52aed213d4275c3eb5f1b7cc02d0",
+      "review_candidate_number": 39,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2040,
+      "image_id": "7b911abbe7055281a41c07a150f618b9f965ae28622dd5fdfcb1cc0ef4bb2309",
+      "review_candidate_number": 40,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2041,
+      "image_id": "7b6742eeced3ac827d0ec7da41dc0597f9d545bc8b589118343dc32838216fec",
+      "review_candidate_number": 41,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Saturating traces are visual analytic surrogates; exact bandit trajectories are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2042,
+      "image_id": "decf2c7fdc12c3222f4b6b68bb8e7d7534c174f69ade10fee1170828517d2b79",
+      "review_candidate_number": 42,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Two-panel light curve and hardness ratio use analytic visual surrogates; time series and errors are not original arrays.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2043,
+      "image_id": "d04aa79ff29db971f88e70ae8b69f1c1c9754d2d6eacf08f523cf9f7ef10ce0f",
+      "review_candidate_number": 43,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Wavepackets are represented as native ellipse sites rather than shaded physical density fields; fine formula factors are simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2044,
+      "image_id": "3f4bb403799f7b9211882a2e7338657457f91354c91a86761f26bfad105be699",
+      "review_candidate_number": 44,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2045,
+      "image_id": "3eab97ca27b5cdf2de3534480839d2029967217ac465142b3afae72cf934f42a",
+      "review_candidate_number": 45,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2046,
+      "image_id": "51934aeb7b1feb0ce96f9ccae5c924ed81a92ba07058127cdaac4aefe292e70d",
+      "review_candidate_number": 46,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Values copied from visible rounded annotations; domain row names are summarized.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2047,
+      "image_id": "4ad8bf5d58e6f2a8158661ca3d98cf9f46d0a1c1916de1e85928202414073916",
+      "review_candidate_number": 47,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2048,
+      "image_id": "9b1e1f44f0890b6a259d4c42d553d1941ab66994c075d99f3cf79daec4ce16bc",
+      "review_candidate_number": 48,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Source pixel coordinate bins preserve visible distribution geometry. Plotted points represent occupied pixel bins, not individual observations; marker types, overlap multiplicity and uncertainties are not recovered. Colored evolutionary trajectories and endpoint markers are summarized as occupied source-pixel coordinates; exact track identities and diagonal guides are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2049,
+      "image_id": "23e7a3a8c30a8519999fbd2ca0cd00ed5f9208256acf07315d5d8ec3bbc82582",
+      "review_candidate_number": 49,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2050,
+      "image_id": "9eff9b814cbc46052b67623087d85e0c08ecfe45d77a16561cf24d098fe9c353",
+      "review_candidate_number": 50,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2051,
+      "image_id": "c89e33faec4dff89c9ad24fb5f71b58916acbcdbf8cb3cb6edde78cdc81a1167",
+      "review_candidate_number": 51,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2052,
+      "image_id": "d69a070e240a585bd4fc78464f1270ea07b85f1589432adc27061d11fa346309",
+      "review_candidate_number": 52,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2053,
+      "image_id": "ce5cae8320439a356332550f0ca0f2372d876c452721bb8942632e6ee908f5bd",
+      "review_candidate_number": 53,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. The 21 risk leaves are grouped and summarized; text describes categories from the source rather than instructions or demonstrated attacks.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2054,
+      "image_id": "fd06a27ec0099ccf2e88742b1a43dc0c3fb17bf831b5750e30ba3ca0b2aa0cb9",
+      "review_candidate_number": 54,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Fit curves are visual analytic surrogates and empirical points are visually estimated; no sports model is fitted.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2055,
+      "image_id": "54fc2fec3b468018caf508aa138e2bdb67868bcf1c6cd48923341273f9cd5557",
+      "review_candidate_number": 55,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2056,
+      "image_id": "78d37c7267b5b890b65afe574e74395ccc19fc43aeddeda4086b0261cf855199",
+      "review_candidate_number": 56,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2057,
+      "image_id": "393ad7d9ca2efa697b9250edc542e8cd38b3c1aaf8fe4e2c558342060c6eb866",
+      "review_candidate_number": 57,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2058,
+      "image_id": "29892c0ed1bed57d6be695ee8d54687000830456f5fb36ed23d6f46daeadc455",
+      "review_candidate_number": 58,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2059,
+      "image_id": "866e370d56fb87bc300fc38a106d9785d6ec590d447fd23a66b4cf2677bc28d7",
+      "review_candidate_number": 59,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2060,
+      "image_id": "38670c35d5cd3548da52d03b46b78dd91f9f0a9511e8f8eda43edec690f7eccb",
+      "review_candidate_number": 60,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2061,
+      "image_id": "5f4c67be0973d8fd834a7f540bce4847d0a15e066ffc7568d312d4419770f386",
+      "review_candidate_number": 61,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2062,
+      "image_id": "baa5d12c121234738654d8e9444c4b99eaa505b04a46c93f9cc2860d6d90deaa",
+      "review_candidate_number": 62,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Attenuator values and microwave filter/amplifier details are summarized; exact circuit wiring is not verified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2063,
+      "image_id": "4ff5acdd71cf69c879d8850cc515aa0d8e379a644900c5788cbead886c247011",
+      "review_candidate_number": 63,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2064,
+      "image_id": "887a33db25908db7e32688b17bb99c272402553ecea25668c13695ea2ba55e04",
+      "review_candidate_number": 64,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2065,
+      "image_id": "f670e6501af718d4be6309fa749205bcb6d41ef31bb0f7f376fb424d58f47a8b",
+      "review_candidate_number": 65,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coarse native color cells sampled from source pixels approximate the visible field. Palette indices are colors, not measurements. Fine contours, text overlays and scalar arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2066,
+      "image_id": "67bbb7a458cdcef1195ea3f83915e0218219de7d2217af86216d4d97e8a06ba1",
+      "review_candidate_number": 66,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2067,
+      "image_id": "327133c26b82cf63cf1ebad2e6ad4b8bf97c95f9b1efe6237758479ab8ea7127",
+      "review_candidate_number": 67,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Dense index formulas and matrix/graph icons are summarized; symbolic equivalences are not independently proved.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2068,
+      "image_id": "9ee9bad1bfcd54f7de570504ccda5da90d01ecad4b6a89e5a98afaa2e26235ff",
+      "review_candidate_number": 68,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2069,
+      "image_id": "2dc4363b4113d8bd80eea1d0b53ef7747cc2c1671a9f081ad6b369f111b632a3",
+      "review_candidate_number": 69,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Tuple annotations and shaded cluster boundary are summarized; tree connectivity is retained.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2070,
+      "image_id": "8ffc62ce90ba8c885ef263ccf7d74154a8041524809b12aa7b033b1ffabeb88c",
+      "review_candidate_number": 70,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2071,
+      "image_id": "2cd44f865e8fafb6b3d91554e58a1b4e89a466fc20b2d5ef04e39a3987fd1c82",
+      "review_candidate_number": 71,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2072,
+      "image_id": "6089c819273643fb7ddaf9d4e5632c9763f34630fd6e42b2a3af71247d71b589",
+      "review_candidate_number": 72,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Native bell-shaped profiles approximate normalized event histograms; original event samples are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2073,
+      "image_id": "c19514b13503d341e8f234b7cffcbebe4ddc30cd73787605864d7a45e8355f88",
+      "review_candidate_number": 73,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2074,
+      "image_id": "eb68d2b763747104249ee5cc80af8d61f7519423a5c3379d046bacf4046b2963",
+      "review_candidate_number": 74,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2075,
+      "image_id": "e9a2352012972a22fb09bb46fbaa5971aedf4136fd4405ac99cc8c778cb3d2b8",
+      "review_candidate_number": 75,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Piecewise sinusoidal traces are analytic visual surrogates.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2076,
+      "image_id": "e56cb56135990fd0f7b9f49cfac1d8ed4251828a6d63d5527341fe9cf08e9def",
+      "review_candidate_number": 76,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Visual analytic comparison, not a validated trap solution.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2077,
+      "image_id": "a2ad0e339533f1fdabcfad649b18174f998b5d79d77c0571c9232ddee2385684",
+      "review_candidate_number": 77,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Curved patches are projected schematic surfaces; exact solid-angle geometry is not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2078,
+      "image_id": "561cdec2b10272906ae1bbe53b3155fe8c3785b97ae07e98806c63c06fb55966",
+      "review_candidate_number": 78,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2079,
+      "image_id": "85b4947c93eab8f0f002f7a5e60fe8127d018af61b668999ab3f03f146d55a35",
+      "review_candidate_number": 79,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2080,
+      "image_id": "1ed127d3aeb46f5797346004d4c11aed07cdbcc175c678b088cabc48a7d4e4e5",
+      "review_candidate_number": 80,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Dense cryptographic formulas are summarized; no cryptographic protocol is executed.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2081,
+      "image_id": "06d8fef3c5402cbb444c0646204f7970fb851fc7e85d2d04df14e2cd06cfd6e3",
+      "review_candidate_number": 81,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2082,
+      "image_id": "010a9c5d32ff12b7a1d5df2bb1474b7306f0f7f0b612e8c0355f9ba72415b224",
+      "review_candidate_number": 82,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Sensitivity troughs and central spikes are visual analytic surrogates; SMBHB population points are representative.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2083,
+      "image_id": "704e39d0ad1c7a31e2a8c01750a4a561c4679f5debf6c235238a6d2ec74c91dc",
+      "review_candidate_number": 83,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coarse native color cells sampled from source pixels approximate the visible field. Palette indices are colors, not measurements. Fine contours, text overlays and scalar arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2084,
+      "image_id": "e0349fbd63ebb59e06c0c4978fea5e02ca873a46513172089d035aef3d191e08",
+      "review_candidate_number": 84,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Native force profiles are visual analytic surrogates; the enlarged low-distance inset is omitted.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2085,
+      "image_id": "39f6feb9e0a7fda2dcaeef0942cb4da019e34b47fc502387e80f27f77190d53d",
+      "review_candidate_number": 85,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. The diagram represents code as text fields rather than executing imports; exact multiline source is summarized.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2086,
+      "image_id": "70f83edef6c07aa03134d8fe60a2bc1886fa4cd7be78ec72c343f7c9b185a604",
+      "review_candidate_number": 86,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2087,
+      "image_id": "8f942fc64341c2aeb7ae27a7c173bcd93fc72c8ac544f3519d46f5b03d8be728",
+      "review_candidate_number": 87,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2088,
+      "image_id": "0e89320b54d89a4d7894080c649bfe15b7e84c8164f69f6cfec125bb8151c834",
+      "review_candidate_number": 88,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2089,
+      "image_id": "7b7585004d2b6529174bae74e9e04454b82e97dd9f47f157723127db15c34ee4",
+      "review_candidate_number": 89,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Layout is visually reconstructed; fine labels and technical detail may be simplified.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2090,
+      "image_id": "6e5ffb4b88b76bed4cb7c1f5eef0c446ce983150012682f2f1c289362788d91b",
+      "review_candidate_number": 90,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Tensor shapes and nested convolution subblocks are summarized; no neural-network computation is performed.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2091,
+      "image_id": "b783875bea5fec2df5a35bcff263c41b24ba4719dbeb74879b3c885a4d2a4fa2",
+      "review_candidate_number": 91,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2092,
+      "image_id": "7cec59de80ca191d273c200cadc8d55d1434ecdf6f12a95321baf5ddd8ccb1a6",
+      "review_candidate_number": 92,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2093,
+      "image_id": "dd3da903cc1511143eb28e8dde0e54b85661e2cba0e7ea6207ea449ed77d8ed7",
+      "review_candidate_number": 93,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Earth is schematic, without geographical outlines; vector geometry is visually estimated.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2094,
+      "image_id": "049bf92485d876492ca37becbc3524e1cfd4caa327ee82bb221ded23745cb719",
+      "review_candidate_number": 94,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Small icons,thumbnails and dense fine labels are summarized; principal labeled stages and connections remain editable.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2095,
+      "image_id": "c127bbf4ff502499ae389cdfa99d4042c362bace08d7ccbab843442591c811f7",
+      "review_candidate_number": 95,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Near-unity decay traces are visual surrogates, not recomputed response functions.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2096,
+      "image_id": "64c4740283eec7728d87985091dfd0b5e695e2054aa7d3be8374d10aa20245a4",
+      "review_candidate_number": 96,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Exploded CAD geometry is schematic; mechanical tolerances, grounding and hole dimensions are labels rather than verified engineering design.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2097,
+      "image_id": "0576444b73e991b70343b2251870654692ec625086c352e564792caa3e8f6b65",
+      "review_candidate_number": 97,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2098,
+      "image_id": "be669dbba96e7dcfa82003510a8ee956fa99d0dc6655b8737b4a9572eb87c623",
+      "review_candidate_number": 98,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered. Series labels and exact parameter name are not visible in the source crop. Curves are visual surrogates.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2099,
+      "image_id": "265953154253e2ebff5ce482c6b614ec2512793d6ee2a41cc728d97bd012da2e",
+      "review_candidate_number": 99,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy. Coordinates and any uncertainty extents are visually estimated from the inspected figure; original scientific arrays are not recovered.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    },
+    {
+      "sample_number": 2100,
+      "image_id": "504ebde75bd51f20fb322437920074b39c661d02fdc47a8431b8d79a8c424066",
+      "review_candidate_number": 100,
+      "status": "reviewed_with_caveats",
+      "training_pair_accepted": true,
+      "semantic_cleanup_required": true,
+      "notes": "Editable reconstruction with qualitative source/render review. Principal diagram stages,chart layout and visible trends are retained with simplifications; exact scientific arrays and small labels are not generally recovered. Editable TikZ/PGFPlots reconstruction of visible chart geometry and labels. Coordinates, distributions and colors are visually estimated or sampled from source pixels. Compilation alone does not establish semantic accuracy.",
+      "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+    }
+  ],
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}

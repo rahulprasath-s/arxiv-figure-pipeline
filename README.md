@@ -110,3 +110,5 @@ database, token, or runtime cache is tracked in this Git repository.
 The VFIG tests exercise pixel identity, protected paths, shard presence, ambiguous
 or malformed SVG responses, truncation flags and preservation of existing output.
 They use tiny temporary fixtures, not a downloaded checkpoint or GPU inference.
+
+For the private2,200-example description–TikZ dataset and local continuation batches2001–2200, see [DaTikZ from Codex Sol](docs/sol-reconstruction-dataset.md).

@@ -1,0 +1,10 @@
+{
+  "repo_id": "Uruva/DaTikZ-from-Codex-6.1-Sol",
+  "url": "https://huggingface.co/datasets/Uruva/DaTikZ-from-Codex-6.1-Sol",
+  "revision": "3cbc4907092d3312b50331433b29b4ea46594711",
+  "private": true,
+  "records": 2200,
+  "remote_files_verified": 491,
+  "source_export_sha256": "4a295b9f513ad21001f4d3bf892dce8a0e7eb3fea76c7c27adec412ee8c25236",
+  "verification": "Every uploaded file size and LFS SHA256 or Git blob hash matched the staged payload."
+}

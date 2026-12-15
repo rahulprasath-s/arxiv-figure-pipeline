@@ -1,0 +1,12 @@
+{
+  "requested_images": 100,
+  "descriptions_saved": 100,
+  "tikz_documents_saved": 100,
+  "rendered": 100,
+  "accepted_training_pairs": 100,
+  "visual_review_status": "reviewed_with_caveats",
+  "semantic_cleanup_required": 100,
+  "structured_tikz": 100,
+  "vector_traced_requires_semantic_cleanup": 0,
+  "training_selection_basis": "user_requested_all_codex_reconstructions_for_training"
+}
